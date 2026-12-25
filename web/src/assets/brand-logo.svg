@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="160 160 680 680" role="img" aria-label="微观经济学学习工作台">
+  <defs>
+    <linearGradient id="brand-badge-grad" x1="170" y1="170" x2="830" y2="830" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+  </defs>
+  <path
+    fill="url(#brand-badge-grad)"
+    fill-rule="evenodd"
+    d="M330 170H670Q830 170 830 330V670Q830 830 670 830H330Q170 830 170 670V330Q170 170 330 170ZM235 830C210 740 250 650 315 570C375 495 370 420 330 375C305 345 315 305 345 280C395 240 480 240 535 285C585 325 630 435 695 570C750 685 775 770 760 830Z"
+  />
+  <circle cx="425" cy="330" r="34" fill="#0F766E" />
+  <circle cx="425" cy="330" r="15" fill="#FFFFFF" />
+</svg>

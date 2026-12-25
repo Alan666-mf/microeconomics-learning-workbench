@@ -1,0 +1,10 @@
+[Unit]
+Description=Check microeconomics learning workbench services
+After=nginx.service microeconomics-api.service
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/bin/env bash /opt/microeconomics-learning-workbench/scripts/healthcheck.sh
+Nice=10
+NoNewPrivileges=true

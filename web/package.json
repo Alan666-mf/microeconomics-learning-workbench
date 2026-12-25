@@ -1,0 +1,43 @@
+{
+  "name": "microeconomics-learning-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:public": "node tests/public-smoke.mjs && node tests/public-pages-smoke.mjs && node tests/all-video-pages-smoke.mjs && node tests/public-api-smoke.mjs",
+    "test:public-videos": "node tests/all-video-pages-smoke.mjs",
+    "test:teacher-api": "node tests/teacher-api-smoke.mjs",
+    "test:teacher-public": "node tests/teacher-public-smoke.mjs",
+    "test:ui": "node tests/ui-smoke.mjs && node tests/generic-scenes-smoke.mjs && node tests/scene-layout-audit.mjs && node tests/pages-smoke.mjs && node tests/teacher-pages-smoke.mjs",
+    "test:scenes": "node tests/generic-scenes-smoke.mjs",
+    "test:layout": "node tests/scene-layout-audit.mjs",
+    "test:watch": "vitest",
+    "typecheck": "vue-tsc --noEmit",
+    "videos:catalog": "node scripts/build-video-catalog.mjs"
+  },
+  "dependencies": {
+    "d3-array": "^3.2.5",
+    "d3-scale": "^4.0.3",
+    "d3-shape": "^3.2.1",
+    "katex": "^0.19.1",
+    "pinia": "^4.1.0",
+    "vue": "^3.5.45",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/d3-array": "^3.2.2",
+    "@types/d3-scale": "^4.0.9",
+    "@types/d3-shape": "^3.2.0",
+    "@types/node": "^26.6.6",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "playwright-core": "^1.65.1",
+    "typescript": "^6.0.3",
+    "vite": "^6.2.7",
+    "vitest": "^3.2.4",
+    "vue-tsc": "^3.3.14"
+  }
+}

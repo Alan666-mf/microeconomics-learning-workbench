@@ -1,0 +1,31 @@
+[Unit]
+Description=Microeconomics learning workbench API
+After=network-online.target postgresql.service redis-server.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/microeconomics-learning-workbench/api
+EnvironmentFile=/etc/microeconomics/api.env
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=CONTENT_CATALOG_PATH=/opt/microeconomics-learning-workbench/web/src/data/generated/content-catalog.json
+Environment=EXERCISE_BOOK_PATH=/opt/microeconomics-learning-workbench/web/src/data/generated/exercise-book.json
+Environment=MIGRATIONS_DIR=/opt/microeconomics-learning-workbench/api/migrations
+Environment=UPLOAD_DIR=/var/lib/microeconomics-learning-workbench/uploads
+Environment=NODE_OPTIONS=--max-old-space-size=384
+ExecStart=/usr/local/bin/node /opt/microeconomics-learning-workbench/api/dist/main.js
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=20
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/var/lib/microeconomics-learning-workbench
+LogsDirectory=microeconomics-learning-workbench
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

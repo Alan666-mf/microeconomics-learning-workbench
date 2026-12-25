@@ -1,0 +1,3058 @@
+{
+  "sourceTitle": "西方经济学（微观部分）第七版",
+  "sourceAuthor": "高鸿业",
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": 1,
+      "title": "引论",
+      "coreThesis": "稀缺性催生选择，经济学研究理性人在约束下的最优权衡",
+      "terms": [
+        {
+          "id": "ch01-001",
+          "number": 1,
+          "title": "西方经济学",
+          "english": "Western Economics",
+          "definition": "特指二战后流行于西方国家的经济学体系，教材将其界定为三类内容：企事业经营管理经验、特定经济问题的部门研究，以及作为核心的纯经济理论（微观与宏观）。",
+          "formulas": [],
+          "emphasis": [
+            "企事业经营管理经验、特定经济问题的部门研究，以及作为核心的纯经济理论"
+          ],
+          "aliases": [
+            "西方经济学"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-002",
+          "number": 2,
+          "title": "稀缺性",
+          "english": "Scarcity",
+          "definition": "相对于人类无穷的欲望而言，经济资源永远是有限的。稀缺是经济学存在的唯一前提；没有稀缺就没有“选择”与“价格”。",
+          "formulas": [],
+          "emphasis": [
+            "稀缺是经济学存在的唯一前提"
+          ],
+          "aliases": [
+            "稀缺性"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-003",
+          "number": 3,
+          "title": "选择与四大基本问题",
+          "english": "Choice",
+          "definition": "因稀缺而必须做的取舍，具体体现为任何社会都必须回答的四大问题：生产什么、如何生产、为谁生产、何时生产。",
+          "formulas": [],
+          "emphasis": [
+            "生产什么、如何生产、为谁生产、何时生产"
+          ],
+          "aliases": [
+            "选择与四大基本问题",
+            "四大基本问题",
+            "选择"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-004",
+          "number": 4,
+          "title": "经济物品",
+          "english": "Economic Goods",
+          "definition": "必须付出代价（成本）才能获得的稀缺物品，与“自由取用物品”（如自然空气）相对。有稀缺才有代价，有代价才是经济物品。",
+          "formulas": [],
+          "emphasis": [
+            "有稀缺才有代价，有代价才是经济物品"
+          ],
+          "aliases": [
+            "经济物品"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-005",
+          "number": 5,
+          "title": "经济体制",
+          "english": "Economic System",
+          "definition": "资源配置的组织制度，分为四类：自给自足经济、计划经济（指令配置）、市场经济（价格配置）、混合经济（市场主导 + 政府修正，现实主流）。",
+          "formulas": [],
+          "emphasis": [
+            "混合经济（市场主导 + 政府修正，现实主流）"
+          ],
+          "aliases": [
+            "经济体制"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-006",
+          "number": 6,
+          "title": "微观经济学",
+          "english": "Microeconomics",
+          "definition": "以单个经济单位（居民户、厂商）为研究对象，采用个量分析法，核心是价格理论（说明价格如何解决资源配置问题）。",
+          "formulas": [],
+          "emphasis": [
+            "个量分析",
+            "价格理论"
+          ],
+          "aliases": [
+            "微观经济学"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-007",
+          "number": 7,
+          "title": "宏观经济学",
+          "english": "Macroeconomics",
+          "definition": "以整个国民经济为对象，采用总量分析法，核心是国民收入决定理论（说明资源如何实现充分利用）。",
+          "formulas": [],
+          "emphasis": [
+            "总量分析",
+            "国民收入决定理论"
+          ],
+          "aliases": [
+            "宏观经济学"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-008",
+          "number": 8,
+          "title": "边际增量分析",
+          "english": "Marginal Analysis",
+          "definition": "考察自变量每增加最后一个单位对因变量的影响（微积分中的一阶导数）。最优决策永远发生在“边际收益 = 边际成本”处，而非总量或平均量处。",
+          "formulas": [],
+          "emphasis": [
+            "最优决策永远发生在“边际收益 = 边际成本”处"
+          ],
+          "aliases": [
+            "边际增量分析"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-009",
+          "number": 9,
+          "title": "经济模型",
+          "english": "Economic Model",
+          "definition": "舍弃次要细节、仅保留核心因果关系的简化理论框架（可用文字、数学方程或几何图形表示）。模型的价值在于预测力，而非面面俱到的逼真度。",
+          "formulas": [],
+          "emphasis": [
+            "模型的价值在于预测力，而非面面俱到的逼真度"
+          ],
+          "aliases": [
+            "经济模型"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-010",
+          "number": 10,
+          "title": "内生变量与外生变量（参数）",
+          "english": "Endogenous / Exogenous",
+          "definition": "内生变量由模型内部方程求解决定（如均衡价格 P*）；外生变量/参数由模型外部给定（如税率、收入），改变外生变量才会推动均衡移动。",
+          "formulas": [
+            "P*"
+          ],
+          "emphasis": [
+            "改变外生变量才会推动均衡移动"
+          ],
+          "aliases": [
+            "内生变量与外生变量（参数）",
+            "内生变量与外生变量",
+            "内生变量",
+            "外生变量"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-011",
+          "number": 11,
+          "title": "静态、比较静态与动态分析",
+          "english": "Static / Comparative Static / Dynamic",
+          "definition": "静态分析只看单一均衡点；比较静态分析比较外生变量变化前后的两个均衡点（不问过程）；动态分析引入时间变量，追踪均衡调整的路径与过程。",
+          "formulas": [],
+          "emphasis": [
+            "不问过程",
+            "路径与过程"
+          ],
+          "aliases": [
+            "静态、比较静态与动态分析",
+            "动态分析",
+            "比较静态",
+            "静态"
+          ],
+          "relatedSceneIds": [
+            "cobweb",
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-012",
+          "number": 12,
+          "title": "理性人（经济人）假定",
+          "english": "Rational Man",
+          "definition": "假设所有经济主体在既定约束下都追求自身利益最大化。“理性”指目标与手段在逻辑上一致，不等于自私自利或全知全能。",
+          "formulas": [],
+          "emphasis": [
+            "“理性”指目标与手段在逻辑上一致，不等于自私自利或全知全能"
+          ],
+          "aliases": [
+            "理性人（经济人）假定",
+            "理性人假定"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-013",
+          "number": 13,
+          "title": "实体经济与虚拟经济",
+          "english": "Real / Virtual Economy",
+          "definition": "实体经济指物质产品与服务的生产流通；虚拟经济指股票、债券、衍生品等资本化定价系统。虚拟经济服务于实体配置，脱离实体则会引发泡沫。",
+          "formulas": [],
+          "emphasis": [
+            "虚拟经济服务于实体配置，脱离实体则会引发泡沫"
+          ],
+          "aliases": [
+            "实体经济与虚拟经济",
+            "虚拟经济",
+            "实体经济"
+          ],
+          "relatedSceneIds": [
+            "ppf"
+          ]
+        },
+        {
+          "id": "ch01-014",
+          "number": 14,
+          "title": "帕累托最优状态与制度",
+          "english": "Pareto Optimality & Institution",
+          "definition": "帕累托最优指无法在不损害他人利益的前提下使任何人变好（效率终点）；制度则是约束人际交互、降低交易成本的“游戏规则”。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "帕累托最优状态与制度",
+            "帕累托最优状态",
+            "制度"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box",
+            "ppf"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "title": "需求、供给和均衡价格",
+      "coreThesis": "价格是协调供求的“看不见的手”，弹性决定价格变动的冲击力度",
+      "terms": [
+        {
+          "id": "ch02-001",
+          "number": 15,
+          "title": "“看不见的手”与市场失灵",
+          "english": "Invisible Hand / Market Failure",
+          "definition": "亚当斯密揭示：个体追逐私利在价格引导下客观促成社会资源最优配置；但当存在垄断、外部性或信息不对称时，价格机制失效，即市场失灵。",
+          "formulas": [],
+          "emphasis": [
+            "市场失灵"
+          ],
+          "aliases": [
+            "“看不见的手”与市场失灵",
+            "看不见的手与市场失灵",
+            "看不见的手",
+            "市场失灵"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "price-control",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-002",
+          "number": 16,
+          "title": "需求、需求函数与需求曲线",
+          "english": "Demand",
+          "definition": "消费者在某一特定时期内、对应每一价格水平愿意且能够购买的商品数量。缺购买力不算需求（引出“有效需求”）；一般向右下方倾斜。",
+          "formulas": [],
+          "emphasis": [
+            "愿意且能够",
+            "缺购买力不算需求（引出“有效需求”）"
+          ],
+          "aliases": [
+            "需求、需求函数与需求曲线",
+            "需求函数",
+            "需求曲线",
+            "需求"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "price-control",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-003",
+          "number": 17,
+          "title": "需求定理",
+          "english": "Law of Demand",
+          "definition": "其他条件不变时，商品价格与需求量呈反向变动（吉芬品与部分炫耀性商品除外）。",
+          "formulas": [],
+          "emphasis": [
+            "反向变动"
+          ],
+          "aliases": [
+            "需求定理"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "price-control",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-004",
+          "number": 18,
+          "title": "需求量的变动 vs 需求的变动",
+          "english": "Movement along vs Shift",
+          "definition": "自身价格变化引起点沿着同一条曲线移动（需求量变动）；收入、偏好、相关品价格等非价格因素引起整条曲线平移（需求变动）。",
+          "formulas": [],
+          "emphasis": [
+            "点沿着同一条曲线移动",
+            "整条曲线平移"
+          ],
+          "aliases": [
+            "需求量的变动 vs 需求的变动",
+            "需求量的变动",
+            "需求的变动"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "price-control",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-005",
+          "number": 19,
+          "title": "供给、供给函数与供给定理",
+          "english": "Supply",
+          "definition": "厂商在特定时期内、对应每一价格水平愿意且能够提供的商品数量；一般而言价格越高供给量越大，曲线向右上方倾斜。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "供给、供给函数与供给定理",
+            "供给定理",
+            "供给函数",
+            "供给"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "price-control",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-006",
+          "number": 20,
+          "title": "供给量的变动 vs 供给的变动",
+          "english": "Movement vs Shift in Supply",
+          "definition": "自身价格变化引发点沿着供给曲线移动；技术进步、要素成本、税率变化引发整条供给曲线平移。",
+          "formulas": [],
+          "emphasis": [
+            "点沿着供给曲线移动",
+            "整条供给曲线平移"
+          ],
+          "aliases": [
+            "供给量的变动 vs 供给的变动",
+            "供给量的变动",
+            "供给的变动"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "price-control",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-007",
+          "number": 21,
+          "title": "均衡、局部均衡与一般均衡",
+          "english": "Equilibrium",
+          "definition": "经济力量势均力敌、不再自发变动的状态。局部均衡只看单一市场（马歇尔）；一般均衡同时考察所有市场联动出清（瓦尔拉斯）。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "均衡、局部均衡与一般均衡",
+            "局部均衡",
+            "一般均衡",
+            "均衡"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box",
+            "market-equilibrium",
+            "price-control"
+          ]
+        },
+        {
+          "id": "ch02-008",
+          "number": 22,
+          "title": "均衡价格与均衡数量（市场出清）",
+          "english": "Market Clearing",
+          "definition": "需求曲线与供给曲线交点对应的价格 P* 与数量 Q*，此时 Qd = Qs，既无积压也无排队，即市场出清。",
+          "formulas": [
+            "P*",
+            "Q*",
+            "Qd = Qs"
+          ],
+          "emphasis": [
+            "既无积压也无排队，即市场出清"
+          ],
+          "aliases": [
+            "均衡价格与均衡数量（市场出清）",
+            "均衡价格与均衡数量",
+            "均衡价格",
+            "均衡数量"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "price-control",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-009",
+          "number": 23,
+          "title": "供求定理",
+          "english": "Law of Supply and Demand",
+          "definition": "需求增加推高 P* 与 Q*；供给增加压低 P*、推高 Q*。价格是供求缺口的温度计。",
+          "formulas": [
+            "P*",
+            "Q*"
+          ],
+          "emphasis": [
+            "价格是供求缺口的温度计"
+          ],
+          "aliases": [
+            "供求定理"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "price-control",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-010",
+          "number": 24,
+          "title": "商品过剩与商品短缺",
+          "english": "Surplus & Shortage",
+          "definition": "价格高于 P* 时 Qs > Qd，出现过剩（超额供给），迫使降价；价格低于 P* 时 Qd > Qs，出现短缺（超额需求），迫使涨价。",
+          "formulas": [
+            "P*",
+            "Qs > Qd",
+            "Qd > Qs"
+          ],
+          "emphasis": [
+            "过剩（超额供给）",
+            "短缺（超额需求）"
+          ],
+          "aliases": [
+            "商品过剩与商品短缺",
+            "商品短缺",
+            "商品过剩"
+          ],
+          "relatedSceneIds": [
+            "price-control",
+            "market-equilibrium",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-011",
+          "number": 25,
+          "title": "弹性、弧弹性与点弹性",
+          "english": "Elasticity (Arc / Point)",
+          "definition": "因变量变动百分比对自变量变动百分比的比率（无量纲）。弧弹性用中点公式测算区间平均反应；点弹性 e = (dQ/dP)(P/Q) 测算切线瞬时反应。",
+          "formulas": [
+            "e = (dQ/dP)(P/Q)"
+          ],
+          "emphasis": [
+            "中点公式"
+          ],
+          "aliases": [
+            "弹性、弧弹性与点弹性",
+            "点弹性",
+            "弧弹性",
+            "弹性"
+          ],
+          "relatedSceneIds": [
+            "elasticity-revenue",
+            "market-equilibrium",
+            "price-control"
+          ]
+        },
+        {
+          "id": "ch02-012",
+          "number": 26,
+          "title": "需求的价格弹性",
+          "english": "Price Elasticity of Demand (ed)",
+          "definition": "衡量需求量对价格变动的敏感度（通常取正值）：ed > 1 富有弹性（降价增收）；ed < 1 缺乏弹性（涨价增收）；ed = 1 单位弹性；ed = ∞ 完全弹性；ed = 0 完全无弹性。",
+          "formulas": [
+            "ed > 1",
+            "ed < 1",
+            "ed = 1",
+            "ed = ∞",
+            "ed = 0"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "需求的价格弹性"
+          ],
+          "relatedSceneIds": [
+            "elasticity-revenue",
+            "market-equilibrium",
+            "price-control"
+          ]
+        },
+        {
+          "id": "ch02-013",
+          "number": 27,
+          "title": "供给的价格弹性",
+          "english": "Price Elasticity of Supply (es)",
+          "definition": "供给量变动百分比与价格变动百分比之比。调整时间越长、产能越容易扩张，供给弹性越大。",
+          "formulas": [],
+          "emphasis": [
+            "调整时间越长、产能越容易扩张，供给弹性越大"
+          ],
+          "aliases": [
+            "供给的价格弹性"
+          ],
+          "relatedSceneIds": [
+            "elasticity-revenue",
+            "market-equilibrium",
+            "price-control"
+          ]
+        },
+        {
+          "id": "ch02-014",
+          "number": 28,
+          "title": "需求的交叉价格弹性",
+          "english": "Cross-Price Elasticity (eXY)",
+          "definition": "商品 Y 价格变动引起商品 X 需求量变动的比率。eXY > 0 为替代品（如咖啡与茶）；eXY < 0 为互补品（如汽车与汽油）；eXY = 0 为无关品。",
+          "formulas": [
+            "Y",
+            "X",
+            "eXY > 0",
+            "eXY < 0",
+            "eXY = 0"
+          ],
+          "emphasis": [
+            "eXY > 0 为替代品（如咖啡与茶）；eXY < 0 为互补品（如汽车与汽油）；eXY = 0 为无关品"
+          ],
+          "aliases": [
+            "需求的交叉价格弹性"
+          ],
+          "relatedSceneIds": [
+            "elasticity-revenue",
+            "market-equilibrium",
+            "price-control"
+          ]
+        },
+        {
+          "id": "ch02-015",
+          "number": 29,
+          "title": "需求的收入弹性与恩格尔定律",
+          "english": "Income Elasticity & Engel's Law",
+          "definition": "eM > 0 为正常品（其中 0 < eM < 1 为必需品，eM > 1 为奢侈品）；eM < 0 为劣等品。恩格尔定律指出：随收入增加，食物支出的收入弹性小于1，食物占比下降。",
+          "formulas": [
+            "eM > 0",
+            "0 < eM < 1",
+            "eM > 1",
+            "eM < 0"
+          ],
+          "emphasis": [
+            "随收入增加，食物支出的收入弹性小于1，食物占比下降"
+          ],
+          "aliases": [
+            "需求的收入弹性与恩格尔定律",
+            "需求的收入弹性",
+            "恩格尔定律"
+          ],
+          "relatedSceneIds": [
+            "elasticity-revenue",
+            "market-equilibrium",
+            "price-control"
+          ]
+        },
+        {
+          "id": "ch02-016",
+          "number": 30,
+          "title": "最高限价与最低限价",
+          "english": "Price Ceiling & Price Floor",
+          "definition": "政府规定的法定价格边界：最高限价（限制价格）低于 P*，必致长期短缺与黑市；最低限价（支持价格）高于 P*，必致长期过剩与政府收购负担。",
+          "formulas": [
+            "P*"
+          ],
+          "emphasis": [
+            "长期短缺与黑市",
+            "长期过剩与政府收购负担"
+          ],
+          "aliases": [
+            "最高限价与最低限价",
+            "最低限价",
+            "最高限价"
+          ],
+          "relatedSceneIds": [
+            "price-control",
+            "market-equilibrium",
+            "elasticity-revenue"
+          ]
+        },
+        {
+          "id": "ch02-017",
+          "number": 31,
+          "title": "“谷贱伤农”",
+          "english": "Cheap Grain Hurts Farmers",
+          "definition": "农产品需求缺乏弹性（ed < 1），丰收导致供给曲线右移时，价格暴跌幅度远超销量增加幅度，总收益 TR = PQ 反而大幅萎缩。",
+          "formulas": [
+            "ed < 1",
+            "TR = PQ"
+          ],
+          "emphasis": [
+            "总收益 TR = PQ 反而大幅萎缩"
+          ],
+          "aliases": [
+            "“谷贱伤农”",
+            "谷贱伤农"
+          ],
+          "relatedSceneIds": [
+            "elasticity-revenue",
+            "market-equilibrium",
+            "price-control"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "title": "消费者选择",
+      "coreThesis": "消费者在预算线内寻找切点，实现“最后一元钱的边际效用相等”",
+      "terms": [
+        {
+          "id": "ch03-001",
+          "number": 32,
+          "title": "效用与基数/序数效用论",
+          "english": "Utility (Cardinal vs Ordinal)",
+          "definition": "消费者消费商品获得的心理满足感。基数论假定效用可加总计量（如 10 效用单位）；序数论只需比较“谁更偏好”的排序即可，现代微观以序数论为基础。",
+          "formulas": [],
+          "emphasis": [
+            "现代微观以序数论为基础"
+          ],
+          "aliases": [
+            "效用与基数/序数效用论",
+            "序数效用论",
+            "效用",
+            "基数"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-002",
+          "number": 33,
+          "title": "总效用 (TU) 与边际效用 (MU)",
+          "english": "Total & Marginal Utility",
+          "definition": "TU 是消费一定量商品的总满足感；MU = dTU/dQ 是每多消费一单位带来的增量。当 MU = 0 时，TU 达到最大值。",
+          "formulas": [
+            "TU",
+            "MU = dTU/dQ",
+            "MU = 0"
+          ],
+          "emphasis": [
+            "当 MU = 0 时，TU 达到最大值"
+          ],
+          "aliases": [
+            "总效用 (TU) 与边际效用 (MU)",
+            "总效用 与边际效用",
+            "边际效用",
+            "总效用"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-003",
+          "number": 34,
+          "title": "边际效用递减规律",
+          "english": "Law of Diminishing MU",
+          "definition": "连续消费同一种商品时，每新增一单位带来的满足感逐步下降。这是需求曲线向右下方倾斜的心理根源。",
+          "formulas": [],
+          "emphasis": [
+            "这是需求曲线向右下方倾斜的心理根源"
+          ],
+          "aliases": [
+            "边际效用递减规律"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-004",
+          "number": 35,
+          "title": "货币的边际效用 (λ)",
+          "english": "Marginal Utility of Money",
+          "definition": "多拥有1元钱所带来的效用增量（基数论通常假定其为常数）。它是把主观“效用”换算成客观“价格”的汇率。",
+          "formulas": [],
+          "emphasis": [
+            "它是把主观“效用”换算成客观“价格”的汇率"
+          ],
+          "aliases": [
+            "货币的边际效用 (λ)",
+            "货币的边际效用"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-005",
+          "number": 36,
+          "title": "消费者均衡",
+          "english": "Consumer Equilibrium",
+          "definition": "花完所有预算使效用最大化的状态。基数论条件：MUᵢ / Pᵢ = λ；序数论条件：MRS₁₂ = P₁ / P₂。本质：花在每种商品上的最后一元钱效用相等。",
+          "formulas": [
+            "MUᵢ / Pᵢ = λ",
+            "MRS₁₂ = P₁ / P₂"
+          ],
+          "emphasis": [
+            "本质：花在每种商品上的最后一元钱效用相等"
+          ],
+          "aliases": [
+            "消费者均衡"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "market-equilibrium",
+            "marginal-utility"
+          ]
+        },
+        {
+          "id": "ch03-006",
+          "number": 37,
+          "title": "支付意愿与消费者剩余 (CS)",
+          "english": "WTP & Consumer Surplus",
+          "definition": "支付意愿是买者愿付的最高价；消费者剩余 = 支付意愿 − 实际支付价格（需求曲线以下、价格线以上的面积）。衡量的不是“省了多少钱”，而是交易带来的净福利。",
+          "formulas": [],
+          "emphasis": [
+            "衡量的不是“省了多少钱”，而是交易带来的净福利"
+          ],
+          "aliases": [
+            "支付意愿与消费者剩余 (CS)",
+            "支付意愿与消费者剩余",
+            "消费者剩余",
+            "支付意愿"
+          ],
+          "relatedSceneIds": [
+            "consumer-surplus",
+            "consumer-choice",
+            "marginal-utility"
+          ]
+        },
+        {
+          "id": "ch03-007",
+          "number": 38,
+          "title": "偏好及其三大假定",
+          "english": "Preferences",
+          "definition": "消费者对商品组合的排序能力，满足：完全性（任意两组都能比）、可传递性（A≻B, B≻C ⇒ A≻C，防循环）、非饱和性（多多益善）。",
+          "formulas": [
+            "A≻B, B≻C ⇒ A≻C"
+          ],
+          "emphasis": [
+            "完全性",
+            "可传递性",
+            "非饱和性"
+          ],
+          "aliases": [
+            "偏好及其三大假定",
+            "其三大假定",
+            "偏好"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-008",
+          "number": 39,
+          "title": "“好的东西” vs “坏的东西”",
+          "english": "Goods vs Bads",
+          "definition": "多消费能增加效用的是 goods（如美食）；多消费反而降低效用的是 bads（如噪音、污染），后者无差异曲线向右上方倾斜。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "“好的东西” vs “坏的东西”",
+            "好的东西 vs 坏的东西",
+            "好的东西",
+            "坏的东西"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-009",
+          "number": 40,
+          "title": "无差异曲线与效用函数",
+          "english": "Indifference Curve",
+          "definition": "带来相同满足程度的所有商品组合的连线。任意两条无差异曲线永不相交（由可传递性与非饱和性保证），离原点越远效用越高。",
+          "formulas": [],
+          "emphasis": [
+            "任意两条无差异曲线永不相交（由可传递性与非饱和性保证）"
+          ],
+          "aliases": [
+            "无差异曲线与效用函数",
+            "无差异曲线",
+            "效用函数"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-010",
+          "number": 41,
+          "title": "边际替代率 (MRS) 及递减规律",
+          "english": "Marginal Rate of Substitution",
+          "definition": "保持效用不变时，增加1单位商品1必须放弃的商品2数量：MRS₁₂ = −dX₂/dX₁ = MU₁/MU₂。因对稀缺品更珍视，MRS 递减，决定曲线凸向原点。",
+          "formulas": [
+            "MRS₁₂ = −dX₂/dX₁ = MU₁/MU₂"
+          ],
+          "emphasis": [
+            "凸向原点"
+          ],
+          "aliases": [
+            "边际替代率 (MRS) 及递减规律",
+            "边际替代率 及递减规律",
+            "边际替代率",
+            "递减规律"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-011",
+          "number": 42,
+          "title": "完全替代品与完全互补品",
+          "english": "Perfect Substitutes & Complements",
+          "definition": "完全替代品（如不同面值硬币）无差异曲线为斜率恒定的直线；完全互补品（如左脚鞋与右脚鞋）无差异曲线为L形直角折线。",
+          "formulas": [],
+          "emphasis": [
+            "斜率恒定的直线",
+            "L形直角折线"
+          ],
+          "aliases": [
+            "完全替代品与完全互补品",
+            "完全替代品",
+            "完全互补品"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-012",
+          "number": 43,
+          "title": "预算线与预算可行集",
+          "english": "Budget Line & Budget Set",
+          "definition": "预算线 P₁X₁ + P₂X₂ = I 表示花光收入的边界，斜率绝对值为 P₁/P₂（相对价格）；线及其左下三角形区域构成预算可行集。",
+          "formulas": [
+            "P₁X₁ + P₂X₂ = I",
+            "P₁/P₂"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "预算线与预算可行集",
+            "预算可行集",
+            "预算线"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-013",
+          "number": 44,
+          "title": "价格-消费曲线与收入-消费曲线",
+          "english": "PCC & ICC",
+          "definition": "PCC 是仅一种商品价格变动时所有均衡点的连线（用于推导个人需求曲线）；ICC 是仅收入变动时均衡点的连线（用于推导恩格尔曲线）。",
+          "formulas": [],
+          "emphasis": [
+            "个人需求曲线",
+            "恩格尔曲线"
+          ],
+          "aliases": [
+            "价格-消费曲线与收入-消费曲线",
+            "价格-消费曲线",
+            "收入-消费曲线"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-014",
+          "number": 45,
+          "title": "恩格尔曲线",
+          "english": "Engel Curve",
+          "definition": "反映收入与某种商品均衡购买量之间关系的曲线。斜率为正代表正常品，斜率为负代表劣等品。",
+          "formulas": [],
+          "emphasis": [
+            "斜率为正代表正常品，斜率为负代表劣等品"
+          ],
+          "aliases": [
+            "恩格尔曲线"
+          ],
+          "relatedSceneIds": [
+            "price-consumption-curve",
+            "consumer-choice",
+            "marginal-utility"
+          ]
+        },
+        {
+          "id": "ch03-015",
+          "number": 46,
+          "title": "总效应、替代效应与收入效应",
+          "english": "Total, Substitution & Income Effects",
+          "definition": "降价引起购买量变化的总效应可拆为两步：替代效应（相对变便宜，沿原无差异曲线多买，恒为负向）+ 收入效应（实际购买力提高，向更高曲线跳跃）。",
+          "formulas": [],
+          "emphasis": [
+            "替代效应",
+            "收入效应"
+          ],
+          "aliases": [
+            "总效应、替代效应与收入效应",
+            "收入效应",
+            "替代效应",
+            "总效应"
+          ],
+          "relatedSceneIds": [
+            "income-substitution",
+            "consumer-choice",
+            "marginal-utility"
+          ]
+        },
+        {
+          "id": "ch03-016",
+          "number": 47,
+          "title": "补偿预算线",
+          "english": "Compensating Budget Line",
+          "definition": "平行移动新预算线使其切于原无差异曲线的辅助线，专门用来剥离实际收入变化、纯化出替代效应。",
+          "formulas": [],
+          "emphasis": [
+            "剥离实际收入变化、纯化出替代效应"
+          ],
+          "aliases": [
+            "补偿预算线"
+          ],
+          "relatedSceneIds": [
+            "income-substitution",
+            "consumer-choice",
+            "marginal-utility"
+          ]
+        },
+        {
+          "id": "ch03-017",
+          "number": 48,
+          "title": "吉芬品（吉芬难题）",
+          "english": "Giffen Good",
+          "definition": "一种特殊的劣等品，其负向收入效应的绝对值超过了正向替代效应，导致价格上涨需求量反而增加，需求曲线向右上方倾斜。",
+          "formulas": [],
+          "emphasis": [
+            "负向收入效应的绝对值超过了正向替代效应"
+          ],
+          "aliases": [
+            "吉芬品（吉芬难题）",
+            "吉芬品"
+          ],
+          "relatedSceneIds": [
+            "giffen-good",
+            "consumer-choice",
+            "marginal-utility"
+          ]
+        },
+        {
+          "id": "ch03-018",
+          "number": 49,
+          "title": "市场需求曲线",
+          "english": "Market Demand Curve",
+          "definition": "同一价格下所有消费者个人需求量的水平加总（数量相加，而非价格相加）。",
+          "formulas": [],
+          "emphasis": [
+            "水平加总"
+          ],
+          "aliases": [
+            "市场需求曲线"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "consumer-choice",
+            "marginal-utility"
+          ]
+        },
+        {
+          "id": "ch03-019",
+          "number": 50,
+          "title": "完全信息、不确定性与彩票",
+          "english": "Uncertainty & Lottery",
+          "definition": "不确定性指未来结果有多种可能；若各结果概率已知则称为风险，经济学用“彩票”模型 L = (p₁, W₁; ...; pₙ, Wₙ) 形式化描述风险资产。",
+          "formulas": [
+            "L = (p₁, W₁; ...; pₙ, Wₙ)"
+          ],
+          "emphasis": [
+            "风险"
+          ],
+          "aliases": [
+            "完全信息、不确定性与彩票",
+            "不确定性",
+            "完全信息",
+            "彩票"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-020",
+          "number": 51,
+          "title": "期望效用与期望值的效用",
+          "english": "Expected Utility vs Utility of EV",
+          "definition": "期望效用 E[u(W)] 是各结果效用的概率加权；期望值的效用 u(E[W]) 是确定拿到均值财富的效用。两者之差揭示了人对风险的态度。",
+          "formulas": [
+            "E[u(W)]",
+            "u(E[W])"
+          ],
+          "emphasis": [
+            "两者之差揭示了人对风险的态度"
+          ],
+          "aliases": [
+            "期望效用与期望值的效用",
+            "期望值的效用",
+            "期望效用"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        },
+        {
+          "id": "ch03-021",
+          "number": 52,
+          "title": "风险态度与精算公平保险",
+          "english": "Risk Attitudes & Fair Insurance",
+          "definition": "若 u(E[W]) > E[u(W)]（效用函数凹）为风险回避者（愿买精算公平保险，即保费等于期望赔付）；凸函数为风险爱好者；线性函数为风险中立者。",
+          "formulas": [
+            "u(E[W]) > E[u(W)]"
+          ],
+          "emphasis": [
+            "风险回避者"
+          ],
+          "aliases": [
+            "风险态度与精算公平保险",
+            "精算公平保险",
+            "风险态度"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "marginal-utility",
+            "consumer-surplus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "title": "生产技术",
+      "coreThesis": "生产函数刻画技术约束，短期看边际报酬递减，长期看规模报酬",
+      "terms": [
+        {
+          "id": "ch04-001",
+          "number": 53,
+          "title": "厂商（企业组织形式）",
+          "english": "Firm (Sole / Partnership / Corporation)",
+          "definition": "做统一生产决策的经济单位，分为个人企业（无限责任）、合伙制（连带无限责任）、公司制（法人独立、有限责任，最易融资扩张）；公司融资靠债券与股票。",
+          "formulas": [],
+          "emphasis": [
+            "公司制（法人独立、有限责任，最易融资扩张）"
+          ],
+          "aliases": [
+            "厂商（企业组织形式）",
+            "厂商"
+          ],
+          "relatedSceneIds": [
+            "production-stages",
+            "isoquant",
+            "returns-to-scale"
+          ]
+        },
+        {
+          "id": "ch04-002",
+          "number": 54,
+          "title": "利润最大化目标与委托-代理关系",
+          "english": "Profit Maximization & Principal-Agent",
+          "definition": "古典假设厂商以利润最大为唯一目标；但现代公司所有权与经营权分离，产生股东（委托人）与经理（代理人）目标不一致的委托-代理问题。",
+          "formulas": [],
+          "emphasis": [
+            "委托-代理问题"
+          ],
+          "aliases": [
+            "利润最大化目标与委托-代理关系",
+            "委托-代理关系",
+            "利润最大化目标"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "production-stages",
+            "isoquant"
+          ]
+        },
+        {
+          "id": "ch04-003",
+          "number": 55,
+          "title": "生产要素与生产函数",
+          "english": "Factors & Production Function",
+          "definition": "四大生产要素：劳动、土地、资本、企业家才能。生产函数 Q = f(L, K) 表示在既定技术下，一定投入所能产出的最大产量。",
+          "formulas": [
+            "Q = f(L, K)"
+          ],
+          "emphasis": [
+            "劳动、土地、资本、企业家才能",
+            "最大"
+          ],
+          "aliases": [
+            "生产要素与生产函数",
+            "生产函数",
+            "生产要素"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "production-stages",
+            "isoquant"
+          ]
+        },
+        {
+          "id": "ch04-004",
+          "number": 56,
+          "title": "短期 vs 长期",
+          "english": "Short Run vs Long Run",
+          "definition": "不是按日历天数划分，而是按要素能否全部调整划分：短期至少有一种固定投入（通常为资本 K）；长期所有投入皆可变。",
+          "formulas": [
+            "K"
+          ],
+          "emphasis": [
+            "不是按日历天数划分，而是按要素能否全部调整划分"
+          ],
+          "aliases": [
+            "短期 vs 长期",
+            "长期",
+            "短期"
+          ],
+          "relatedSceneIds": [
+            "production-stages",
+            "isoquant",
+            "returns-to-scale"
+          ]
+        },
+        {
+          "id": "ch04-005",
+          "number": 57,
+          "title": "总产量、平均产量与边际产量",
+          "english": "TP, AP & MP",
+          "definition": "AP_L = TP/L，MP_L = dTP/dL。MP 永远穿过 AP 的最高点；MP = 0 时 TP 达最大。",
+          "formulas": [
+            "AP_L = TP/L",
+            "MP_L = dTP/dL",
+            "MP",
+            "AP",
+            "MP = 0",
+            "TP"
+          ],
+          "emphasis": [
+            "MP 永远穿过 AP 的最高点"
+          ],
+          "aliases": [
+            "总产量、平均产量与边际产量",
+            "边际产量",
+            "平均产量",
+            "总产量"
+          ],
+          "relatedSceneIds": [
+            "production-stages",
+            "isoquant",
+            "returns-to-scale"
+          ]
+        },
+        {
+          "id": "ch04-006",
+          "number": 58,
+          "title": "边际报酬递减规律",
+          "english": "Law of Diminishing Marginal Returns",
+          "definition": "技术不变且其它要素固定时，连续追加一种可变要素，其边际产量先增后减。前提是“存在固定要素且技术不变”。",
+          "formulas": [],
+          "emphasis": [
+            "前提是“存在固定要素且技术不变”"
+          ],
+          "aliases": [
+            "边际报酬递减规律"
+          ],
+          "relatedSceneIds": [
+            "production-stages",
+            "isoquant",
+            "returns-to-scale"
+          ]
+        },
+        {
+          "id": "ch04-007",
+          "number": 59,
+          "title": "短期生产的三个阶段",
+          "english": "Three Stages of Production",
+          "definition": "阶段Ⅰ（AP 上升至顶）：固定要素过剩；阶段Ⅲ（MP < 0）：可变要素拥挤。理性厂商必在第Ⅱ阶段（AP 最高点至 MP = 0 之间）生产。",
+          "formulas": [
+            "AP",
+            "MP < 0",
+            "MP = 0"
+          ],
+          "emphasis": [
+            "理性厂商必在第Ⅱ阶段（AP 最高点至 MP = 0 之间）生产"
+          ],
+          "aliases": [
+            "短期生产的三个阶段"
+          ],
+          "relatedSceneIds": [
+            "production-stages",
+            "isoquant",
+            "returns-to-scale"
+          ]
+        },
+        {
+          "id": "ch04-008",
+          "number": 60,
+          "title": "等产量曲线",
+          "english": "Isoquant",
+          "definition": "能生产出相同产量的所有劳动与资本组合的轨迹，相当于生产领域的“无差异曲线”，凸向原点且不相交。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "等产量曲线"
+          ],
+          "relatedSceneIds": [
+            "isoquant",
+            "production-stages",
+            "returns-to-scale"
+          ]
+        },
+        {
+          "id": "ch04-009",
+          "number": 61,
+          "title": "边际技术替代率 (MRTS)",
+          "english": "Marginal Rate of Technical Substitution",
+          "definition": "保持产量不变，增加1单位劳动可替代的资本量：MRTS_LK = −dK/dL = MP_L / MP_K。因边际报酬递减，MRTS 递减。",
+          "formulas": [
+            "MRTS_LK = −dK/dL = MP_L / MP_K"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "边际技术替代率 (MRTS)",
+            "边际技术替代率"
+          ],
+          "relatedSceneIds": [
+            "isoquant",
+            "production-stages",
+            "returns-to-scale"
+          ]
+        },
+        {
+          "id": "ch04-010",
+          "number": 62,
+          "title": "三类典型生产函数",
+          "english": "Linear / Leontief / Cobb-Douglas",
+          "definition": "固定替代比例（线性 Q=aL+bK）；固定投入比例（里昂惕夫 Q=min{L/u, K/v}，L形直角）；柯布-道格拉斯 Q=AL^α K^β（产出弹性由 α, β 决定）。",
+          "formulas": [
+            "Q=aL+bK",
+            "Q=min{L/u, K/v}",
+            "Q=AL^α K^β"
+          ],
+          "emphasis": [
+            "柯布-道格拉斯 Q=AL^α K^β（产出弹性由 α, β 决定）"
+          ],
+          "aliases": [
+            "三类典型生产函数"
+          ],
+          "relatedSceneIds": [
+            "production-stages",
+            "isoquant",
+            "returns-to-scale"
+          ]
+        },
+        {
+          "id": "ch04-011",
+          "number": 63,
+          "title": "规模报酬（齐次生产函数）",
+          "english": "Returns to Scale",
+          "definition": "所有要素按同比例 λ 增加时，产量增幅大于 λ 为递增、等于 λ 为不变、小于 λ 为递减。对 C-D 函数：α+β >1, =1, <1 分别对应递增、不变、递减。",
+          "formulas": [
+            "λ",
+            "α+β >1, =1, <1"
+          ],
+          "emphasis": [
+            "α+β >1, =1, <1 分别对应递增、不变、递减"
+          ],
+          "aliases": [
+            "规模报酬（齐次生产函数）",
+            "规模报酬"
+          ],
+          "relatedSceneIds": [
+            "returns-to-scale",
+            "production-stages",
+            "isoquant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "title": "成本",
+      "coreThesis": "经济学只看机会成本，长期平均成本是无数短期成本曲线的包络线",
+      "terms": [
+        {
+          "id": "ch05-001",
+          "number": 64,
+          "title": "机会成本",
+          "english": "Opportunity Cost",
+          "definition": "将一定资源用于某一用途所放弃的其他所有用途中的最高收益。一切经济决策的真正标尺。",
+          "formulas": [],
+          "emphasis": [
+            "其他所有用途中的最高收益",
+            "一切经济决策的真正标尺"
+          ],
+          "aliases": [
+            "机会成本"
+          ],
+          "relatedSceneIds": [
+            "short-run-costs",
+            "ppf",
+            "long-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-002",
+          "number": 65,
+          "title": "显成本、隐成本与经济成本",
+          "english": "Explicit / Implicit / Economic Cost",
+          "definition": "显成本是账面真金白银的支出（会计成本）；隐成本是厂商自有要素（如自有资金、房产、老板时间）的机会成本。经济成本 = 显成本 + 隐成本。",
+          "formulas": [],
+          "emphasis": [
+            "经济成本 = 显成本 + 隐成本"
+          ],
+          "aliases": [
+            "显成本、隐成本与经济成本",
+            "经济成本",
+            "显成本",
+            "隐成本"
+          ],
+          "relatedSceneIds": [
+            "short-run-costs",
+            "long-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-003",
+          "number": 66,
+          "title": "会计利润、经济利润与正常利润",
+          "english": "Accounting / Economic / Normal Profit",
+          "definition": "正常利润是企业家才能的报酬，属于隐成本。经济利润（超额利润） = 总收益 − 经济成本。经济利润为零时，企业仍赚取了正常的行业平均回报。",
+          "formulas": [],
+          "emphasis": [
+            "隐成本",
+            "经济利润（超额利润） = 总收益 − 经济成本"
+          ],
+          "aliases": [
+            "会计利润、经济利润与正常利润",
+            "经济利润",
+            "正常利润",
+            "会计利润"
+          ],
+          "relatedSceneIds": [
+            "short-run-costs",
+            "long-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-004",
+          "number": 67,
+          "title": "沉没成本",
+          "english": "Sunk Cost",
+          "definition": "已经发生且无论未来如何决策都无法收回的支出。理性决策必须彻底忽略沉没成本，只看未来边际收益与边际成本。",
+          "formulas": [],
+          "emphasis": [
+            "理性决策必须彻底忽略沉没成本"
+          ],
+          "aliases": [
+            "沉没成本"
+          ],
+          "relatedSceneIds": [
+            "short-run-costs",
+            "long-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-005",
+          "number": 68,
+          "title": "等成本线与对偶最优条件",
+          "english": "Isocost Line & Duality",
+          "definition": "等成本线 C = wL + rK。无论“既定产量下成本最小”还是“既定成本下产量最大”，最优条件均是两线相切：MRTS_LK = MP_L/MP_K = w/r。",
+          "formulas": [
+            "C = wL + rK",
+            "MRTS_LK = MP_L/MP_K = w/r"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "等成本线与对偶最优条件",
+            "对偶最优条件",
+            "等成本线"
+          ],
+          "relatedSceneIds": [
+            "isoquant",
+            "short-run-costs",
+            "long-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-006",
+          "number": 69,
+          "title": "扩展线",
+          "english": "Expansion Path",
+          "definition": "要素价格不变时，随生产规模扩大，所有等产量线与等成本线切点的连线。它是长期成本曲线得以推导的技术路径。",
+          "formulas": [],
+          "emphasis": [
+            "它是长期成本曲线得以推导的技术路径"
+          ],
+          "aliases": [
+            "扩展线"
+          ],
+          "relatedSceneIds": [
+            "isoquant",
+            "short-run-costs",
+            "long-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-007",
+          "number": 70,
+          "title": "短期成本七大概念",
+          "english": "TFC, TVC, TC, AFC, AVC, AC, MC",
+          "definition": "TC = TFC + TVC；AC = AFC + AVC；MC = dTC/dQ = dTVC/dQ。U形 MC 依次穿过 AVC 和 AC 的最低点，且 MC 与 MP 呈镜像倒挂关系。",
+          "formulas": [
+            "TC = TFC + TVC",
+            "AC = AFC + AVC",
+            "MC = dTC/dQ = dTVC/dQ",
+            "MC",
+            "AVC",
+            "AC",
+            "MP"
+          ],
+          "emphasis": [
+            "U形 MC 依次穿过 AVC 和 AC 的最低点"
+          ],
+          "aliases": [
+            "短期成本七大概念"
+          ],
+          "relatedSceneIds": [
+            "short-run-costs",
+            "long-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-008",
+          "number": 71,
+          "title": "长期成本与包络线",
+          "english": "LTC, LAC, LMC & Envelope",
+          "definition": "LTC 是所有 STC 的下包络线；LAC 是所有 SAC 的下包络线（仅在 LAC 最低点切于对应 SAC 的最低点）。",
+          "formulas": [
+            "LTC",
+            "STC",
+            "LAC",
+            "SAC"
+          ],
+          "emphasis": [
+            "仅在 LAC 最低点切于对应 SAC 的最低点"
+          ],
+          "aliases": [
+            "长期成本与包络线",
+            "长期成本",
+            "包络线"
+          ],
+          "relatedSceneIds": [
+            "long-run-costs",
+            "short-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-009",
+          "number": 72,
+          "title": "内在经济与内在不经济",
+          "english": "Economies & Diseconomies of Scale",
+          "definition": "厂商自身规模扩大引起的长期平均成本下降（规模经济，如分工与设备专精）或上升（规模不经济，如官僚管理低效），决定 LAC 呈 U 形。",
+          "formulas": [
+            "LAC"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "内在经济与内在不经济",
+            "内在不经济",
+            "内在经济"
+          ],
+          "relatedSceneIds": [
+            "short-run-costs",
+            "long-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-010",
+          "number": 73,
+          "title": "外在经济与外在不经济",
+          "english": "External Economies / Diseconomies",
+          "definition": "整个行业规模扩大（如产业集群共享物流、或争夺稀缺原料推高要素价）引起单个厂商 LAC 整体下移或上移。",
+          "formulas": [
+            "LAC"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "外在经济与外在不经济",
+            "外在不经济",
+            "外在经济"
+          ],
+          "relatedSceneIds": [
+            "short-run-costs",
+            "long-run-costs"
+          ]
+        },
+        {
+          "id": "ch05-011",
+          "number": 74,
+          "title": "干中学与学习曲线",
+          "english": "Learning by Doing & Learning Curve",
+          "definition": "随累计产量增加、生产经验积累导致单位成本持续下降的现象。区别于规模经济：学习曲线看“累计经验”，规模经济看“单期产能”。",
+          "formulas": [],
+          "emphasis": [
+            "累计产量",
+            "区别于规模经济：学习曲线看“累计经验”，规模经济看“单期产能”"
+          ],
+          "aliases": [
+            "干中学与学习曲线",
+            "学习曲线",
+            "干中学"
+          ],
+          "relatedSceneIds": [
+            "long-run-costs",
+            "short-run-costs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "title": "完全竞争市场",
+      "coreThesis": "价格接受者在 P = MR = MC 处生产，实现总剩余最大化与零经济利润",
+      "terms": [
+        {
+          "id": "ch06-001",
+          "number": 75,
+          "title": "市场、行业与四大市场类型",
+          "english": "Market Structures",
+          "definition": "市场是交易关系总和，行业指制造同类产品的厂商集合。按竞争程度由强到弱分为：完全竞争、垄断竞争、寡头、完全垄断。",
+          "formulas": [],
+          "emphasis": [
+            "完全竞争、垄断竞争、寡头、完全垄断"
+          ],
+          "aliases": [
+            "市场、行业与四大市场类型",
+            "四大市场类型",
+            "行业",
+            "市场"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "short-run-supply",
+            "long-run-entry-exit"
+          ]
+        },
+        {
+          "id": "ch06-002",
+          "number": 76,
+          "title": "完全竞争市场的四个条件",
+          "english": "Perfect Competition",
+          "definition": "大量买者与卖者、产品完全同质、资源完全自由流动、信息完全对称。现实中最接近农产品与大宗金融市场。",
+          "formulas": [],
+          "emphasis": [
+            "大量买者与卖者、产品完全同质、资源完全自由流动、信息完全对称"
+          ],
+          "aliases": [
+            "完全竞争市场的四个条件"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "short-run-supply",
+            "long-run-entry-exit"
+          ]
+        },
+        {
+          "id": "ch06-003",
+          "number": 77,
+          "title": "价格接受者",
+          "english": "Price Taker",
+          "definition": "单个厂商产量微不足道，只能被动接受市场价格，其面对的需求曲线为水平线：P = AR = MR。",
+          "formulas": [
+            "P = AR = MR"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "价格接受者"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "short-run-supply",
+            "long-run-entry-exit"
+          ]
+        },
+        {
+          "id": "ch06-004",
+          "number": 78,
+          "title": "利润最大化条件",
+          "english": "Profit Maximization (MR = MC)",
+          "definition": "一阶条件 MR = MC（完全竞争下即 P = MC）；二阶条件 MR' < MC'（保证是利润极大而非极小）。",
+          "formulas": [
+            "MR = MC",
+            "P = MC",
+            "MR' < MC'"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "利润最大化条件"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "short-run-supply",
+            "long-run-entry-exit"
+          ]
+        },
+        {
+          "id": "ch06-005",
+          "number": 79,
+          "title": "收支相抵点与停止营业点",
+          "english": "Break-even & Shutdown Point",
+          "definition": "收支相抵点：P = min SAC（经济利润为零）。停止营业点：P = min AVC；只要价格能覆盖平均可变成本（P > min AVC），亏损也应继续生产以分摊固定成本。",
+          "formulas": [
+            "P = min SAC",
+            "P = min AVC"
+          ],
+          "emphasis": [
+            "只要价格能覆盖平均可变成本（P > min AVC），亏损也应继续生产以分摊固定成本"
+          ],
+          "aliases": [
+            "收支相抵点与停止营业点",
+            "收支相抵点",
+            "停止营业点"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "short-run-supply",
+            "long-run-entry-exit"
+          ]
+        },
+        {
+          "id": "ch06-006",
+          "number": 80,
+          "title": "短期供给曲线与生产者剩余 (PS)",
+          "english": "Short-run Supply & Producer Surplus",
+          "definition": "厂商短期供给曲线即 SMC ≥ min AVC 的上升段。生产者剩余是价格线以下、供给曲线以上的面积（等于 TR − TVC）。",
+          "formulas": [
+            "SMC ≥ min AVC",
+            "TR − TVC"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "短期供给曲线与生产者剩余 (PS)",
+            "短期供给曲线与生产者剩余",
+            "短期供给曲线",
+            "生产者剩余"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "short-run-supply",
+            "market-equilibrium"
+          ]
+        },
+        {
+          "id": "ch06-007",
+          "number": 81,
+          "title": "完全竞争长期均衡",
+          "english": "Long-run Equilibrium",
+          "definition": "自由进出迫使经济利润归零，所有厂商在最低平均成本处生产：P = MR = LMC = SMC = LAC = SAC，实现技术效率与配置效率双重最优。",
+          "formulas": [
+            "P = MR = LMC = SMC = LAC = SAC"
+          ],
+          "emphasis": [
+            "实现技术效率与配置效率双重最优"
+          ],
+          "aliases": [
+            "完全竞争长期均衡"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "long-run-entry-exit",
+            "market-equilibrium"
+          ]
+        },
+        {
+          "id": "ch06-008",
+          "number": 82,
+          "title": "三类行业的长期供给曲线",
+          "english": "Constant / Increasing / Decreasing Cost",
+          "definition": "行业扩张若不推高要素价，长期供给曲线水平（成本不变）；若推高要素价则向右上倾斜（成本递增）；若带来外在经济则向右下倾斜（成本递减）。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "三类行业的长期供给曲线"
+          ],
+          "relatedSceneIds": [
+            "long-run-entry-exit",
+            "market-equilibrium",
+            "perfect-competition"
+          ]
+        },
+        {
+          "id": "ch06-009",
+          "number": 83,
+          "title": "长期生产者剩余（李嘉图租金）",
+          "english": "Ricardian Rent",
+          "definition": "因部分厂商拥有更肥沃的土地或稀缺禀赋，长期中仍能赚取超过一般要素成本的差额收益。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "长期生产者剩余（李嘉图租金）",
+            "长期生产者剩余"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "perfect-competition",
+            "short-run-supply"
+          ]
+        },
+        {
+          "id": "ch06-010",
+          "number": 84,
+          "title": "总剩余与无谓损失 (DWL)",
+          "english": "Total Surplus & Deadweight Loss",
+          "definition": "总剩余 = CS + PS（完全竞争下达最大）。任何偏离竞争均衡的产量萎缩所造成的永久性福利净损失，即无谓损失（三角形面积）。",
+          "formulas": [
+            "CS + PS"
+          ],
+          "emphasis": [
+            "无谓损失（三角形面积）"
+          ],
+          "aliases": [
+            "总剩余与无谓损失 (DWL)",
+            "总剩余与无谓损失",
+            "无谓损失",
+            "总剩余"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "short-run-supply",
+            "long-run-entry-exit"
+          ]
+        },
+        {
+          "id": "ch06-011",
+          "number": 85,
+          "title": "短边决定原则与从量税楔子",
+          "english": "Short-side Rule & Tax Wedge",
+          "definition": "非均衡价格下，实际成交量由供求双方较小的一方（短边）决定。政府征收从量税会在买卖价间打入“税收楔子”，弹性越缺乏的一方承担越多税负。",
+          "formulas": [],
+          "emphasis": [
+            "弹性越缺乏的一方承担越多税负"
+          ],
+          "aliases": [
+            "短边决定原则与从量税楔子",
+            "短边决定原则",
+            "从量税楔子"
+          ],
+          "relatedSceneIds": [
+            "tax-incidence",
+            "perfect-competition",
+            "short-run-supply"
+          ]
+        },
+        {
+          "id": "ch06-012",
+          "number": 86,
+          "title": "消费者统治（“货币选票”）",
+          "english": "Consumer Sovereignty",
+          "definition": "在完全竞争中，消费者通过支出投票决定社会生产什么、生产多少，厂商只是被动响应偏好的执行者。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "消费者统治（“货币选票”）",
+            "消费者统治（货币选票）",
+            "消费者统治"
+          ],
+          "relatedSceneIds": [
+            "perfect-competition",
+            "short-run-supply",
+            "long-run-entry-exit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch07",
+      "number": 7,
+      "title": "不完全竞争市场",
+      "coreThesis": "市场势力使 P > MC，厂商通过减产提价、价格歧视或策略互动攫取超额利润",
+      "terms": [
+        {
+          "id": "ch07-001",
+          "number": 87,
+          "title": "垄断市场及其形成原因",
+          "english": "Monopoly",
+          "definition": "唯一厂商控制全行业供给且无相近替代品。四大成因：关键资源独占、专利权、政府特许、自然垄断（规模经济大到只需一家即可最低成本供给）。",
+          "formulas": [],
+          "emphasis": [
+            "关键资源独占、专利权、政府特许、自然垄断"
+          ],
+          "aliases": [
+            "垄断市场及其形成原因",
+            "其形成原因",
+            "垄断市场"
+          ],
+          "relatedSceneIds": [
+            "monopoly",
+            "price-discrimination",
+            "monopolistic-competition"
+          ]
+        },
+        {
+          "id": "ch07-002",
+          "number": 88,
+          "title": "垄断收益公式与无供给曲线",
+          "english": "MR = P(1 − 1/ed)",
+          "definition": "垄断厂商面对向右下方倾斜的需求曲线，MR = P(1 − 1/ed)，利润最大必在 ed > 1 的弹性区间。因价格与产量由需求弹性共同决定，不完全竞争厂商不存在独立于需求曲线之外的供给曲线。",
+          "formulas": [
+            "MR = P(1 − 1/ed)",
+            "ed > 1"
+          ],
+          "emphasis": [
+            "因价格与产量由需求弹性共同决定，不完全竞争厂商不存在独立于需求曲线之外的供给曲线"
+          ],
+          "aliases": [
+            "垄断收益公式与无供给曲线",
+            "垄断收益公式",
+            "无供给曲线"
+          ],
+          "relatedSceneIds": [
+            "monopoly",
+            "market-equilibrium",
+            "price-discrimination"
+          ]
+        },
+        {
+          "id": "ch07-003",
+          "number": 89,
+          "title": "三级价格歧视",
+          "english": "Price Discrimination (1st, 2nd, 3rd)",
+          "definition": "同成本商品对不同买者索取不同价：一级按每人最高支付意愿逐一收割（吞噬全部 CS）；二级按购买数量分段定价；三级按群体弹性定价（弹性小者价高，需满足不同市场隔离防套利）。区别于成本不同导致的“差别定价”。",
+          "formulas": [],
+          "emphasis": [
+            "弹性小者价高，需满足不同市场隔离防套利"
+          ],
+          "aliases": [
+            "三级价格歧视"
+          ],
+          "relatedSceneIds": [
+            "price-discrimination",
+            "monopoly",
+            "monopolistic-competition"
+          ]
+        },
+        {
+          "id": "ch07-004",
+          "number": 90,
+          "title": "垄断竞争市场与生产集团",
+          "english": "Monopolistic Competition",
+          "definition": "大量厂商生产有差别但可替代的产品（如餐饮、服装），自由进出；生产相近有差别产品的厂商集合称为“生产集团”。",
+          "formulas": [],
+          "emphasis": [
+            "有差别但可替代"
+          ],
+          "aliases": [
+            "垄断竞争市场与生产集团",
+            "垄断竞争市场",
+            "生产集团"
+          ],
+          "relatedSceneIds": [
+            "monopolistic-competition",
+            "monopoly",
+            "price-discrimination"
+          ]
+        },
+        {
+          "id": "ch07-005",
+          "number": 91,
+          "title": "产品差别与代表性企业",
+          "english": "Product Differentiation",
+          "definition": "包括物理质量、品牌包装、售后乃至广告塑造的“虚构差别”；代表性企业用于简化同组对称厂商的均衡分析。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "产品差别与代表性企业",
+            "代表性企业",
+            "产品差别"
+          ],
+          "relatedSceneIds": [
+            "monopolistic-competition",
+            "monopoly",
+            "price-discrimination"
+          ]
+        },
+        {
+          "id": "ch07-006",
+          "number": 92,
+          "title": "d 曲线与 D 曲线",
+          "english": "Subjective (d) vs Actual (D) Demand",
+          "definition": "d 曲线假设竞争对手不跟进降价（较平坦）；D 曲线表示所有厂商同步降价时的实际市场份额（较陡峭）。长期均衡时 d 切 LAC 于 D 与 d 的交点，利润为零。",
+          "formulas": [
+            "d",
+            "D",
+            "LAC"
+          ],
+          "emphasis": [
+            "长期均衡时 d 切 LAC 于 D 与 d 的交点，利润为零"
+          ],
+          "aliases": [
+            "d 曲线与 D 曲线",
+            "D 曲线",
+            "d 曲线"
+          ],
+          "relatedSceneIds": [
+            "monopolistic-competition",
+            "monopoly",
+            "price-discrimination"
+          ]
+        },
+        {
+          "id": "ch07-007",
+          "number": 93,
+          "title": "多余生产能力与非价格竞争",
+          "english": "Excess Capacity & Advertising",
+          "definition": "垄断竞争长期均衡点位于 LAC 最低点左侧，该产量与最低成本产量（理想产量）之差为多余生产能力（为多样性付出的效率代价）；竞争转向信息性/劝说性广告与品质改良。",
+          "formulas": [
+            "LAC"
+          ],
+          "emphasis": [
+            "多余生产能力"
+          ],
+          "aliases": [
+            "多余生产能力与非价格竞争",
+            "多余生产能力",
+            "非价格竞争"
+          ],
+          "relatedSceneIds": [
+            "monopolistic-competition",
+            "monopoly",
+            "price-discrimination"
+          ]
+        },
+        {
+          "id": "ch07-008",
+          "number": 94,
+          "title": "寡头（垄断）市场",
+          "english": "Oligopoly",
+          "definition": "少数几家大厂商控制行业供给、彼此决策高度相互依存。可分为纯粹寡头（无差别产品，如钢铁）与差别寡头（如汽车）；合作（卡特尔）与不合作。",
+          "formulas": [],
+          "emphasis": [
+            "决策高度相互依存"
+          ],
+          "aliases": [
+            "寡头（垄断）市场",
+            "寡头市场"
+          ],
+          "relatedSceneIds": [
+            "monopoly",
+            "price-discrimination",
+            "monopolistic-competition"
+          ]
+        },
+        {
+          "id": "ch07-009",
+          "number": 95,
+          "title": "古诺模型",
+          "english": "Cournot Model",
+          "definition": "寡头同时选择产量（假定对手产量不变），各自沿着反应函数交点达成均衡。双头均衡总产量为完全竞争的 2/3，介于垄断（1/2）与完全竞争之间。",
+          "formulas": [
+            "2/3"
+          ],
+          "emphasis": [
+            "同时选择产量"
+          ],
+          "aliases": [
+            "古诺模型"
+          ],
+          "relatedSceneIds": [
+            "cournot",
+            "monopoly",
+            "price-discrimination"
+          ]
+        },
+        {
+          "id": "ch07-010",
+          "number": 96,
+          "title": "斯塔克伯格模型与价格领导",
+          "english": "Stackelberg & Price Leadership",
+          "definition": "斯塔克伯格为序贯产量博弈，先行动的“领导者”预判“追随者”的反应函数从而攫取先动优势；价格领导则是主导企业定价、小企业跟随。",
+          "formulas": [],
+          "emphasis": [
+            "序贯产量博弈",
+            "先动优势"
+          ],
+          "aliases": [
+            "斯塔克伯格模型与价格领导",
+            "斯塔克伯格模型",
+            "价格领导"
+          ],
+          "relatedSceneIds": [
+            "monopoly",
+            "price-discrimination",
+            "monopolistic-competition"
+          ]
+        },
+        {
+          "id": "ch07-011",
+          "number": 97,
+          "title": "斯威齐模型（弯折需求曲线）",
+          "english": "Sweezy Kinked Demand Model",
+          "definition": "假设寡头“跟跌不跟涨”：涨价丢份额（平坦），降价被跟进（陡峭），导致需求曲线在现价处弯折、边际收益曲线出现垂直间断，解释了寡头市场常见的价格刚性。",
+          "formulas": [],
+          "emphasis": [
+            "边际收益曲线出现垂直间断",
+            "价格刚性"
+          ],
+          "aliases": [
+            "斯威齐模型（弯折需求曲线）",
+            "斯威齐模型"
+          ],
+          "relatedSceneIds": [
+            "market-equilibrium",
+            "monopoly",
+            "price-discrimination"
+          ]
+        },
+        {
+          "id": "ch07-012",
+          "number": 98,
+          "title": "边际社会价值与边际社会成本",
+          "english": "Marginal Social Value & Cost",
+          "definition": "垄断下 P > MC，即买者对最后一单位的边际社会评价高于边际生产成本，证明产量过少、存在配置无效率。",
+          "formulas": [
+            "P > MC"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "边际社会价值与边际社会成本",
+            "边际社会价值",
+            "边际社会成本"
+          ],
+          "relatedSceneIds": [
+            "monopoly",
+            "price-discrimination",
+            "monopolistic-competition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch08",
+      "number": 8,
+      "title": "生产要素价格的决定",
+      "coreThesis": "要素需求源于产品需求的“引致需求”，在 VMP = w 处实现要素使用均衡",
+      "terms": [
+        {
+          "id": "ch08-001",
+          "number": 99,
+          "title": "引致需求（派生需求）",
+          "english": "Derived Demand",
+          "definition": "厂商购买生产要素并非为了直接消费，而是为了生产产品获利。要素需求归根结底是由消费者对最终产品的需求派生出来的。",
+          "formulas": [],
+          "emphasis": [
+            "要素需求归根结底是由消费者对最终产品的需求派生出来的"
+          ],
+          "aliases": [
+            "引致需求（派生需求）",
+            "引致需求"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "market-equilibrium",
+            "lorenz-gini"
+          ]
+        },
+        {
+          "id": "ch08-002",
+          "number": 100,
+          "title": "边际产品价值 (VMP)",
+          "english": "Value of Marginal Product",
+          "definition": "完全竞争要素市场上，多雇佣1单位要素带来的收益增量：VMP = MP P。这就是厂商使用要素的“边际收益”。",
+          "formulas": [
+            "VMP = MP P"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "边际产品价值 (VMP)",
+            "边际产品价值"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "lorenz-gini"
+          ]
+        },
+        {
+          "id": "ch08-003",
+          "number": 101,
+          "title": "要素使用原则与行业调整曲线 (dm)",
+          "english": "VMP = w & Industry Demand",
+          "definition": "利润最大要求 VMP = w（使用要素的边际收益等于要素价格）。当所有厂商同时增雇要素导致产品产量增加、产品价格下跌时，修正后的行业要素需求曲线 dm 比单个 VMP 更陡峭。",
+          "formulas": [
+            "VMP = w",
+            "dm",
+            "VMP"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "要素使用原则与行业调整曲线 (dm)",
+            "要素使用原则与行业调整曲线",
+            "行业调整曲线",
+            "要素使用原则"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "lorenz-gini"
+          ]
+        },
+        {
+          "id": "ch08-004",
+          "number": 102,
+          "title": "原始要素 vs 中间要素；保留自用资源",
+          "english": "Primary vs Intermediate; Reservation",
+          "definition": "原始要素指劳动、土地、资本（供给受限）；中间要素是生产出来的投入品。要素所有者不愿出售而留给自己消费的部分称为“保留自用资源”（如劳动者的闲暇）。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "原始要素 vs 中间要素；保留自用资源",
+            "保留自用资源",
+            "原始要素",
+            "中间要素"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "lorenz-gini"
+          ]
+        },
+        {
+          "id": "ch08-005",
+          "number": 103,
+          "title": "要素供给原则与价格扩展线 (PEP)",
+          "english": "Factor Supply & PEP",
+          "definition": "要素所有者在“出售换收入”与“保留自用”间权衡：MU_自用 / MU_收入 = w；要素价格变动时均衡点的连线即价格扩展线（PEP）。",
+          "formulas": [
+            "MU_自用 / MU_收入 = w"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "要素供给原则与价格扩展线 (PEP)",
+            "要素供给原则与价格扩展线",
+            "要素供给原则",
+            "价格扩展线"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "isoquant",
+            "market-equilibrium"
+          ]
+        },
+        {
+          "id": "ch08-006",
+          "number": 104,
+          "title": "闲暇与向后弯曲的劳动供给曲线",
+          "english": "Leisure & Backward-Bending Supply",
+          "definition": "工资 w 上升即闲暇的机会成本上升：替代效应促人多工作，但收入效应使人有钱后想多享闲暇。高工资阶段当收入效应压倒替代效应时，劳动供给随加薪而减少，曲线向后弯曲。",
+          "formulas": [
+            "w"
+          ],
+          "emphasis": [
+            "高工资阶段当收入效应压倒替代效应时，劳动供给随加薪而减少，曲线向后弯曲"
+          ],
+          "aliases": [
+            "闲暇与向后弯曲的劳动供给曲线",
+            "向后弯曲的劳动供给曲线",
+            "闲暇"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "market-equilibrium",
+            "lorenz-gini"
+          ]
+        },
+        {
+          "id": "ch08-007",
+          "number": 105,
+          "title": "要素服务的源泉 vs 服务本身",
+          "english": "Source vs Service",
+          "definition": "买土地/机器是买“源泉”（资产价格），租用土地/机器是买“服务”（租金）。要素价格理论探讨的是“服务”的定价。",
+          "formulas": [],
+          "emphasis": [
+            "要素价格理论探讨的是“服务”的定价"
+          ],
+          "aliases": [
+            "要素服务的源泉 vs 服务本身",
+            "要素服务的源泉",
+            "服务本身"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "lorenz-gini"
+          ]
+        },
+        {
+          "id": "ch08-008",
+          "number": 106,
+          "title": "地租、租金、准租金与经济租金",
+          "english": "Rent, Quasi-Rent & Economic Rent",
+          "definition": "地租是供给完全无弹性的土地服务价格；准租金是短期固定要素的报酬 TR − TVC = TFC + π；经济租金 = 要素实际收入 − 其机会成本（即要素供给曲线以上的生产者剩余）。",
+          "formulas": [
+            "TR − TVC = TFC + π"
+          ],
+          "emphasis": [
+            "经济租金 = 要素实际收入 − 其机会成本"
+          ],
+          "aliases": [
+            "地租、租金、准租金与经济租金",
+            "经济租金",
+            "准租金",
+            "租金",
+            "地租"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "lorenz-gini"
+          ]
+        },
+        {
+          "id": "ch08-009",
+          "number": 107,
+          "title": "资本与利率、资本存量 vs 储蓄流量",
+          "english": "Capital, Interest Rate & Saving",
+          "definition": "资本是人造生产资料存量，储蓄是跨期消费延迟形成的流量。利率 r = (Z + ΔP)/P 既是借贷成本，也是跨期消费的时间贴现价格。",
+          "formulas": [
+            "r = (Z + ΔP)/P"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "资本与利率、资本存量 vs 储蓄流量",
+            "储蓄流量",
+            "资本存量",
+            "资本",
+            "利率"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "lorenz-gini"
+          ]
+        },
+        {
+          "id": "ch08-010",
+          "number": 108,
+          "title": "洛伦兹曲线与基尼系数",
+          "english": "Lorenz Curve & Gini Coefficient",
+          "definition": "洛伦兹曲线刻画人口累计占比与收入累计占比的偏离。基尼系数 G = A / (A + B)（0 代表绝对平均，1 代表绝对不平均），是衡量收入分配不平等的核心指标。",
+          "formulas": [
+            "G = A / (A + B)",
+            "0",
+            "1"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "洛伦兹曲线与基尼系数",
+            "洛伦兹曲线",
+            "基尼系数"
+          ],
+          "relatedSceneIds": [
+            "lorenz-gini",
+            "factor-market"
+          ]
+        },
+        {
+          "id": "ch08-011",
+          "number": 109,
+          "title": "“两个剑桥的争论”",
+          "english": "Cambridge Capital Controversy",
+          "definition": "英国剑桥学派对新古典学派的批判：异质实物资本无法在脱离利率之前加总衡量，质疑总量生产函数与边际生产力分配论的循环论证。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "“两个剑桥的争论”",
+            "两个剑桥的争论"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "lorenz-gini"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch09",
+      "number": 9,
+      "title": "一般均衡论和福利经济学",
+      "coreThesis": "完全竞争一般均衡自动实现帕累托最优，但公平与社会选择仍需价值判断",
+      "terms": [
+        {
+          "id": "ch09-001",
+          "number": 110,
+          "title": "一般均衡的存在性与瓦尔拉斯试探",
+          "english": "General Equilibrium & Tâtonnement",
+          "definition": "所有产品与要素市场同时出清的价格向量存在（阿罗-德布鲁严格证明）。瓦尔拉斯设想虚构的“拍卖人”通过“试探过程”报出价格并调整至超额需求为零后才允许成交。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "一般均衡的存在性与瓦尔拉斯试探",
+            "一般均衡的存在性",
+            "瓦尔拉斯试探"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box",
+            "market-equilibrium"
+          ]
+        },
+        {
+          "id": "ch09-002",
+          "number": 111,
+          "title": "实证经济学 vs 规范经济学",
+          "english": "Positive vs Normative",
+          "definition": "实证经济学描述、解释和预测“是什么”（可被证伪）；规范经济学基于价值判断回答“应该是什么”（如福利经济学）。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "实证经济学 vs 规范经济学",
+            "实证经济学",
+            "规范经济学"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box"
+          ]
+        },
+        {
+          "id": "ch09-003",
+          "number": 112,
+          "title": "帕累托标准、改进与最优状态",
+          "english": "Pareto Criterion / Improvement / Optimality",
+          "definition": "至少一人变好且无人变坏即为帕累托改进；不存在任何帕累托改进余地的状态即帕累托最优（经济效率）。潜改进指获益者理论上能补偿受损者且有盈余。",
+          "formulas": [],
+          "emphasis": [
+            "不存在任何帕累托改进余地的状态即帕累托最优（经济效率）"
+          ],
+          "aliases": [
+            "帕累托标准、改进与最优状态",
+            "帕累托标准",
+            "最优状态",
+            "改进"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box"
+          ]
+        },
+        {
+          "id": "ch09-004",
+          "number": 113,
+          "title": "埃奇渥斯盒状图与契约曲线",
+          "english": "Edgeworth Box & Contract Curve",
+          "definition": "将两主体无差异曲线（或等产量线）对角倒扣拼成矩形盒子。所有相切点的连线即契约曲线（效率曲线），满足 MRS_XY^A = MRS_XY^B（交换最优）与 MRTS_LK^C = MRTS_LK^D（生产最优）。",
+          "formulas": [
+            "MRS_XY^A = MRS_XY^B",
+            "MRTS_LK^C = MRTS_LK^D"
+          ],
+          "emphasis": [
+            "所有相切点的连线即契约曲线（效率曲线）"
+          ],
+          "aliases": [
+            "埃奇渥斯盒状图与契约曲线",
+            "埃奇渥斯盒状图",
+            "契约曲线"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box"
+          ]
+        },
+        {
+          "id": "ch09-005",
+          "number": 114,
+          "title": "生产可能性曲线 (PPF) 与边际转换率 (MRT)",
+          "english": "PPF & MRT",
+          "definition": "生产契约曲线映射至产量空间即 PPF（资源与技术约束下最大产量组合）。切线斜率绝对值为边际转换率：MRT_XY = −dY/dX = MC_X / MC_Y。",
+          "formulas": [
+            "MRT_XY = −dY/dX = MC_X / MC_Y"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "生产可能性曲线 (PPF) 与边际转换率 (MRT)",
+            "生产可能性曲线 与边际转换率",
+            "生产可能性曲线",
+            "边际转换率"
+          ],
+          "relatedSceneIds": [
+            "ppf",
+            "edgeworth-box"
+          ]
+        },
+        {
+          "id": "ch09-006",
+          "number": 115,
+          "title": "生产和交换的帕累托最优条件",
+          "english": "MRS = MRT",
+          "definition": "消费者主观替代意愿必须等于社会生产技术上的机会成本：MRS_XY = MRT_XY。三项最优条件合称帕累托最优的完整边际条件。",
+          "formulas": [
+            "MRS_XY = MRT_XY"
+          ],
+          "emphasis": [],
+          "aliases": [
+            "生产和交换的帕累托最优条件",
+            "交换的帕累托最优条件",
+            "生产"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box"
+          ]
+        },
+        {
+          "id": "ch09-007",
+          "number": 116,
+          "title": "福利经济学第一、第二定理",
+          "english": "1st & 2nd Fundamental Theorems",
+          "definition": "第一定理：任何完全竞争均衡都是帕累托最优（效率）；第二定理：任意期望的帕累托最优都可通过初始禀赋再分配后的市场竞争实现（效率与公平可分离）。",
+          "formulas": [],
+          "emphasis": [
+            "任何完全竞争均衡都是帕累托最优",
+            "任意期望的帕累托最优都可通过初始禀赋再分配后的市场竞争实现"
+          ],
+          "aliases": [
+            "福利经济学第一、第二定理",
+            "福利经济学第一",
+            "第二定理"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box"
+          ]
+        },
+        {
+          "id": "ch09-008",
+          "number": 117,
+          "title": "效用可能性曲线与社会福利函数",
+          "english": "UPF & Social Welfare Function",
+          "definition": "效用可能性曲线把所有帕累托最优映射至效用空间。结合代表社会价值偏好的社会无差异曲线，切点即限制条件下的最大满足点（极乐点）。",
+          "formulas": [],
+          "emphasis": [
+            "限制条件下的最大满足点（极乐点）"
+          ],
+          "aliases": [
+            "效用可能性曲线与社会福利函数",
+            "效用可能性曲线",
+            "社会福利函数"
+          ],
+          "relatedSceneIds": [
+            "consumer-choice",
+            "edgeworth-box"
+          ]
+        },
+        {
+          "id": "ch09-009",
+          "number": 118,
+          "title": "阿罗不可能性定理（第三定理）",
+          "english": "Arrow's Impossibility Theorem",
+          "definition": "在非独裁等合理公理下，不存在能把个人偏好完美加总为一致社会偏好的投票规则。",
+          "formulas": [],
+          "emphasis": [
+            "不存在能把个人偏好完美加总为一致社会偏好的投票规则"
+          ],
+          "aliases": [
+            "阿罗不可能性定理（第三定理）",
+            "阿罗不可能性定理"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box"
+          ]
+        },
+        {
+          "id": "ch09-010",
+          "number": 119,
+          "title": "三类典型社会福利函数",
+          "english": "Utilitarian / Nash / Rawlsian",
+          "definition": "功利主义（加法型 W=U₁+U₂）；贝努利-纳什（乘法型 W=U₁U₂）；罗尔斯主义（W=min{U₁, U₂}，社会福利由最穷者决定，即罗尔斯标准）。",
+          "formulas": [
+            "W=U₁+U₂",
+            "W=U₁U₂",
+            "W=min{U₁, U₂}"
+          ],
+          "emphasis": [
+            "罗尔斯主义（W=min{U₁, U₂}，社会福利由最穷者决定，即罗尔斯标准）"
+          ],
+          "aliases": [
+            "三类典型社会福利函数"
+          ],
+          "relatedSceneIds": [
+            "edgeworth-box"
+          ]
+        },
+        {
+          "id": "ch09-011",
+          "number": 120,
+          "title": "效率与公平、税收归宿与税制",
+          "english": "Efficiency vs Equity & Tax",
+          "definition": "再分配会造成直接效率损失与间接反刺激效应，故强调“效率优先、兼顾公平、机会均等”。税收按负担率随收入变化分为累进税、比例税、累退税；税收归宿指税负最终由谁承担。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "效率与公平、税收归宿与税制",
+            "税收归宿",
+            "公平",
+            "效率",
+            "税制"
+          ],
+          "relatedSceneIds": [
+            "tax-incidence",
+            "edgeworth-box"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "博弈论初步",
+      "coreThesis": "当对手会反制时，最优决策必须是“给定他人策略下的最佳应对”",
+      "terms": [
+        {
+          "id": "ch10-001",
+          "number": 121,
+          "title": "策略性环境与博弈三要素",
+          "english": "Game Theory Elements",
+          "definition": "决策收益取决于他人行动的环境即策略性环境。任何博弈包含三要素：参与人（含自然这一虚拟参与人）、策略集合、支付函数。",
+          "formulas": [],
+          "emphasis": [
+            "参与人（含自然这一虚拟参与人）、策略集合、支付函数"
+          ],
+          "aliases": [
+            "策略性环境与博弈三要素",
+            "博弈三要素",
+            "策略性环境"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "payoff-matrix",
+            "mixed-strategy"
+          ]
+        },
+        {
+          "id": "ch10-002",
+          "number": 122,
+          "title": "博弈四大分类",
+          "english": "Zero-sum / Cooperative / Info / Timing",
+          "definition": "零和/常和博弈（利益对立）vs 变和博弈；合作（有约束力协议）vs 非合作；完全信息 vs 不完全信息；静态（同时）vs 动态（序贯）。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "博弈四大分类"
+          ],
+          "relatedSceneIds": [
+            "payoff-matrix",
+            "mixed-strategy"
+          ]
+        },
+        {
+          "id": "ch10-003",
+          "number": 123,
+          "title": "支付矩阵与条件策略下划线法",
+          "english": "Payoff Matrix & Best Response",
+          "definition": "静态博弈的表格表达。逐一锁定对手策略、用下划线标出己方最高支付（条件优势策略），两行/列同时被划线的格子就是纳什均衡。",
+          "formulas": [],
+          "emphasis": [
+            "两行/列同时被划线的格子就是纳什均衡"
+          ],
+          "aliases": [
+            "支付矩阵与条件策略下划线法",
+            "条件策略下划线法",
+            "支付矩阵"
+          ],
+          "relatedSceneIds": [
+            "payoff-matrix",
+            "mixed-strategy"
+          ]
+        },
+        {
+          "id": "ch10-004",
+          "number": 124,
+          "title": "纳什均衡及其性质",
+          "english": "Nash Equilibrium",
+          "definition": "给定其他所有人的策略，没有任何人有单方面偏离的动机。它保证了“一致性”与“稳定性”，但不保证唯一、也不保证帕累托最优。",
+          "formulas": [],
+          "emphasis": [
+            "它保证了“一致性”与“稳定性”，但不保证唯一、也不保证帕累托最优"
+          ],
+          "aliases": [
+            "纳什均衡及其性质",
+            "纳什均衡",
+            "其性质"
+          ],
+          "relatedSceneIds": [
+            "payoff-matrix",
+            "market-equilibrium",
+            "mixed-strategy"
+          ]
+        },
+        {
+          "id": "ch10-005",
+          "number": 125,
+          "title": "囚徒困境",
+          "english": "Prisoner's Dilemma",
+          "definition": "每个参与人的严格优势策略都是“背叛/坦白”，结果纳什均衡落在双方皆输的次优结局。一针见血地揭示了“个体理性与集体理性的根本冲突”。",
+          "formulas": [],
+          "emphasis": [
+            "一针见血地揭示了“个体理性与集体理性的根本冲突”"
+          ],
+          "aliases": [
+            "囚徒困境"
+          ],
+          "relatedSceneIds": [
+            "payoff-matrix",
+            "mixed-strategy"
+          ]
+        },
+        {
+          "id": "ch10-006",
+          "number": 126,
+          "title": "纯策略、混合策略与存在性定理",
+          "english": "Pure vs Mixed Strategy",
+          "definition": "纯策略确定选某一行动；混合策略以概率分布随机出牌使对手无从捉摸（核心是让对手在各选项间期望支付无差异）。纳什证明：有限博弈至少存在一个混合策略纳什均衡。",
+          "formulas": [],
+          "emphasis": [
+            "让对手在各选项间期望支付无差异"
+          ],
+          "aliases": [
+            "纯策略、混合策略与存在性定理",
+            "存在性定理",
+            "混合策略",
+            "纯策略"
+          ],
+          "relatedSceneIds": [
+            "mixed-strategy",
+            "payoff-matrix"
+          ]
+        },
+        {
+          "id": "ch10-007",
+          "number": 127,
+          "title": "博弈树与逆向归纳法",
+          "english": "Game Tree & Backward Induction",
+          "definition": "动态博弈的扩展式模型。用逆向归纳法从终点倒推每一步的最优行动，借此精炼纳什均衡、剔除“不可置信的威胁”（常产生先动优势）。",
+          "formulas": [],
+          "emphasis": [
+            "逆向归纳法",
+            "精炼纳什均衡"
+          ],
+          "aliases": [
+            "博弈树与逆向归纳法",
+            "逆向归纳法",
+            "博弈树"
+          ],
+          "relatedSceneIds": [
+            "payoff-matrix",
+            "mixed-strategy"
+          ]
+        },
+        {
+          "id": "ch10-008",
+          "number": 128,
+          "title": "蜈蚣博弈",
+          "english": "Centipede Game",
+          "definition": "两人轮流决定“继续合作把蛋糕做大”还是“立刻拿走大头终止”。严格逆向归纳预测第1步就终止，但现实实验常能走很多步，揭示理论理性与现实直觉的张力。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "蜈蚣博弈"
+          ],
+          "relatedSceneIds": [
+            "payoff-matrix",
+            "mixed-strategy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "市场失灵和微观经济政策",
+      "coreThesis": "外部性、公共品与信息不对称导致市场失灵，需用产权界定、机制设计与管制修补",
+      "terms": [
+        {
+          "id": "ch11-001",
+          "number": 129,
+          "title": "寻租理论",
+          "english": "Rent-Seeking",
+          "definition": "为获得政府特许或垄断地位而进行的游说、贿赂等非生产性寻利活动。寻租耗费真金白银却不创造任何新财富，是垄断的额外社会成本。",
+          "formulas": [],
+          "emphasis": [
+            "非生产性寻利活动"
+          ],
+          "aliases": [
+            "寻租理论"
+          ],
+          "relatedSceneIds": [
+            "monopoly",
+            "externality",
+            "public-goods"
+          ]
+        },
+        {
+          "id": "ch11-002",
+          "number": 130,
+          "title": "公共管制与反托拉斯法",
+          "english": "Regulation & Antitrust",
+          "definition": "对自然垄断实行边际成本定价 (P=MC，需政府补贴亏损) 或平均成本定价 (P=AC，零经济利润)；对竞争性垄断则以反托拉斯法（如《谢尔曼法》）拆分或禁止合谋。",
+          "formulas": [
+            "P=MC",
+            "P=AC"
+          ],
+          "emphasis": [
+            "边际成本定价 (P=MC，需政府补贴亏损)",
+            "平均成本定价 (P=AC，零经济利润)"
+          ],
+          "aliases": [
+            "公共管制与反托拉斯法",
+            "反托拉斯法",
+            "公共管制"
+          ],
+          "relatedSceneIds": [
+            "monopoly",
+            "externality",
+            "public-goods"
+          ]
+        },
+        {
+          "id": "ch11-003",
+          "number": 131,
+          "title": "外部影响（生产/消费的外部经济/不经济）",
+          "english": "Externalities",
+          "definition": "个体行为未通过价格机制而直接加诸旁人的利害（如工厂排污、果园助蜂农）。关键在于私人成本/利益偏离社会成本/利益（差额为边际外部成本 ME）。",
+          "formulas": [],
+          "emphasis": [
+            "私人成本/利益偏离社会成本/利益（差额为边际外部成本 ME）"
+          ],
+          "aliases": [
+            "外部影响（生产/消费的外部经济/不经济）",
+            "外部影响"
+          ],
+          "relatedSceneIds": [
+            "externality",
+            "public-goods",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-004",
+          "number": 132,
+          "title": "外部影响内部化与科斯定理",
+          "english": "Internalization & Coase Theorem",
+          "definition": "让行动者自己承担外部后果（如庇古税/合并企业）。科斯定理指出：只要产权界定清晰且交易成本为零（或极小），无论初始产权归谁，市场协商都能自动达致帕累托最优。",
+          "formulas": [],
+          "emphasis": [
+            "只要产权界定清晰且交易成本为零（或极小），无论初始产权归谁，市场协商都能自动达致帕累托最优"
+          ],
+          "aliases": [
+            "外部影响内部化与科斯定理",
+            "外部影响内部化",
+            "科斯定理"
+          ],
+          "relatedSceneIds": [
+            "externality",
+            "public-goods",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-005",
+          "number": 133,
+          "title": "排他性与竞用性（物品四分类）",
+          "english": "Excludability & Rivalry",
+          "definition": "排他性指能否低成本阻止未付费者消费；竞用性指一人消费是否减少他人可用量。两维度交叉出四类物品：私人物品、公共物品、公共资源、俱乐部物品。",
+          "formulas": [],
+          "emphasis": [
+            "私人物品、公共物品、公共资源、俱乐部物品"
+          ],
+          "aliases": [
+            "排他性与竞用性（物品四分类）",
+            "排他性与竞用性",
+            "排他性",
+            "竞用性"
+          ],
+          "relatedSceneIds": [
+            "public-goods",
+            "externality",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-006",
+          "number": 134,
+          "title": "“搭便车者”与成本-收益分析",
+          "english": "Free Rider & Cost-Benefit Analysis",
+          "definition": "公共物品非排他性诱使人人不付费而坐享其成（搭便车），导致私人供给严重不足，只能由政府基于社会总成本-总收益分析来提供。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "“搭便车者”与成本-收益分析",
+            "搭便车者与成本-收益分析",
+            "成本-收益分析",
+            "搭便车者"
+          ],
+          "relatedSceneIds": [
+            "public-goods",
+            "externality",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-007",
+          "number": 135,
+          "title": "“公地的悲剧”",
+          "english": "Tragedy of the Commons",
+          "definition": "公共资源（非排他但有竞用性，如公海渔场、公共草地）因无人享有排他产权，人人抢先过度索取导致资源枯竭。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "“公地的悲剧”",
+            "公地的悲剧"
+          ],
+          "relatedSceneIds": [
+            "public-goods",
+            "externality",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-008",
+          "number": 136,
+          "title": "公共选择理论与集体选择规则",
+          "english": "Public Choice & Voting Rules",
+          "definition": "用经济学分析政府政治决策。规则含一致同意、多数规则（易现“周期多数现象”即投票悖论）、加权规则与否决规则。最优投票比例权衡决策成本 + 外在成本（相互依赖成本）最小化。",
+          "formulas": [],
+          "emphasis": [
+            "决策成本 + 外在成本（相互依赖成本）"
+          ],
+          "aliases": [
+            "公共选择理论与集体选择规则",
+            "公共选择理论",
+            "集体选择规则"
+          ],
+          "relatedSceneIds": [
+            "externality",
+            "public-goods",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-009",
+          "number": 137,
+          "title": "政府官员制度低效率",
+          "english": "Bureaucratic Inefficiency",
+          "definition": "政府部门缺乏破产压力与利润考核，官员倾向于最大化部门预算而非效率，导致公共部门冗余与低效。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "政府官员制度低效率"
+          ],
+          "relatedSceneIds": [
+            "externality",
+            "public-goods",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-010",
+          "number": 138,
+          "title": "信息不对称与完全信息的价值",
+          "english": "Asymmetric Information",
+          "definition": "交易一方比另一方掌握更多私人信息。完全信息的价值 = 有完全信息时的期望收益 − 缺信息时的期望收益。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "信息不对称与完全信息的价值",
+            "完全信息的价值",
+            "信息不对称"
+          ],
+          "relatedSceneIds": [
+            "externality",
+            "public-goods",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-011",
+          "number": 139,
+          "title": "逆向选择（“柠檬”市场）",
+          "english": "Adverse Selection & Lemons",
+          "definition": "事前信息不对称：买者因无法识别质量只愿出平均价，结果优质品退出、劣质品（柠檬）充斥市场；此时“价高反而可能是优质信号”，局部需求曲线可能向后弯曲。",
+          "formulas": [],
+          "emphasis": [
+            "优质品退出、劣质品（柠檬）充斥市场"
+          ],
+          "aliases": [
+            "逆向选择（“柠檬”市场）",
+            "逆向选择（柠檬市场）",
+            "逆向选择"
+          ],
+          "relatedSceneIds": [
+            "externality",
+            "public-goods",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-012",
+          "number": 140,
+          "title": "道德风险（“败德”行为）",
+          "english": "Moral Hazard",
+          "definition": "事后信息不对称：签约或投保后，因另一方无法监督行动，受保人或代理人故意放松谨慎或偷懒（如全险车主不锁车）。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "道德风险（“败德”行为）",
+            "道德风险（败德行为）",
+            "道德风险"
+          ],
+          "relatedSceneIds": [
+            "externality",
+            "public-goods",
+            "positive-externality"
+          ]
+        },
+        {
+          "id": "ch11-013",
+          "number": 141,
+          "title": "工资效率与委托-代理激励",
+          "english": "Efficiency Wage & Incentives",
+          "definition": "支付高于市场出清水平的工资提高偷懒被开除的代价，从而提升生产率（工资效率）。对高管则通过股票期权（所有权激励）与利润分享（奖勤罚懒）对齐利益。",
+          "formulas": [],
+          "emphasis": [
+            "股票期权（所有权激励）与利润分享（奖勤罚懒）"
+          ],
+          "aliases": [
+            "工资效率与委托-代理激励",
+            "委托-代理激励",
+            "工资效率"
+          ],
+          "relatedSceneIds": [
+            "factor-market",
+            "externality",
+            "public-goods"
+          ]
+        },
+        {
+          "id": "ch11-014",
+          "number": 142,
+          "title": "信誉机制与次优理论",
+          "english": "Reputation & Second Best",
+          "definition": "重复博弈中，品牌信誉的未来溢价可遏制一次性欺诈；次优理论警示：当某一市场条件无法满足帕累托最优时，其余市场死守理想条件未必最优，可能需要协同干预。",
+          "formulas": [],
+          "emphasis": [],
+          "aliases": [
+            "信誉机制与次优理论",
+            "信誉机制",
+            "次优理论"
+          ],
+          "relatedSceneIds": [
+            "externality",
+            "public-goods",
+            "positive-externality"
+          ]
+        }
+      ]
+    }
+  ]
+}

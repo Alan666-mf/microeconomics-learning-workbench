@@ -1,0 +1,36 @@
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node
+node_modules/
+dist/
+test-results/
+coverage/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Logs and temporary artifacts
+*.log
+*.pid
+tmp/
+temp/
+.cache/
+work/
+web/.audit/
+web/.audit*.png

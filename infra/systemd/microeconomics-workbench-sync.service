@@ -1,0 +1,11 @@
+[Unit]
+Description=Pull microeconomics learning workbench from GitHub and deploy
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/microeconomics-learning-workbench
+ExecStart=/usr/bin/env bash /opt/microeconomics-learning-workbench/scripts/server-pull.sh
+TimeoutStartSec=300
+Nice=10

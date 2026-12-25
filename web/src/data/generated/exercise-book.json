@@ -1,0 +1,3346 @@
+{
+  "source": "微观经济学习题集 判断60+计算大题40",
+  "chapters": [
+    {
+      "chapterId": "ch01",
+      "number": 1,
+      "title": "引论",
+      "questions": [
+        {
+          "id": "ext-ch01-j-01",
+          "chapterId": "ch01",
+          "number": 1,
+          "type": "judge",
+          "stem": "机会成本等于作出某项选择时所放弃的所有可能收益之和。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "机会成本只取所放弃的其他用途中收益『最高』的那一项，而不是全部收益的加总。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "引论",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch01-j-02",
+          "chapterId": "ch01",
+          "number": 2,
+          "type": "judge",
+          "stem": "实证分析的结论可以用事实加以检验，规范分析则包含价值判断。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "实证回答『是什么』可检验；规范回答『应该是什么』含价值判断，无法用事实验证。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "引论",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch01-j-03",
+          "chapterId": "ch01",
+          "number": 3,
+          "type": "judge",
+          "stem": "微观经济学只研究单个经济单位，其结论与宏观经济学毫无关联。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "微观是宏观的基础，个体行为的加总构成总量分析，二者视角不同但相互联系。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "引论",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch01-j-04",
+          "chapterId": "ch01",
+          "number": 4,
+          "type": "judge",
+          "stem": "『理性人假设』意味着人在任何情况下都不会作出错误的决策。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "理性指主体在既定约束与目标下力求最优；受信息与认知限制，现实中是『有限理性』。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "引论",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch01-j-05",
+          "chapterId": "ch01",
+          "number": 5,
+          "type": "judge",
+          "stem": "生产可能性边界整体向外移动，说明该经济体的生产能力得到了提升。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "PPF 外移意味着资源增加或技术进步，即经济增长；边界内移动只表示资源利用程度变化。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "引论",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch01-c-06",
+          "chapterId": "ch01",
+          "number": 6,
+          "type": "calculation",
+          "stem": "甲、乙两人各拥有一天的劳动时间。甲一天可生产 12 单位 X 或 6 单位 Y；乙一天可生产 4 单位 X 或 8 单位 Y。（1）分别计算甲、乙生产 1 单位 X 和 1 单位 Y 的机会成本；（2）谁在生产 X 上有比较优势？谁在生产 Y 上有比较优势？（3）若两人按比较优势分工、各工作一天，社会总产出是多少 X 和多少 Y？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）甲：1X 的机会成本 = $6/12 = 0.5Y$，1Y 的机会成本 = $12/6 = 2X$；乙：1X 的机会成本 = $8/4 = 2Y$，1Y 的机会成本 = $4/8 = 0.5X$。\n（2）甲生产 X 的机会成本（0.5Y）低于乙（2Y），故甲在 X 上有比较优势；乙生产 Y 的机会成本（0.5X）低于甲（2X），故乙在 Y 上有比较优势。\n（3）甲专产 X 得 12 单位，乙专产 Y 得 8 单位，社会总产出为 12X 和 8Y。",
+          "explanation": "解：（1）甲：1X 的机会成本 = $6/12 = 0.5Y$，1Y 的机会成本 = $12/6 = 2X$；乙：1X 的机会成本 = $8/4 = 2Y$，1Y 的机会成本 = $4/8 = 0.5X$。\n（2）甲生产 X 的机会成本（0.5Y）低于乙（2Y），故甲在 X 上有比较优势；乙生产 Y 的机会成本（0.5X）低于甲（2X），故乙在 Y 上有比较优势。\n（3）甲专产 X 得 12 单位，乙专产 Y 得 8 单位，社会总产出为 12X 和 8Y。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）甲：1X 的机会成本 = $6/12 = 0.5Y$，1Y 的机会成本 = $12/6 = 2X$；乙：1X 的机会成本 = $8/4 = 2Y$，1Y 的机会成本 = $4/8 = 0.5X$。",
+              "formulaTex": "\\begin{aligned}1X=6/12=0.5Y\\\\1Y=12/6=2X\\end{aligned}",
+              "resultText": "1Y 的机会成本 = $4/8 = 0.5X$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）甲生产 X 的机会成本（0.5Y）低于乙（2Y），故甲在 X 上有比较优势；乙生产 Y 的机会成本（0.5X）低于甲（2X），故乙在 Y 上有比较优势。",
+              "formulaTex": "\\begin{aligned}1X:0.5Y<2Y\\\\1Y:0.5X<2X\\end{aligned}",
+              "resultText": "故乙在 Y 上有比较优势"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）甲专产 X 得 12 单位，乙专产 Y 得 8 单位，社会总产出为 12X 和 8Y。",
+              "formulaTex": "\\begin{aligned}\\text{甲专产X}=12\\\\\\text{乙专产Y}=8\\end{aligned}",
+              "resultText": "社会总产出为 12X 和 8Y"
+            }
+          ],
+          "conceptTags": [
+            "比较优势",
+            "机会成本",
+            "专业分工"
+          ],
+          "visualKind": "comparative-advantage",
+          "relatedSceneId": "ppf",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch01-c-07",
+          "chapterId": "ch01",
+          "number": 7,
+          "type": "calculation",
+          "stem": "某经济体的生产可能性边界为 $K = 100 - C^{2}/4$（K 为资本品、C 为消费品，单位：万）。（1）求 $C = 0$与 $C = 10$时的 K；（2）从 $C = 0$增加到 $C = 10$，放弃的 K 是多少？（3）从 $C = 10$增加到 $C = 20$呢？说明机会成本的变化趋势。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$C = 0$时 $K = 100$；$C = 10$时 $K = 100 - 10^{2}/4 = 100 - 25 = 75$。\n（2）从 $C = 0$到 $C = 10$，放弃的 $K = 100 - 75 = 25$（万）。\n（3）$C = 20$时 $K = 100 - 400/4 = 0$，从 $C = 10$到 $C = 20$放弃 $K = 75$（万）。放弃的资本品越来越多，说明机会成本递增，因此 PPF 凹向原点。",
+          "explanation": "解：（1）$C = 0$时 $K = 100$；$C = 10$时 $K = 100 - 10^{2}/4 = 100 - 25 = 75$。\n（2）从 $C = 0$到 $C = 10$，放弃的 $K = 100 - 75 = 25$（万）。\n（3）$C = 20$时 $K = 100 - 400/4 = 0$，从 $C = 10$到 $C = 20$放弃 $K = 75$（万）。放弃的资本品越来越多，说明机会成本递增，因此 PPF 凹向原点。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$C = 0$时 $K = 100$；$C = 10$时 $K = 100 - 10^{2}/4 = 100 - 25 = 75$。",
+              "formulaTex": "\\begin{aligned}K(0)=100\\\\K(10)=100-\\frac{10^2}{4}=75\\end{aligned}",
+              "resultText": "$C = 10$时 $K = 100 - 10^{2}/4 = 100 - 25 = 75$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）从 $C = 0$到 $C = 10$，放弃的 $K = 100 - 75 = 25$（万）。",
+              "formulaTex": "\\Delta K=100-75=25",
+              "resultText": "放弃的 $K = 100 - 75 = 25$（万）"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）$C = 20$时 $K = 100 - 400/4 = 0$，从 $C = 10$到 $C = 20$放弃 $K = 75$（万）。放弃的资本品越来越多，说明机会成本递增，因此 PPF 凹向原点。",
+              "formulaTex": "\\begin{aligned}K(20)=0\\\\\\Delta K=75-0=75\\end{aligned}",
+              "resultText": "因此 PPF 凹向原点"
+            }
+          ],
+          "conceptTags": [
+            "生产可能性边界",
+            "机会成本",
+            "资源配置"
+          ],
+          "visualKind": "ppf",
+          "relatedSceneId": "ppf",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch01-c-08",
+          "chapterId": "ch01",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某经济体只生产 X、Y 两种产品，生产可能性边界为 $2X + Y = 100$。（1）只生产 X 和只生产 Y 时的最大产量各是多少？（2）多生产 1 单位 X 的机会成本是多少 Y？（3）若生产 $X = 30$，Y 的最大产量是多少？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）只生产 X：$Y = 0$，$X = 50$；只生产 Y：$X = 0$，$Y = 100$。\n（2）PPF 斜率 $=-2$，故多生产 1 单位 X 须放弃 2 单位 Y，机会成本为 2Y。\n（3）代入 $X = 30$：$Y = 100 - 2\\times 30 = 40$。",
+          "explanation": "解：（1）只生产 X：$Y = 0$，$X = 50$；只生产 Y：$X = 0$，$Y = 100$。\n（2）PPF 斜率 $=-2$，故多生产 1 单位 X 须放弃 2 单位 Y，机会成本为 2Y。\n（3）代入 $X = 30$：$Y = 100 - 2\\times 30 = 40$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）只生产 X：$Y = 0$，$X = 50$；只生产 Y：$X = 0$，$Y = 100$。",
+              "formulaTex": "2X+Y=100\\Rightarrow X_{\\max}=50,\\ Y_{\\max}=100",
+              "resultText": "$Y = 100$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）PPF 斜率 $=-2$，故多生产 1 单位 X 须放弃 2 单位 Y，机会成本为 2Y。",
+              "formulaTex": "|\\text{PPF斜率}|=2\\Rightarrow \\text{机会成本}=2Y",
+              "resultText": "机会成本为 2Y"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）代入 $X = 30$：$Y = 100 - 2\\times 30 = 40$。",
+              "formulaTex": "Y=100-2(30)=40",
+              "resultText": "（3）代入 $X = 30$：$Y = 100 - 2\\times 30 = 40$"
+            }
+          ],
+          "conceptTags": [
+            "生产可能性边界",
+            "机会成本",
+            "资源配置"
+          ],
+          "visualKind": "ppf",
+          "relatedSceneId": "ppf",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch01-c-09",
+          "chapterId": "ch01",
+          "number": 9,
+          "type": "calculation",
+          "stem": "中国生产 1 单位布需 10 人小时、1 单位酒需 20 人小时；英国生产 1 单位布需 15 人小时、1 单位酒需 10 人小时。（1）两国各在哪种产品上有绝对优势？（2）分别计算两国生产布、酒的机会成本，并指出比较优势所在。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）布：中国用 $10 < 15$人小时，中国有绝对优势；酒：英国用 $10 < 20$人小时，英国有绝对优势。\n（2）中国：1 布 = $10/20 = 0.5$酒，1 酒 = 2 布；英国：1 布 = $15/10 = 1.5$酒，1 酒 = $10/15 \\approx  0.67$布。布的机会成本中国（0.5 酒）< 英国（1.5 酒），中国在布上有比较优势；酒的机会成本英国（0.67 布）< 中国（2 布），英国在酒上有比较优势。",
+          "explanation": "解：（1）布：中国用 $10 < 15$人小时，中国有绝对优势；酒：英国用 $10 < 20$人小时，英国有绝对优势。\n（2）中国：1 布 = $10/20 = 0.5$酒，1 酒 = 2 布；英国：1 布 = $15/10 = 1.5$酒，1 酒 = $10/15 \\approx  0.67$布。布的机会成本中国（0.5 酒）< 英国（1.5 酒），中国在布上有比较优势；酒的机会成本英国（0.67 布）< 中国（2 布），英国在酒上有比较优势。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）布：中国用 $10 < 15$人小时，中国有绝对优势；酒：英国用 $10 < 20$人小时，英国有绝对优势。",
+              "formulaTex": "\\begin{aligned}\\text{布}:10<15\\\\\\text{酒}:10<20\\end{aligned}",
+              "resultText": "英国有绝对优势"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）中国：1 布 = $10/20 = 0.5$酒，1 酒 = 2 布；英国：1 布 = $15/10 = 1.5$酒，1 酒 = $10/15 \\approx  0.67$布。布的机会成本中国（0.5 酒）< 英国（1.5 酒），中国在布上有比较优势；酒的机会成本英国（0.67 布）< 中国（2 布），英国在酒上有比较优势。",
+              "formulaTex": "\\begin{aligned}1\\text{布}_{\\text{中}}=0.5\\text{酒}\\\\1\\text{布}_{\\text{英}}=1.5\\text{酒}\\end{aligned}",
+              "resultText": "英国在酒上有比较优势"
+            }
+          ],
+          "conceptTags": [
+            "比较优势",
+            "机会成本",
+            "专业分工"
+          ],
+          "visualKind": "comparative-advantage",
+          "relatedSceneId": "ppf",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch02",
+      "number": 2,
+      "title": "需求、供给和均衡价格",
+      "questions": [
+        {
+          "id": "ext-ch02-j-01",
+          "chapterId": "ch02",
+          "number": 1,
+          "type": "judge",
+          "stem": "替代品价格上升，会使本商品的需求增加。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "替代品变贵，消费者转向本商品，需求曲线右移。注意这是『需求变动』而非『需求量变动』。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "需求、供给和均衡价格",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch02-j-02",
+          "chapterId": "ch02",
+          "number": 2,
+          "type": "judge",
+          "stem": "消费者收入增加一定会使所有商品的需求量都增加。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "正常品需求随收入增加，但低档品的需求反而随收入增加而减少。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "需求、供给和均衡价格",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch02-j-03",
+          "chapterId": "ch02",
+          "number": 3,
+          "type": "judge",
+          "stem": "市场均衡价格是需求量与供给量相等时的价格。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "均衡即 $Q_d=Q_s$ 时的价格，此时市场出清，无过剩也无短缺。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "需求、供给和均衡价格",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch02-j-04",
+          "chapterId": "ch02",
+          "number": 4,
+          "type": "judge",
+          "stem": "政府设定低于均衡价格的最高限价，通常会导致商品过剩。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "最高限价低于均衡价会造成需求量大于供给量，即短缺，常伴随排队、配给与黑市；过剩是支持价格（最低限价）的后果。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "需求、供给和均衡价格",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch02-j-05",
+          "chapterId": "ch02",
+          "number": 5,
+          "type": "judge",
+          "stem": "需求完全无弹性时，需求曲线表现为一条水平线。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "需求完全无弹性（$E_d=0$）时需求曲线是垂直线；水平线表示需求具有完全弹性（$E_d\\to\\infty$）。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "需求、供给和均衡价格",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch02-j-06",
+          "chapterId": "ch02",
+          "number": 6,
+          "type": "judge",
+          "stem": "对卖方征收的税负最终完全由卖方承担。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "税收归宿与向谁征收无关，取决于供求弹性：弹性较小的一方承担更多税负。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "需求、供给和均衡价格",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch02-c-07",
+          "chapterId": "ch02",
+          "number": 7,
+          "type": "calculation",
+          "stem": "某商品市场需求 $Q^{d} = 100 - 2P$，供给 $Q^{s} = 20 + 2P$。（1）求均衡价格与均衡数量；（2）当 $P = 15$和 $P = 25$时，市场超额需求或超额供给各是多少？（3）若需求增加为 $Q^{d} = 120 - 2P$，求新均衡。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）令 $Q^{d} = Q^{s}$：$100 - 2P = 20 + 2P$，得 $P = 20$，$Q = 60$。\n（2）$P = 15$：$Q^{d} = 70$，$Q^{s} = 50$，超额需求 = 20；$P = 25$：$Q^{d} = 50$，$Q^{s} = 70$，超额供给 = 20。\n（3）$120 - 2P = 20 + 2P$，得 $P = 25$，$Q = 70$。",
+          "explanation": "解：（1）令 $Q^{d} = Q^{s}$：$100 - 2P = 20 + 2P$，得 $P = 20$，$Q = 60$。\n（2）$P = 15$：$Q^{d} = 70$，$Q^{s} = 50$，超额需求 = 20；$P = 25$：$Q^{d} = 50$，$Q^{s} = 70$，超额供给 = 20。\n（3）$120 - 2P = 20 + 2P$，得 $P = 25$，$Q = 70$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）令 $Q^{d} = Q^{s}$：$100 - 2P = 20 + 2P$，得 $P = 20$，$Q = 60$。",
+              "formulaTex": "100-2P=20+2P\\Rightarrow P=20,\\ Q=60",
+              "resultText": "$Q = 60$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$P = 15$：$Q^{d} = 70$，$Q^{s} = 50$，超额需求 = 20；$P = 25$：$Q^{d} = 50$，$Q^{s} = 70$，超额供给 = 20。",
+              "formulaTex": "P=15:\\ Q_d-Q_s=70-50=20",
+              "resultText": "超额供给 = 20"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）$120 - 2P = 20 + 2P$，得 $P = 25$，$Q = 70$。",
+              "formulaTex": "120-2P=20+2P\\Rightarrow P=25,\\ Q=70",
+              "resultText": "$Q = 70$"
+            }
+          ],
+          "conceptTags": [
+            "需求",
+            "供给",
+            "市场均衡"
+          ],
+          "visualKind": "market-equilibrium",
+          "relatedSceneId": "market-equilibrium",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch02-c-08",
+          "chapterId": "ch02",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某商品需求函数为 $Q = 80 - 4P$。（1）求 $P = 5$、10、15 时的需求价格点弹性；（2）求总收益最大时的价格、产量与总收益。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）点弹性 $E_d = (dQ/dP)\\cdot (P/Q) = -4P/Q$。$P = 5$时 $Q = 60$，$E_d = -1/3$；$P = 10$时 $Q = 40$，$E_d = -1$；$P = 15$时 $Q = 20$，$E_d = -3$。\n（2）|$E_d$| = 1 时总收益最大，即 $P = 10$、$Q = 40$，此时 $TR = 10\\times 40 = 400$。",
+          "explanation": "解：（1）点弹性 $E_d = (dQ/dP)\\cdot (P/Q) = -4P/Q$。$P = 5$时 $Q = 60$，$E_d = -1/3$；$P = 10$时 $Q = 40$，$E_d = -1$；$P = 15$时 $Q = 20$，$E_d = -3$。\n（2）|$E_d$| = 1 时总收益最大，即 $P = 10$、$Q = 40$，此时 $TR = 10\\times 40 = 400$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）点弹性 $E_d = (dQ/dP)\\cdot (P/Q) = -4P/Q$。$P = 5$时 $Q = 60$，$E_d = -1/3$；$P = 10$时 $Q = 40$，$E_d = -1$；$P = 15$时 $Q = 20$，$E_d = -3$。",
+              "formulaTex": "E_d=-4P/Q",
+              "resultText": "$E_d = -3$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）|$E_d$| = 1 时总收益最大，即 $P = 10$、$Q = 40$，此时 $TR = 10\\times 40 = 400$。",
+              "formulaTex": "P=10:\\ E_d=-1",
+              "resultText": "此时 $TR = 10\\times 40 = 400$"
+            }
+          ],
+          "conceptTags": [
+            "需求价格弹性",
+            "总收益",
+            "单位弹性"
+          ],
+          "visualKind": "elasticity-revenue",
+          "relatedSceneId": "elasticity-revenue",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch02-c-09",
+          "chapterId": "ch02",
+          "number": 9,
+          "type": "calculation",
+          "stem": "某市场需求 $P = 100 - Q$，供给 $P = 20 + Q$。（1）求税前均衡价格与数量；（2）若政府对每单位商品征收 20 元税，求税后的买者价格、卖者价格、成交量和税收收入；（3）买卖双方各承担多少税负？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$100 - Q = 20 + Q$，得 $Q = 40$，$P = 60$。\n（2）征税 20 元后，买者价格 $P_b$ 与卖者价格 $P_s$ 满足 $P_b - P_s = 20$，且 $Q = 100 - P_b = P_s - 20$。解得 $P_b = 70$，$P_s = 50$，$Q = 30$，税收收入 = $20\\times 30 = 600$。\n（3）买者价格由 60 升到 70，承担 10 元；卖者价格由 60 降到 50，承担 10 元，双方各承担一半。",
+          "explanation": "解：（1）$100 - Q = 20 + Q$，得 $Q = 40$，$P = 60$。\n（2）征税 20 元后，买者价格 $P_b$ 与卖者价格 $P_s$ 满足 $P_b - P_s = 20$，且 $Q = 100 - P_b = P_s - 20$。解得 $P_b = 70$，$P_s = 50$，$Q = 30$，税收收入 = $20\\times 30 = 600$。\n（3）买者价格由 60 升到 70，承担 10 元；卖者价格由 60 降到 50，承担 10 元，双方各承担一半。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$100 - Q = 20 + Q$，得 $Q = 40$，$P = 60$。",
+              "formulaTex": "100-Q=20+Q\\Rightarrow Q=40,\\ P=60",
+              "resultText": "$P = 60$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）征税 20 元后，买者价格 $P_b$ 与卖者价格 $P_s$ 满足 $P_b - P_s = 20$，且 $Q = 100 - P_b = P_s - 20$。解得 $P_b = 70$，$P_s = 50$，$Q = 30$，税收收入 = $20\\times 30 = 600$。",
+              "formulaTex": "\\begin{aligned}P_b-P_s=20\\\\P_b=70,\\ P_s=50,\\ Q_t=30\\end{aligned}",
+              "resultText": "税收收入 = $20\\times 30 = 600$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）买者价格由 60 升到 70，承担 10 元；卖者价格由 60 降到 50，承担 10 元，双方各承担一半。",
+              "formulaTex": "R=20\\times30=600",
+              "resultText": "双方各承担一半"
+            }
+          ],
+          "conceptTags": [
+            "从量税",
+            "税负分担",
+            "无谓损失"
+          ],
+          "visualKind": "tax-incidence",
+          "relatedSceneId": "tax-incidence",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch02-c-10",
+          "chapterId": "ch02",
+          "number": 10,
+          "type": "calculation",
+          "stem": "某市场需求 $P = 50 - Q$，供给 $P = 10 + Q$。（1）求均衡价格与均衡数量；（2）求消费者剩余与生产者剩余；（3）求市场总剩余。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$50 - Q = 10 + Q$，得 $Q = 20$，$P = 30$。\n（2）消费者剩余 $CS = \\frac12 \\times (50 - 30)\\times 20 = 200$；生产者剩余 $PS = \\frac12 \\times (30 - 10)\\times 20 = 200$。\n（3）总剩余 $TS = CS + PS = 400$。",
+          "explanation": "解：（1）$50 - Q = 10 + Q$，得 $Q = 20$，$P = 30$。\n（2）消费者剩余 $CS = \\frac12 \\times (50 - 30)\\times 20 = 200$；生产者剩余 $PS = \\frac12 \\times (30 - 10)\\times 20 = 200$。\n（3）总剩余 $TS = CS + PS = 400$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$50 - Q = 10 + Q$，得 $Q = 20$，$P = 30$。",
+              "formulaTex": "50-Q=10+Q\\Rightarrow Q=20,\\ P=30",
+              "resultText": "$P = 30$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）消费者剩余 $CS = \\frac12 \\times (50 - 30)\\times 20 = 200$；生产者剩余 $PS = \\frac12 \\times (30 - 10)\\times 20 = 200$。",
+              "formulaTex": "CS=\\frac12(50-30)(20)=200",
+              "resultText": "生产者剩余 $PS = \\frac12 \\times (30 - 10)\\times 20 = 200$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）总剩余 $TS = CS + PS = 400$。",
+              "formulaTex": "\\begin{aligned}PS=200\\\\TS=400\\end{aligned}",
+              "resultText": "（3）总剩余 $TS = CS + PS = 400$"
+            }
+          ],
+          "conceptTags": [
+            "消费者剩余",
+            "生产者剩余",
+            "总剩余"
+          ],
+          "visualKind": "surplus",
+          "relatedSceneId": "consumer-surplus",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch03",
+      "number": 3,
+      "title": "消费者选择",
+      "questions": [
+        {
+          "id": "ext-ch03-j-01",
+          "chapterId": "ch03",
+          "number": 1,
+          "type": "judge",
+          "stem": "边际效用下降意味着总效用也开始下降。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "只要边际效用仍为正，总效用就继续增加；只有当边际效用变为负数时，总效用才会下降。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "消费者选择",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch03-j-02",
+          "chapterId": "ch03",
+          "number": 2,
+          "type": "judge",
+          "stem": "无差异曲线斜率的绝对值等于两种商品的边际替代率。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "$MRS_{12}=-\\frac{\\Delta X_2}{\\Delta X_1}$，即无差异曲线切线斜率绝对值，表示愿用多少 X₂ 换取一单位 X₁。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "消费者选择",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch03-j-03",
+          "chapterId": "ch03",
+          "number": 3,
+          "type": "judge",
+          "stem": "预算线的斜率由消费者的收入水平决定。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "预算线斜率绝对值为 P₁/P₂，由两种商品的价格比决定；收入变化只使预算线平移，不改变斜率。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "消费者选择",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch03-j-04",
+          "chapterId": "ch03",
+          "number": 4,
+          "type": "judge",
+          "stem": "吉芬品是一种特殊的低档品。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "吉芬品是低档品的特例：其收入效应为负且绝对值大于替代效应，导致价格下降时需求量反而减少，需求曲线向右上方倾斜。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "消费者选择",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch03-j-05",
+          "chapterId": "ch03",
+          "number": 5,
+          "type": "judge",
+          "stem": "消费者均衡时，花费在每种商品上的最后一元钱带来的边际效用相等。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "均衡条件 $\\frac{MU_1}{P_1}=\\frac{MU_2}{P_2}=\\cdots=\\lambda$，即每单位货币的边际效用相等，此时既定收入下总效用最大。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "消费者选择",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch03-j-06",
+          "chapterId": "ch03",
+          "number": 6,
+          "type": "judge",
+          "stem": "收入-消费曲线描绘的是商品价格变化对消费组合的影响。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "收入-消费曲线描绘收入变化引起的均衡消费组合轨迹；价格变化引起的是价格-消费曲线。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "消费者选择",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch03-c-07",
+          "chapterId": "ch03",
+          "number": 7,
+          "type": "calculation",
+          "stem": "某消费者收入 $I = 100$，商品价格 $P_x = 10$、$P_y = 5$，效用函数 $U = XY$。（1）写出预算约束线；（2）求效用最大化的消费组合；（3）最大效用是多少？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）预算约束：$10X + 5Y = 100$。\n（2）$MU_x = Y$，$MU_y = X$，均衡条件 $MU_x/P_x = MU_y/P_y$，即 $Y/10 = X/5$，得 $Y = 2X$。代入预算线：$10X + 5\\times 2X = 20X = 100$，得 $X = 5$，$Y = 10$。\n（3）最大效用 $U = 5\\times 10 = 50$。",
+          "explanation": "解：（1）预算约束：$10X + 5Y = 100$。\n（2）$MU_x = Y$，$MU_y = X$，均衡条件 $MU_x/P_x = MU_y/P_y$，即 $Y/10 = X/5$，得 $Y = 2X$。代入预算线：$10X + 5\\times 2X = 20X = 100$，得 $X = 5$，$Y = 10$。\n（3）最大效用 $U = 5\\times 10 = 50$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）预算约束：$10X + 5Y = 100$。",
+              "formulaTex": "10X+5Y=100",
+              "resultText": "（1）预算约束：$10X + 5Y = 100$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$MU_x = Y$，$MU_y = X$，均衡条件 $MU_x/P_x = MU_y/P_y$，即 $Y/10 = X/5$，得 $Y = 2X$。代入预算线：$10X + 5\\times 2X = 20X = 100$，得 $X = 5$，$Y = 10$。",
+              "formulaTex": "\\frac{MU_X}{P_X}=\\frac{MU_Y}{P_Y}\\Rightarrow Y=2X",
+              "resultText": "$Y = 10$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）最大效用 $U = 5\\times 10 = 50$。",
+              "formulaTex": "\\begin{aligned}X=5\\\\Y=10\\\\U=50\\end{aligned}",
+              "resultText": "（3）最大效用 $U = 5\\times 10 = 50$"
+            }
+          ],
+          "conceptTags": [
+            "预算约束",
+            "效用最大化",
+            "边际替代率"
+          ],
+          "visualKind": "consumer-choice",
+          "relatedSceneId": "consumer-choice",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch03-c-08",
+          "chapterId": "ch03",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某消费者效用函数 $U = X^0.5\\cdot Y^0.5$，收入 $I = 200$，$P_x = 5$，$P_y = 10$。（1）求最优消费量；（2）求最大效用；（3）两种商品的支出各占总收入的比重是多少？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）柯布-道格拉斯效用下，每种商品支出占收入的固定份额：$X = I/(2P_x) = 200/10 = 20$，$Y = I/(2P_y) = 200/20 = 10$。\n（2）最大效用 $U = \\sqrt{20} \\times  \\sqrt{10} = \\sqrt{200} \\approx  14.14$。\n（3）X 支出 = $5\\times 20 = 100$，Y 支出 = $10\\times 10 = 100$，各占总收入的 50%。",
+          "explanation": "解：（1）柯布-道格拉斯效用下，每种商品支出占收入的固定份额：$X = I/(2P_x) = 200/10 = 20$，$Y = I/(2P_y) = 200/20 = 10$。\n（2）最大效用 $U = \\sqrt{20} \\times  \\sqrt{10} = \\sqrt{200} \\approx  14.14$。\n（3）X 支出 = $5\\times 20 = 100$，Y 支出 = $10\\times 10 = 100$，各占总收入的 50%。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）柯布-道格拉斯效用下，每种商品支出占收入的固定份额：$X = I/(2P_x) = 200/10 = 20$，$Y = I/(2P_y) = 200/20 = 10$。",
+              "formulaTex": "U=X^{0.5}Y^{0.5}",
+              "resultText": "$Y = I/(2P_y) = 200/20 = 10$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）最大效用 $U = \\sqrt{20} \\times  \\sqrt{10} = \\sqrt{200} \\approx  14.14$。",
+              "formulaTex": "\\begin{aligned}X=\\frac{I}{2P_x}=20\\\\Y=\\frac{I}{2P_y}=10\\end{aligned}",
+              "resultText": "（2）最大效用 $U = \\sqrt{20} \\times  \\sqrt{10} = \\sqrt{200} \\approx  14.14$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）X 支出 = $5\\times 20 = 100$，Y 支出 = $10\\times 10 = 100$，各占总收入的 50%。",
+              "formulaTex": "U=\\sqrt{200}\\approx14.14",
+              "resultText": "各占总收入的 50%"
+            }
+          ],
+          "conceptTags": [
+            "预算约束",
+            "效用最大化",
+            "边际替代率"
+          ],
+          "visualKind": "consumer-choice",
+          "relatedSceneId": "consumer-choice",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch03-c-09",
+          "chapterId": "ch03",
+          "number": 9,
+          "type": "calculation",
+          "stem": "某消费者效用函数 $U = X^{2}Y$，预算约束为 $2X + 3Y = 90$。求效用最大化的 X、Y 及最大效用。",
+          "options": [],
+          "answer": null,
+          "answerText": "$MU_x = 2XY$，$MU_y = X^{2}$，均衡条件 $MU_x/MU_y = P_x/P_y$，即 $2XY/X^{2} = 2Y/X = 2/3$，得 $Y = X/3$。\n代入预算线：$2X + 3\\times (X/3) = 3X = 90$，得 $X = 30$，$Y = 10$。\n最大效用 $U = 30^{2}\\times 10 = 9000$。",
+          "explanation": "解：$MU_x = 2XY$，$MU_y = X^{2}$，均衡条件 $MU_x/MU_y = P_x/P_y$，即 $2XY/X^{2} = 2Y/X = 2/3$，得 $Y = X/3$。\n代入预算线：$2X + 3\\times (X/3) = 3X = 90$，得 $X = 30$，$Y = 10$。\n最大效用 $U = 30^{2}\\times 10 = 9000$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "$MU_x = 2XY$，$MU_y = X^{2}$，均衡条件 $MU_x/MU_y = P_x/P_y$，即 $2XY/X^{2} = 2Y/X = 2/3$，得 $Y = X/3$。",
+              "formulaTex": "2X+3Y=90",
+              "resultText": "得 $Y = X/3$"
+            },
+            {
+              "label": "第 2 步",
+              "text": "代入预算线：$2X + 3\\times (X/3) = 3X = 90$，得 $X = 30$，$Y = 10$。",
+              "formulaTex": "\\frac{2XY}{X^2}=\\frac23\\Rightarrow Y=\\frac{X}{3}",
+              "resultText": "$Y = 10$"
+            },
+            {
+              "label": "第 3 步",
+              "text": "最大效用 $U = 30^{2}\\times 10 = 9000$。",
+              "formulaTex": "\\begin{aligned}X=30\\\\Y=10\\\\U=9000\\end{aligned}",
+              "resultText": "最大效用 $U = 30^{2}\\times 10 = 9000$"
+            }
+          ],
+          "conceptTags": [
+            "预算约束",
+            "效用最大化",
+            "边际替代率"
+          ],
+          "visualKind": "consumer-choice",
+          "relatedSceneId": "consumer-choice",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch03-c-10",
+          "chapterId": "ch03",
+          "number": 10,
+          "type": "calculation",
+          "stem": "某消费者效用函数 $U = XY$，收入 $I = 120$，$P_y = 2$，$P_x$ 由 2 降到 1。（1）求价格变化前后的最优消费组合；（2）用斯拉茨基分解求价格下降对 X 的替代效应与收入效应。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）初始（$P_x = 2$）：$Y/X = 2/2 = 1$，$2X + 2Y = 120$，得 $X = 30$，$Y = 30$，$U = 900$；变化后（$P_x = 1$）：$Y/X = 1/2$，$X + 2Y = 120$，得 $X = 60$，$Y = 30$，$U = 1800$。\n（2）补偿收入 I′ = $1\\times 30 + 2\\times 30 = 90$（使消费者恰好买得起原组合）。在 I′ = 90、$P_x = 1$下，$Y/X = 1/2$且 $X + 2Y = 90$，得替代点 $X = 45$，$Y = 22.5$。\n替代效应 = $45 - 30 = +15$；收入效应 = $60 - 45 = +15$；总效应 = +30。",
+          "explanation": "解：（1）初始（$P_x = 2$）：$Y/X = 2/2 = 1$，$2X + 2Y = 120$，得 $X = 30$，$Y = 30$，$U = 900$；变化后（$P_x = 1$）：$Y/X = 1/2$，$X + 2Y = 120$，得 $X = 60$，$Y = 30$，$U = 1800$。\n（2）补偿收入 I′ = $1\\times 30 + 2\\times 30 = 90$（使消费者恰好买得起原组合）。在 I′ = 90、$P_x = 1$下，$Y/X = 1/2$且 $X + 2Y = 90$，得替代点 $X = 45$，$Y = 22.5$。\n替代效应 = $45 - 30 = +15$；收入效应 = $60 - 45 = +15$；总效应 = +30。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）初始（$P_x = 2$）：$Y/X = 2/2 = 1$，$2X + 2Y = 120$，得 $X = 30$，$Y = 30$，$U = 900$；变化后（$P_x = 1$）：$Y/X = 1/2$，$X + 2Y = 120$，得 $X = 60$，$Y = 30$，$U = 1800$。",
+              "formulaTex": "P_x=2:\\ X=30,\\ Y=30",
+              "resultText": "$U = 1800$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）补偿收入 I′ = $1\\times 30 + 2\\times 30 = 90$（使消费者恰好买得起原组合）。在 I′ = 90、$P_x = 1$下，$Y/X = 1/2$且 $X + 2Y = 90$，得替代点 $X = 45$，$Y = 22.5$。",
+              "formulaTex": "I'=1(30)+2(30)=90\\Rightarrow X_s=45",
+              "resultText": "$Y = 22.5$"
+            },
+            {
+              "label": "第 3 步",
+              "text": "替代效应 = $45 - 30 = +15$；收入效应 = $60 - 45 = +15$；总效应 = +30。",
+              "formulaTex": "\\begin{aligned}\\Delta X_s=15\\\\\\Delta X_i=15\\\\\\Delta X=30\\end{aligned}",
+              "resultText": "总效应 = +30"
+            }
+          ],
+          "conceptTags": [
+            "预算约束",
+            "效用最大化",
+            "边际替代率"
+          ],
+          "visualKind": "consumer-choice",
+          "relatedSceneId": "consumer-choice",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch04",
+      "number": 4,
+      "title": "生产技术",
+      "questions": [
+        {
+          "id": "ext-ch04-j-01",
+          "chapterId": "ch04",
+          "number": 1,
+          "type": "judge",
+          "stem": "边际产量曲线与平均产量曲线相交于平均产量曲线的最高点。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "MC/MP 相交于 AC/AP 最低点/最高点是同类规律：当 $MP>AP$时 AP 上升，$MP<AP$时 AP 下降，故 MP 穿过 AP 最高点。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产技术",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch04-j-02",
+          "chapterId": "ch04",
+          "number": 2,
+          "type": "judge",
+          "stem": "只要边际产量为正，总产量就会继续增加。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "$MP=\\frac{\\Delta TP}{\\Delta L}$，$MP>0$意味着增加一单位劳动使 TP 增加；只有当 $MP<0$时 TP 才下降。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产技术",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch04-j-03",
+          "chapterId": "ch04",
+          "number": 3,
+          "type": "judge",
+          "stem": "规模报酬递增与边际报酬递减描述的是同一种现象。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "规模报酬是长期中所有要素同比例变动引起的产量变动；边际报酬递减是短期中至少一种要素固定、连续增加可变要素引起的边际产量递减。二者分析前提不同，不矛盾。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产技术",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch04-j-04",
+          "chapterId": "ch04",
+          "number": 4,
+          "type": "judge",
+          "stem": "等产量线与无差异曲线在性质上完全相同。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "等产量线表示客观的产量相同（可用产量数字衡量），且离原点越远产量越大；无差异曲线表示主观效用相同，只代表偏好排序。二者形状相似但含义不同。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产技术",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch04-j-05",
+          "chapterId": "ch04",
+          "number": 5,
+          "type": "judge",
+          "stem": "边际技术替代率递减源于劳动与资本的边际产量变化。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "沿等产量线增加劳动、减少资本，劳动边际产量递减、资本边际产量递增，故为保持产量不变所能替代的资本量越来越少，MRTS 递减，等产量线凸向原点。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产技术",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch04-c-06",
+          "chapterId": "ch04",
+          "number": 6,
+          "type": "calculation",
+          "stem": "某厂商短期生产函数 $TP = 10L + 6L^{2} - L^{3}$。（1）求平均产量 AP 和边际产量 MP 函数；（2）计算 $L = 2$和 $L = 3$时的 TP、AP、MP；（3）说明为什么 $L = 3$时 AP 达到最大值。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$AP = TP/L = 10 + 6L - L^{2}$；$MP = dTP/dL = 10 + 12L - 3L^{2}$。\n（2）$L = 2$：$TP = 20 + 24 - 8 = 36$，$AP = 18$，$MP = 10 + 24 - 12 = 22$；$L = 3$：$TP = 30 + 54 - 27 = 57$，$AP = 19$，$MP = 10 + 36 - 27 = 19$。\n（3）当 $MP = AP$时 AP 最大；$L = 3$时 $MP = AP = 19$，故此时 AP 达到最大。",
+          "explanation": "解：（1）$AP = TP/L = 10 + 6L - L^{2}$；$MP = dTP/dL = 10 + 12L - 3L^{2}$。\n（2）$L = 2$：$TP = 20 + 24 - 8 = 36$，$AP = 18$，$MP = 10 + 24 - 12 = 22$；$L = 3$：$TP = 30 + 54 - 27 = 57$，$AP = 19$，$MP = 10 + 36 - 27 = 19$。\n（3）当 $MP = AP$时 AP 最大；$L = 3$时 $MP = AP = 19$，故此时 AP 达到最大。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$AP = TP/L = 10 + 6L - L^{2}$；$MP = dTP/dL = 10 + 12L - 3L^{2}$。",
+              "formulaTex": "\\begin{aligned}AP=10+6L-L^2\\\\MP=10+12L-3L^2\\end{aligned}",
+              "resultText": "$MP = dTP/dL = 10 + 12L - 3L^{2}$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$L = 2$：$TP = 20 + 24 - 8 = 36$，$AP = 18$，$MP = 10 + 24 - 12 = 22$；$L = 3$：$TP = 30 + 54 - 27 = 57$，$AP = 19$，$MP = 10 + 36 - 27 = 19$。",
+              "formulaTex": "\\begin{aligned}TP(3)=57\\\\AP(3)=MP(3)=19\\end{aligned}",
+              "resultText": "$MP = 10 + 36 - 27 = 19$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）当 $MP = AP$时 AP 最大；$L = 3$时 $MP = AP = 19$，故此时 AP 达到最大。",
+              "formulaTex": "MP=AP\\Rightarrow AP_{\\max}",
+              "resultText": "故此时 AP 达到最大"
+            }
+          ],
+          "conceptTags": [
+            "总产量",
+            "平均产量",
+            "边际产量"
+          ],
+          "visualKind": "production",
+          "relatedSceneId": "production-stages",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch04-c-07",
+          "chapterId": "ch04",
+          "number": 7,
+          "type": "calculation",
+          "stem": "某厂商生产函数 $Q = K^0.5\\cdot L^0.5$。（1）当 $K = 4$、$L = 9$时 Q 是多少？（2）当 K、L 都增加一倍时 Q 是多少？（3）判断规模报酬类型。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$Q = \\sqrt{4} \\times  \\sqrt{9} = 2\\times 3 = 6$。\n（2）$K = 8$、$L = 18$时 $Q = \\sqrt{8} \\times  \\sqrt{18} = \\sqrt{144} = 12$，恰为原来的 2 倍。\n（3）所有投入同比例增加一倍，产出也增加一倍，故为规模报酬不变。",
+          "explanation": "解：（1）$Q = \\sqrt{4} \\times  \\sqrt{9} = 2\\times 3 = 6$。\n（2）$K = 8$、$L = 18$时 $Q = \\sqrt{8} \\times  \\sqrt{18} = \\sqrt{144} = 12$，恰为原来的 2 倍。\n（3）所有投入同比例增加一倍，产出也增加一倍，故为规模报酬不变。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$Q = \\sqrt{4} \\times  \\sqrt{9} = 2\\times 3 = 6$。",
+              "formulaTex": "Q=\\sqrt4\\sqrt9=6",
+              "resultText": "（1）$Q = \\sqrt{4} \\times  \\sqrt{9} = 2\\times 3 = 6$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$K = 8$、$L = 18$时 $Q = \\sqrt{8} \\times  \\sqrt{18} = \\sqrt{144} = 12$，恰为原来的 2 倍。",
+              "formulaTex": "Q=\\sqrt8\\sqrt{18}=12",
+              "resultText": "恰为原来的 2 倍"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）所有投入同比例增加一倍，产出也增加一倍，故为规模报酬不变。",
+              "formulaTex": "\\lambda=2\\Rightarrow\\text{规模报酬不变}",
+              "resultText": "故为规模报酬不变"
+            }
+          ],
+          "conceptTags": [
+            "总产量",
+            "平均产量",
+            "边际产量"
+          ],
+          "visualKind": "production",
+          "relatedSceneId": "production-stages",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch04-c-08",
+          "chapterId": "ch04",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某厂商生产函数 $TP = 12L - 0.5L^{2}$（资本固定），产品价格 $P = 2$，工资 $w = 8$。（1）求劳动边际产量函数；（2）求利润最大化的劳动投入量；（3）求此时的产量、总收益和利润。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$MP_L = dTP/dL = 12 - L$。\n（2）利润最大化条件：边际产品价值 $VMP_L = P\\cdot MP_L = w$，即 $2(12 - L) = 8$，解得 $L = 8$。\n（3）$TP = 12\\times 8 - 0.5\\times 64 = 64$；$TR = 2\\times 64 = 128$；工资成本 = $8\\times 8 = 64$；利润 = $128 - 64 = 64$。",
+          "explanation": "解：（1）$MP_L = dTP/dL = 12 - L$。\n（2）利润最大化条件：边际产品价值 $VMP_L = P\\cdot MP_L = w$，即 $2(12 - L) = 8$，解得 $L = 8$。\n（3）$TP = 12\\times 8 - 0.5\\times 64 = 64$；$TR = 2\\times 64 = 128$；工资成本 = $8\\times 8 = 64$；利润 = $128 - 64 = 64$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$MP_L = dTP/dL = 12 - L$。",
+              "formulaTex": "MP_L=12-L",
+              "resultText": "（1）$MP_L = dTP/dL = 12 - L$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）利润最大化条件：边际产品价值 $VMP_L = P\\cdot MP_L = w$，即 $2(12 - L) = 8$，解得 $L = 8$。",
+              "formulaTex": "VMP_L=P\\cdot MP_L=2(12-L)",
+              "resultText": "解得 $L = 8$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）$TP = 12\\times 8 - 0.5\\times 64 = 64$；$TR = 2\\times 64 = 128$；工资成本 = $8\\times 8 = 64$；利润 = $128 - 64 = 64$。",
+              "formulaTex": "\\begin{aligned}L=8\\\\TP=64\\\\TR=128\\\\\\pi=64\\end{aligned}",
+              "resultText": "利润 = $128 - 64 = 64$"
+            }
+          ],
+          "conceptTags": [
+            "总产量",
+            "平均产量",
+            "边际产量"
+          ],
+          "visualKind": "production",
+          "relatedSceneId": "production-stages",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch04-c-09",
+          "chapterId": "ch04",
+          "number": 9,
+          "type": "calculation",
+          "stem": "某厂商生产函数 $Q = K^0.5\\cdot L^0.5$，当前 $K = 4$、$L = 9$。（1）求 $MP_L$ 与 $MP_K$；（2）求劳动对资本的边际技术替代率 MRTS；（3）若 $w = 1$、$r = 2$，当前要素组合是否最优？应如何调整？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$MP_L = 0.5(K/L)^0.5 = 0.5\\times \\sqrt{4/9} = 1/3$；$MP_K = 0.5(L/K)^0.5 = 0.5\\times \\sqrt{9/4} = 0.75$。\n（2）MRTS(L 对 $K) = MP_L/MP_K = (1/3)/0.75 = 4/9 \\approx  0.44$。\n（3）最优条件为 $MRTS = w/r = 1/2$。现 $MRTS = 4/9$< 1/2，说明劳动相对资本边际产出偏低，应减少劳动投入、增加资本投入，直至两者相等。",
+          "explanation": "解：（1）$MP_L = 0.5(K/L)^0.5 = 0.5\\times \\sqrt{4/9} = 1/3$；$MP_K = 0.5(L/K)^0.5 = 0.5\\times \\sqrt{9/4} = 0.75$。\n（2）MRTS(L 对 $K) = MP_L/MP_K = (1/3)/0.75 = 4/9 \\approx  0.44$。\n（3）最优条件为 $MRTS = w/r = 1/2$。现 $MRTS = 4/9$< 1/2，说明劳动相对资本边际产出偏低，应减少劳动投入、增加资本投入，直至两者相等。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$MP_L = 0.5(K/L)^0.5 = 0.5\\times \\sqrt{4/9} = 1/3$；$MP_K = 0.5(L/K)^0.5 = 0.5\\times \\sqrt{9/4} = 0.75$。",
+              "formulaTex": "\\begin{aligned}MP_L=\\frac13\\\\MP_K=0.75\\end{aligned}",
+              "resultText": "$MP_K = 0.5(L/K)^0.5 = 0.5\\times \\sqrt{9/4} = 0.75$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）MRTS(L 对 $K) = MP_L/MP_K = (1/3)/0.75 = 4/9 \\approx  0.44$。",
+              "formulaTex": "MRTS_{LK}=\\frac{MP_L}{MP_K}=\\frac49",
+              "resultText": "（2）MRTS(L 对 $K) = MP_L/MP_K = (1/3)/0.75 = 4/9 \\approx  0.44$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）最优条件为 $MRTS = w/r = 1/2$。现 $MRTS = 4/9$< 1/2，说明劳动相对资本边际产出偏低，应减少劳动投入、增加资本投入，直至两者相等。",
+              "formulaTex": "\\frac49<\\frac12\\Rightarrow L\\downarrow,\\ K\\uparrow",
+              "resultText": "直至两者相等"
+            }
+          ],
+          "conceptTags": [
+            "等产量线",
+            "等成本线",
+            "要素最优组合"
+          ],
+          "visualKind": "isoquant-cost",
+          "relatedSceneId": "isoquant",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch05",
+      "number": 5,
+      "title": "成本",
+      "questions": [
+        {
+          "id": "ext-ch05-j-01",
+          "chapterId": "ch05",
+          "number": 1,
+          "type": "judge",
+          "stem": "短期平均成本曲线总是位于长期平均成本曲线之上。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "长期平均成本曲线是各短期平均成本曲线的包络线，SAC 不低于 LAC，只有对应最佳规模的 SAC 才与 LAC 相切。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "成本",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch05-j-02",
+          "chapterId": "ch05",
+          "number": 2,
+          "type": "judge",
+          "stem": "平均固定成本随产量增加而不断下降。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "$AFC=\\frac{TFC}{Q}$，TFC 固定，Q 增加则 AFC 递减，且曲线向横轴渐近但永不为零。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "成本",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch05-j-03",
+          "chapterId": "ch05",
+          "number": 3,
+          "type": "judge",
+          "stem": "边际成本曲线与平均可变成本曲线相交于平均可变成本的最低点。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "$MC<AVC$时 AVC 下降，$MC>AVC$时 AVC 上升，故 MC 穿过 AVC 最低点；同理穿过 AC 最低点。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "成本",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch05-j-04",
+          "chapterId": "ch05",
+          "number": 4,
+          "type": "judge",
+          "stem": "长期总成本曲线是短期总成本曲线的包络线。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "LTC 由各产量下可选择的最优规模下的最低总成本连成，故为各 STC 的包络线。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "成本",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch05-j-05",
+          "chapterId": "ch05",
+          "number": 5,
+          "type": "judge",
+          "stem": "沉没成本会影响厂商当前的停产或继续营业决策。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "沉没成本是已发生且无法收回的支出，无论当前如何决策都不能改变，理性决策不应考虑它。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "成本",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch05-j-06",
+          "chapterId": "ch05",
+          "number": 6,
+          "type": "judge",
+          "stem": "范围经济是指同时生产多种产品比分别生产成本更低。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "范围经济源于共享设备、技术、品牌、管理渠道等，使联合生产的平均成本低于单独生产之和。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "成本",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch05-c-07",
+          "chapterId": "ch05",
+          "number": 7,
+          "type": "calculation",
+          "stem": "某企业年销售额（总收益）为 110 万元，原材料支出 30 万元、工资 40 万元、折旧 10 万元；企业主自有资本 50 万元若存入银行可得利息 5 万元，若受雇于他人可得薪金 15 万元。（1）会计成本（显性成本）是多少？（2）隐性成本是多少？（3）经济成本是多少？（4）会计利润与经济利润各是多少？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）会计成本（显性成本）= $30 + 40 + 10 = 80$（万元）。\n（2）隐性成本 = 自有资本利息 5 + 自我雇佣薪金 $15 = 20$（万元）。\n（3）经济成本 = 显性成本 + 隐性成本 = $80 + 20 = 100$（万元）。\n（4）会计利润 = $110 - 80 = 30$（万元）；经济利润 = $110 - 100 = 10$（万元）。",
+          "explanation": "解：（1）会计成本（显性成本）= $30 + 40 + 10 = 80$（万元）。\n（2）隐性成本 = 自有资本利息 5 + 自我雇佣薪金 $15 = 20$（万元）。\n（3）经济成本 = 显性成本 + 隐性成本 = $80 + 20 = 100$（万元）。\n（4）会计利润 = $110 - 80 = 30$（万元）；经济利润 = $110 - 100 = 10$（万元）。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）会计成本（显性成本）= $30 + 40 + 10 = 80$（万元）。",
+              "formulaTex": "TC_{\\text{显性}}=30+40+10=80",
+              "resultText": "（1）会计成本（显性成本）= $30 + 40 + 10 = 80$（万元）"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）隐性成本 = 自有资本利息 5 + 自我雇佣薪金 $15 = 20$（万元）。",
+              "formulaTex": "TC_{\\text{隐性}}=5+15=20",
+              "resultText": "（2）隐性成本 = 自有资本利息 5 + 自我雇佣薪金 $15 = 20$（万元）"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）经济成本 = 显性成本 + 隐性成本 = $80 + 20 = 100$（万元）。",
+              "formulaTex": "TC_{\\text{经济}}=80+20=100",
+              "resultText": "（3）经济成本 = 显性成本 + 隐性成本 = $80 + 20 = 100$（万元）"
+            },
+            {
+              "label": "第 4 问",
+              "text": "（4）会计利润 = $110 - 80 = 30$（万元）；经济利润 = $110 - 100 = 10$（万元）。",
+              "formulaTex": "\\begin{aligned}\\pi_{\\text{会计}}=30\\\\\\pi_{\\text{经济}}=10\\end{aligned}",
+              "resultText": "经济利润 = $110 - 100 = 10$（万元）"
+            }
+          ],
+          "conceptTags": [
+            "成本函数",
+            "平均成本",
+            "边际成本"
+          ],
+          "visualKind": "cost-curves",
+          "relatedSceneId": "short-run-costs",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch05-c-08",
+          "chapterId": "ch05",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某厂商短期总成本函数 $STC = 0.04Q^{3} - 0.8Q^{2} + 10Q + 20$。（1）写出 TFC、TVC、ATC、AVC、AFC、MC 函数；（2）求 $Q = 10$时各成本值；（3）验证 MC 曲线通过 AVC 曲线的最低点。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$TFC = 20$；$TVC = 0.04Q^{3} - 0.8Q^{2} + 10Q$；$ATC = STC/Q$；$AVC = TVC/Q = 0.04Q^{2} - 0.8Q + 10$；$AFC = 20/Q$；$MC = dSTC/dQ = 0.12Q^{2} - 1.6Q + 10$。\n（2）$Q = 10$：$STC = 80$，$TVC = 60$，$ATC = 8$，$AVC = 6$，$AFC = 2$，$MC = 6$。\n（3）$AVC = 0.04Q^{2} - 0.8Q + 10$的最低点 $Q = 0.8/(2\\times 0.04) = 10$，此时 $AVC = 6$；而 $MC(10) = 6$，恰与 AVC 最小值相等，故 MC 通过 AVC 最低点。",
+          "explanation": "解：（1）$TFC = 20$；$TVC = 0.04Q^{3} - 0.8Q^{2} + 10Q$；$ATC = STC/Q$；$AVC = TVC/Q = 0.04Q^{2} - 0.8Q + 10$；$AFC = 20/Q$；$MC = dSTC/dQ = 0.12Q^{2} - 1.6Q + 10$。\n（2）$Q = 10$：$STC = 80$，$TVC = 60$，$ATC = 8$，$AVC = 6$，$AFC = 2$，$MC = 6$。\n（3）$AVC = 0.04Q^{2} - 0.8Q + 10$的最低点 $Q = 0.8/(2\\times 0.04) = 10$，此时 $AVC = 6$；而 $MC(10) = 6$，恰与 AVC 最小值相等，故 MC 通过 AVC 最低点。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$TFC = 20$；$TVC = 0.04Q^{3} - 0.8Q^{2} + 10Q$；$ATC = STC/Q$；$AVC = TVC/Q = 0.04Q^{2} - 0.8Q + 10$；$AFC = 20/Q$；$MC = dSTC/dQ = 0.12Q^{2} - 1.6Q + 10$。",
+              "formulaTex": "STC=0.04Q^3-0.8Q^2+10Q+20",
+              "resultText": "$MC = dSTC/dQ = 0.12Q^{2} - 1.6Q + 10$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$Q = 10$：$STC = 80$，$TVC = 60$，$ATC = 8$，$AVC = 6$，$AFC = 2$，$MC = 6$。",
+              "formulaTex": "Q=10:\\ ATC=8,\\ AVC=6,\\ MC=6",
+              "resultText": "$MC = 6$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）$AVC = 0.04Q^{2} - 0.8Q + 10$的最低点 $Q = 0.8/(2\\times 0.04) = 10$，此时 $AVC = 6$；而 $MC(10) = 6$，恰与 AVC 最小值相等，故 MC 通过 AVC 最低点。",
+              "formulaTex": "MC(Q)=AVC(Q)\\Rightarrow Q=10",
+              "resultText": "故 MC 通过 AVC 最低点"
+            }
+          ],
+          "conceptTags": [
+            "成本函数",
+            "平均成本",
+            "边际成本"
+          ],
+          "visualKind": "cost-curves",
+          "relatedSceneId": "short-run-costs",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch05-c-09",
+          "chapterId": "ch05",
+          "number": 9,
+          "type": "calculation",
+          "stem": "某厂商生产函数 $Q = K^0.5\\cdot L^0.5$，工资 $w = 4$、租金 $r = 1$，要生产 $Q = 20$。（1）求成本最小化的资本与劳动投入组合；（2）最小总成本是多少？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）成本最小化条件：$K/L = w/r = 4/1 = 4$，即 $K = 4L$。代入生产函数 $Q = \\sqrt{4L}\\cdot \\sqrt{L} = 2L = 20$，得 $L = 10$，$K = 40$。\n（2）最小总成本 $C = wL + rK = 4\\times 10 + 1\\times 40 = 80$。",
+          "explanation": "解：（1）成本最小化条件：$K/L = w/r = 4/1 = 4$，即 $K = 4L$。代入生产函数 $Q = \\sqrt{4L}\\cdot \\sqrt{L} = 2L = 20$，得 $L = 10$，$K = 40$。\n（2）最小总成本 $C = wL + rK = 4\\times 10 + 1\\times 40 = 80$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）成本最小化条件：$K/L = w/r = 4/1 = 4$，即 $K = 4L$。代入生产函数 $Q = \\sqrt{4L}\\cdot \\sqrt{L} = 2L = 20$，得 $L = 10$，$K = 40$。",
+              "formulaTex": "\\frac{K}{L}=\\frac{w}{r}=4",
+              "resultText": "$K = 40$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）最小总成本 $C = wL + rK = 4\\times 10 + 1\\times 40 = 80$。",
+              "formulaTex": "Q=2L=20\\Rightarrow L=10",
+              "resultText": "（2）最小总成本 $C = wL + rK = 4\\times 10 + 1\\times 40 = 80$"
+            }
+          ],
+          "conceptTags": [
+            "等产量线",
+            "等成本线",
+            "要素最优组合"
+          ],
+          "visualKind": "isoquant-cost",
+          "relatedSceneId": "isoquant",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch05-c-10",
+          "chapterId": "ch05",
+          "number": 10,
+          "type": "calculation",
+          "stem": "某厂商长期总成本函数 $LTC = Q^{3} - 20Q^{2} + 200Q$。（1）求长期平均成本 LAC 与长期边际成本 LMC 函数；（2）求 LAC 最小时的产量及最小 LAC；（3）验证此时 $LAC = LMC$。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$LAC = LTC/Q = Q^{2} - 20Q + 200$；$LMC = dLTC/dQ = 3Q^{2} - 40Q + 200$。\n（2）LAC 最小时 $Q = 20/(2\\times 1) = 10$，最小 $LAC = 10^{2} - 20\\times 10 + 200 = 100$。\n（3）$LMC(10) = 3\\times 100 - 40\\times 10 + 200 = 100$，与最小 LAC 相等，验证成立。",
+          "explanation": "解：（1）$LAC = LTC/Q = Q^{2} - 20Q + 200$；$LMC = dLTC/dQ = 3Q^{2} - 40Q + 200$。\n（2）LAC 最小时 $Q = 20/(2\\times 1) = 10$，最小 $LAC = 10^{2} - 20\\times 10 + 200 = 100$。\n（3）$LMC(10) = 3\\times 100 - 40\\times 10 + 200 = 100$，与最小 LAC 相等，验证成立。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$LAC = LTC/Q = Q^{2} - 20Q + 200$；$LMC = dLTC/dQ = 3Q^{2} - 40Q + 200$。",
+              "formulaTex": "LAC=Q^2-20Q+200",
+              "resultText": "$LMC = dLTC/dQ = 3Q^{2} - 40Q + 200$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）LAC 最小时 $Q = 20/(2\\times 1) = 10$，最小 $LAC = 10^{2} - 20\\times 10 + 200 = 100$。",
+              "formulaTex": "LAC'=2Q-20=0\\Rightarrow Q=10",
+              "resultText": "最小 $LAC = 10^{2} - 20\\times 10 + 200 = 100$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）$LMC(10) = 3\\times 100 - 40\\times 10 + 200 = 100$，与最小 LAC 相等，验证成立。",
+              "formulaTex": "LAC(10)=LMC(10)=100",
+              "resultText": "验证成立"
+            }
+          ],
+          "conceptTags": [
+            "成本函数",
+            "平均成本",
+            "边际成本"
+          ],
+          "visualKind": "cost-curves",
+          "relatedSceneId": "short-run-costs",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch06",
+      "number": 6,
+      "title": "完全竞争市场",
+      "questions": [
+        {
+          "id": "ext-ch06-j-01",
+          "chapterId": "ch06",
+          "number": 1,
+          "type": "judge",
+          "stem": "完全竞争厂商是价格的接受者，只能按市场既定价格出售产品。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "厂商数量极多、产品同质、信息完全，单个厂商产量占市场比重极小，提价则失去顾客、降价无必要，故只能接受市场价格。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch06-j-02",
+          "chapterId": "ch06",
+          "number": 2,
+          "type": "judge",
+          "stem": "完全竞争厂商在短期均衡时一定能获得正的经济利润。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "短期均衡可能有超额利润、正常利润（收支相抵）或亏损，取决于价格与 AC 的关系；只要 $P\\ge AVC$就继续生产。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch06-j-03",
+          "chapterId": "ch06",
+          "number": 3,
+          "type": "judge",
+          "stem": "当市场价格低于平均可变成本最低点时，厂商应继续生产以弥补固定成本。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "$P<AVC$最低点时，销售收入连可变成本都覆盖不了，每多生产多亏损，应停产；停产只损失固定成本，为最优选择。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch06-j-04",
+          "chapterId": "ch06",
+          "number": 4,
+          "type": "judge",
+          "stem": "完全竞争行业的长期供给曲线一定是一条水平线。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "只有成本不变行业的长期供给曲线才是水平的；成本递增行业向右上方倾斜，成本递减行业向右下方倾斜。故『一定水平』过于绝对。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch06-j-05",
+          "chapterId": "ch06",
+          "number": 5,
+          "type": "judge",
+          "stem": "完全竞争市场假定买卖双方都拥有完全信息。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "完全竞争的基本假设包括：大量买者卖者、产品同质、要素自由流动、信息完全。信息完全使厂商与消费者都了解市场价格与质量。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch06-c-06",
+          "chapterId": "ch06",
+          "number": 6,
+          "type": "calculation",
+          "stem": "完全竞争厂商的市场价格 $P = 25$，短期总成本 $STC = 0.5Q^{2} + 5Q + 100$。（1）求利润最大化的产量；（2）求此时的利润；（3）判断厂商是否应继续生产。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$MC = dSTC/dQ = Q + 5$，完全竞争厂商 $P = MC$：$Q + 5 = 25$，得 $Q = 20$。\n（2）$STC = 0.5\\times 400 + 5\\times 20 + 100 = 400$，$TR = 25\\times 20 = 500$，利润 = $500 - 400 = 100$。\n（3）$AVC = TVC/Q = (0.5Q^{2} + 5Q)/Q = 0.5Q + 5$，在 $Q = 20$时 $AVC = 15$< $P = 25$，故应继续生产。",
+          "explanation": "解：（1）$MC = dSTC/dQ = Q + 5$，完全竞争厂商 $P = MC$：$Q + 5 = 25$，得 $Q = 20$。\n（2）$STC = 0.5\\times 400 + 5\\times 20 + 100 = 400$，$TR = 25\\times 20 = 500$，利润 = $500 - 400 = 100$。\n（3）$AVC = TVC/Q = (0.5Q^{2} + 5Q)/Q = 0.5Q + 5$，在 $Q = 20$时 $AVC = 15$< $P = 25$，故应继续生产。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$MC = dSTC/dQ = Q + 5$，完全竞争厂商 $P = MC$：$Q + 5 = 25$，得 $Q = 20$。",
+              "formulaTex": "MC=Q+5=25",
+              "resultText": "得 $Q = 20$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$STC = 0.5\\times 400 + 5\\times 20 + 100 = 400$，$TR = 25\\times 20 = 500$，利润 = $500 - 400 = 100$。",
+              "formulaTex": "\\begin{aligned}Q=20\\\\TR=500\\\\STC=400\\end{aligned}",
+              "resultText": "利润 = $500 - 400 = 100$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）$AVC = TVC/Q = (0.5Q^{2} + 5Q)/Q = 0.5Q + 5$，在 $Q = 20$时 $AVC = 15$< $P = 25$，故应继续生产。",
+              "formulaTex": "\\begin{aligned}\\pi=100\\\\AVC=15<25\\end{aligned}",
+              "resultText": "故应继续生产"
+            }
+          ],
+          "conceptTags": [
+            "完全竞争",
+            "短期均衡",
+            "长期均衡"
+          ],
+          "visualKind": "perfect-competition",
+          "relatedSceneId": "perfect-competition",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch06-c-07",
+          "chapterId": "ch06",
+          "number": 7,
+          "type": "calculation",
+          "stem": "完全竞争厂商的短期总成本 $STC = Q^{2} + 4Q + 36$，产品价格 $P = 10$。（1）求利润最大化产量；（2）求利润或亏损额；（3）比较继续营业与停业的损失并作出决策。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$MC = 2Q + 4 = P = 10$，得 $Q = 3$。\n（2）$STC = 9 + 12 + 36 = 57$，$TR = 10\\times 3 = 30$，亏损 = $57 - 30 = 27$。\n（3）若停业，损失为固定成本 $TFC = 36$；继续营业亏损 $27 < 36$，故应继续生产。",
+          "explanation": "解：（1）$MC = 2Q + 4 = P = 10$，得 $Q = 3$。\n（2）$STC = 9 + 12 + 36 = 57$，$TR = 10\\times 3 = 30$，亏损 = $57 - 30 = 27$。\n（3）若停业，损失为固定成本 $TFC = 36$；继续营业亏损 $27 < 36$，故应继续生产。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$MC = 2Q + 4 = P = 10$，得 $Q = 3$。",
+              "formulaTex": "MC=2Q+4=10\\Rightarrow Q=3",
+              "resultText": "得 $Q = 3$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$STC = 9 + 12 + 36 = 57$，$TR = 10\\times 3 = 30$，亏损 = $57 - 30 = 27$。",
+              "formulaTex": "\\pi=30-57=-27",
+              "resultText": "亏损 = $57 - 30 = 27$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）若停业，损失为固定成本 $TFC = 36$；继续营业亏损 $27 < 36$，故应继续生产。",
+              "formulaTex": "27<36\\Rightarrow\\text{继续营业}",
+              "resultText": "故应继续生产"
+            }
+          ],
+          "conceptTags": [
+            "完全竞争",
+            "短期均衡",
+            "长期均衡"
+          ],
+          "visualKind": "perfect-competition",
+          "relatedSceneId": "perfect-competition",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch06-c-08",
+          "chapterId": "ch06",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某完全竞争行业的典型厂商长期平均成本 $LAC = Q^{2} - 20Q + 120$，市场需求 $Q^{d} = 1000 - 10P$。（1）求单个厂商长期均衡时的产量与价格；（2）求市场均衡交易量；（3）求长期均衡时的厂商数量。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）长期均衡时 $P = LAC$的最小值。$LAC = Q^{2} - 20Q + 120$在 $Q = 10$处最小，最小 $LAC = 100 - 200 + 120 = 20$，故 $P = 20$，单个厂商产量 $Q = 10$。\n（2）市场交易量 $Q^{d} = 1000 - 10\\times 20 = 800$。\n（3）厂商数量 $n = 800/10 = 80$（家）。",
+          "explanation": "解：（1）长期均衡时 $P = LAC$的最小值。$LAC = Q^{2} - 20Q + 120$在 $Q = 10$处最小，最小 $LAC = 100 - 200 + 120 = 20$，故 $P = 20$，单个厂商产量 $Q = 10$。\n（2）市场交易量 $Q^{d} = 1000 - 10\\times 20 = 800$。\n（3）厂商数量 $n = 800/10 = 80$（家）。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）长期均衡时 $P = LAC$的最小值。$LAC = Q^{2} - 20Q + 120$在 $Q = 10$处最小，最小 $LAC = 100 - 200 + 120 = 20$，故 $P = 20$，单个厂商产量 $Q = 10$。",
+              "formulaTex": "\\begin{aligned}\\min LAC=20\\\\Q_f=10\\end{aligned}",
+              "resultText": "单个厂商产量 $Q = 10$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）市场交易量 $Q^{d} = 1000 - 10\\times 20 = 800$。",
+              "formulaTex": "Q_m=1000-10(20)=800",
+              "resultText": "（2）市场交易量 $Q^{d} = 1000 - 10\\times 20 = 800$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）厂商数量 $n = 800/10 = 80$（家）。",
+              "formulaTex": "n=\\frac{800}{10}=80",
+              "resultText": "（3）厂商数量 $n = 800/10 = 80$（家）"
+            }
+          ],
+          "conceptTags": [
+            "完全竞争",
+            "短期均衡",
+            "长期均衡"
+          ],
+          "visualKind": "perfect-competition",
+          "relatedSceneId": "perfect-competition",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch07",
+      "number": 7,
+      "title": "不完全竞争市场",
+      "questions": [
+        {
+          "id": "ext-ch07-j-01",
+          "chapterId": "ch07",
+          "number": 1,
+          "type": "judge",
+          "stem": "垄断厂商面对的需求曲线就是整个市场的需求曲线。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "垄断厂商是行业内唯一卖者，故其需求曲线即市场需求曲线，向右下方倾斜，要通过降价才能增加销量。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "不完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch07-j-02",
+          "chapterId": "ch07",
+          "number": 2,
+          "type": "judge",
+          "stem": "垄断厂商只要拥有垄断势力就一定能获得超额利润。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "垄断利润还取决于需求与成本：若需求不足或平均成本高于价格，垄断厂商也会亏损，长期可通过调整规模或退出改善，但不保证盈利。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "不完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch07-j-03",
+          "chapterId": "ch07",
+          "number": 3,
+          "type": "judge",
+          "stem": "垄断厂商的边际收益曲线位于需求曲线的下方。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "因需求曲线向右下倾斜，降价不仅影响新增销量还压低之前所有销量的价格，故 $MR<P$，MR 曲线位于需求曲线之下（线性需求时 MR 斜率为其两倍）。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "不完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch07-j-04",
+          "chapterId": "ch07",
+          "number": 4,
+          "type": "judge",
+          "stem": "一级价格歧视会剥夺全部消费者剩余。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "一级价格歧视按消费者愿意支付的最高价格逐单位出售，价格等于需求曲线上的保留价格，消费者剩余全部转化为垄断利润。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "不完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch07-j-05",
+          "chapterId": "ch07",
+          "number": 5,
+          "type": "judge",
+          "stem": "垄断竞争市场的产品存在差异，因此厂商对价格有一定控制力。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "产品差异使每个厂商面对略有倾斜的需求曲线，短期可获超额利润；但进入退出容易，长期超额利润趋于零。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "不完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch07-j-06",
+          "chapterId": "ch07",
+          "number": 6,
+          "type": "judge",
+          "stem": "古诺双寡头均衡时，两厂商的产量之和等于完全垄断时的产量。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "若市场需求 $P=a-bQ$、边际成本为 c，垄断产量为 $\\frac{a-c}{2b}$，古诺双寡头各产 $\\frac{a-c}{3b}$、合计 2$\\frac{a-c}{3b}$，大于垄断产量而小于完全竞争产量。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "不完全竞争市场",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch07-c-07",
+          "chapterId": "ch07",
+          "number": 7,
+          "type": "calculation",
+          "stem": "某垄断厂商面临需求 $P = 100 - Q$，成本函数 $TC = 20Q + 100$。（1）求利润最大化的产量和价格；（2）求利润；（3）若政府要求按 $P = MC$定价，产量和价格各是多少？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$TR = 100Q - Q^{2}$，$MR = 100 - 2Q$；$MC = 20$。令 $MR = MC$：$100 - 2Q = 20$，得 $Q = 40$，$P = 60$。\n（2）$TR = 60\\times 40 = 2400$，$TC = 20\\times 40 + 100 = 900$，利润 = $2400 - 900 = 1500$。\n（3）$P = MC$：$100 - Q = 20$，得 $Q = 80$，$P = 20$。",
+          "explanation": "解：（1）$TR = 100Q - Q^{2}$，$MR = 100 - 2Q$；$MC = 20$。令 $MR = MC$：$100 - 2Q = 20$，得 $Q = 40$，$P = 60$。\n（2）$TR = 60\\times 40 = 2400$，$TC = 20\\times 40 + 100 = 900$，利润 = $2400 - 900 = 1500$。\n（3）$P = MC$：$100 - Q = 20$，得 $Q = 80$，$P = 20$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$TR = 100Q - Q^{2}$，$MR = 100 - 2Q$；$MC = 20$。令 $MR = MC$：$100 - 2Q = 20$，得 $Q = 40$，$P = 60$。",
+              "formulaTex": "MR=100-2Q=20\\Rightarrow Q=40",
+              "resultText": "$P = 60$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$TR = 60\\times 40 = 2400$，$TC = 20\\times 40 + 100 = 900$，利润 = $2400 - 900 = 1500$。",
+              "formulaTex": "\\begin{aligned}P=60\\\\\\pi=1500\\end{aligned}",
+              "resultText": "利润 = $2400 - 900 = 1500$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）$P = MC$：$100 - Q = 20$，得 $Q = 80$，$P = 20$。",
+              "formulaTex": "P=MC\\Rightarrow Q=80,\\ P=20",
+              "resultText": "$P = 20$"
+            }
+          ],
+          "conceptTags": [
+            "垄断",
+            "边际收益",
+            "无谓损失"
+          ],
+          "visualKind": "monopoly",
+          "relatedSceneId": "monopoly",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch07-c-08",
+          "chapterId": "ch07",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某垄断厂商在两个分割市场销售，需求分别为 $P_{1} = 100 - Q_{1}$、$P_{2} = 80 - Q_{2}$，边际成本恒为 $MC = 10$。（1）求各市场利润最大化的产量和价格；（2）求总利润；（3）若只能统一定价，产量、价格与利润是多少？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）市场 1：$MR_{1} = 100 - 2Q_{1} = 10$，得 $Q_{1} = 45$，$P_{1} = 55$；市场 2：$MR_{2} = 80 - 2Q_{2} = 10$，得 $Q_{2} = 35$，$P_{2} = 45$。\n（2）$TR = 55\\times 45 + 45\\times 35 = 2475 + 1575 = 4050$，$TC = 10\\times (45 + 35) = 800$，利润 = 3250。\n（3）统一定价时合并需求 $Q = 180 - 2P$，即 $P = 90 - Q/2$，$MR = 90 - Q = MC = 10$，得 $Q = 80$，$P = 50$，利润 = ($50 - 10)\\times 80 = 3200$< 3250，故价格歧视利润更高。",
+          "explanation": "解：（1）市场 1：$MR_{1} = 100 - 2Q_{1} = 10$，得 $Q_{1} = 45$，$P_{1} = 55$；市场 2：$MR_{2} = 80 - 2Q_{2} = 10$，得 $Q_{2} = 35$，$P_{2} = 45$。\n（2）$TR = 55\\times 45 + 45\\times 35 = 2475 + 1575 = 4050$，$TC = 10\\times (45 + 35) = 800$，利润 = 3250。\n（3）统一定价时合并需求 $Q = 180 - 2P$，即 $P = 90 - Q/2$，$MR = 90 - Q = MC = 10$，得 $Q = 80$，$P = 50$，利润 = ($50 - 10)\\times 80 = 3200$< 3250，故价格歧视利润更高。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）市场 1：$MR_{1} = 100 - 2Q_{1} = 10$，得 $Q_{1} = 45$，$P_{1} = 55$；市场 2：$MR_{2} = 80 - 2Q_{2} = 10$，得 $Q_{2} = 35$，$P_{2} = 45$。",
+              "formulaTex": "MR_1=100-2Q_1=10\\Rightarrow Q_1=45",
+              "resultText": "$P_{2} = 45$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$TR = 55\\times 45 + 45\\times 35 = 2475 + 1575 = 4050$，$TC = 10\\times (45 + 35) = 800$，利润 = 3250。",
+              "formulaTex": "MR_2=80-2Q_2=10\\Rightarrow Q_2=35",
+              "resultText": "利润 = 3250"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）统一定价时合并需求 $Q = 180 - 2P$，即 $P = 90 - Q/2$，$MR = 90 - Q = MC = 10$，得 $Q = 80$，$P = 50$，利润 = ($50 - 10)\\times 80 = 3200$< 3250，故价格歧视利润更高。",
+              "formulaTex": "\\pi=3250",
+              "resultText": "故价格歧视利润更高"
+            }
+          ],
+          "conceptTags": [
+            "价格歧视",
+            "市场分割",
+            "利润最大化"
+          ],
+          "visualKind": "price-discrimination",
+          "relatedSceneId": "price-discrimination",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch07-c-09",
+          "chapterId": "ch07",
+          "number": 9,
+          "type": "calculation",
+          "stem": "某双寡头市场（古诺模型）需求 $P = 100 - Q$，两厂商边际成本均为 $MC = 10$。（1）求古诺均衡下各厂商产量、市场总产量与价格；（2）求各厂商利润；（3）与垄断、完全竞争的结果作比较。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）厂商 1 的反应函数：$q_{1} = (90 - q_{2})/2$，厂商 2：$q_{2} = (90 - q_{1})/2$，联立得 $q_{1} = q_{2} = 30$，市场 $Q = 60$，$P = 100 - 60 = 40$。\n（2）各厂商利润 = ($40 - 10)\\times 30 = 900$。\n（3）垄断：$MR = 100 - 2Q = 10$→ $Q = 45$，$P = 55$，利润 = 2025；完全竞争：$P = MC = 10$→ $Q = 90$，利润 = 0。产量上完全竞争（90）> 古诺（60）> 垄断（45），价格上则相反。",
+          "explanation": "解：（1）厂商 1 的反应函数：$q_{1} = (90 - q_{2})/2$，厂商 2：$q_{2} = (90 - q_{1})/2$，联立得 $q_{1} = q_{2} = 30$，市场 $Q = 60$，$P = 100 - 60 = 40$。\n（2）各厂商利润 = ($40 - 10)\\times 30 = 900$。\n（3）垄断：$MR = 100 - 2Q = 10$→ $Q = 45$，$P = 55$，利润 = 2025；完全竞争：$P = MC = 10$→ $Q = 90$，利润 = 0。产量上完全竞争（90）> 古诺（60）> 垄断（45），价格上则相反。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）厂商 1 的反应函数：$q_{1} = (90 - q_{2})/2$，厂商 2：$q_{2} = (90 - q_{1})/2$，联立得 $q_{1} = q_{2} = 30$，市场 $Q = 60$，$P = 100 - 60 = 40$。",
+              "formulaTex": "\\begin{aligned}q_1=\\frac{90-q_2}{2}\\\\q_2=\\frac{90-q_1}{2}\\end{aligned}",
+              "resultText": "$P = 100 - 60 = 40$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）各厂商利润 = ($40 - 10)\\times 30 = 900$。",
+              "formulaTex": "\\begin{aligned}q_1=q_2=30\\\\Q=60\\\\P=40\\end{aligned}",
+              "resultText": "（2）各厂商利润 = ($40 - 10)\\times 30 = 900$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）垄断：$MR = 100 - 2Q = 10$→ $Q = 45$，$P = 55$，利润 = 2025；完全竞争：$P = MC = 10$→ $Q = 90$，利润 = 0。产量上完全竞争（90）> 古诺（60）> 垄断（45），价格上则相反。",
+              "formulaTex": "\\pi_i=(40-10)(30)=900",
+              "resultText": "价格上则相反"
+            }
+          ],
+          "conceptTags": [
+            "古诺模型",
+            "反应函数",
+            "纳什均衡"
+          ],
+          "visualKind": "cournot",
+          "relatedSceneId": "cournot",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch07-c-10",
+          "chapterId": "ch07",
+          "number": 10,
+          "type": "calculation",
+          "stem": "某垄断厂商面临的需求价格弹性 $E_d = -3$，边际成本 $MC = 20$。（1）求勒纳指数 L；（2）求利润最大化价格 P；（3）求价格加成率 $\\frac{P-MC}{MC}$。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）勒纳指数 $L = -1/E_d = 1/3$。\n（2）由 $L = (P - MC)/P$，即 $1/3 = (P - 20)/P$，解得 $P = 30$。\n（3）加成率 = ($30 - 20)/20 = 50%$。",
+          "explanation": "解：（1）勒纳指数 $L = -1/E_d = 1/3$。\n（2）由 $L = (P - MC)/P$，即 $1/3 = (P - 20)/P$，解得 $P = 30$。\n（3）加成率 = ($30 - 20)/20 = 50%$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）勒纳指数 $L = -1/E_d = 1/3$。",
+              "formulaTex": "L=-\\frac1{E_d}=\\frac13",
+              "resultText": "（1）勒纳指数 $L = -1/E_d = 1/3$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）由 $L = (P - MC)/P$，即 $1/3 = (P - 20)/P$，解得 $P = 30$。",
+              "formulaTex": "\\frac{P-20}{P}=\\frac13\\Rightarrow P=30",
+              "resultText": "解得 $P = 30$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）加成率 = ($30 - 20)/20 = 50%$。",
+              "formulaTex": "\\frac{P-MC}{MC}=50\\%",
+              "resultText": "（3）加成率 = ($30 - 20)/20 = 50%$"
+            }
+          ],
+          "conceptTags": [
+            "垄断",
+            "边际收益",
+            "无谓损失"
+          ],
+          "visualKind": "monopoly",
+          "relatedSceneId": "monopoly",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch08",
+      "number": 8,
+      "title": "生产要素价格的决定",
+      "questions": [
+        {
+          "id": "ext-ch08-j-01",
+          "chapterId": "ch08",
+          "number": 1,
+          "type": "judge",
+          "stem": "在完全竞争的产品与要素市场中，厂商对劳动的需求取决于劳动的边际产品价值。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "$VMP=P\\times MP$，完全竞争厂商按 $VMP=w$ 决定劳动雇佣量，故劳动需求曲线即 VMP 曲线向下倾斜的部分。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产要素价格的决定",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch08-j-02",
+          "chapterId": "ch08",
+          "number": 2,
+          "type": "judge",
+          "stem": "劳动供给曲线向后弯曲，是因为高工资时收入效应超过了替代效应。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "工资上升的替代效应使人减少闲暇多工作，收入效应使人增加闲暇（收入高了买得起闲暇）；当收入效应超过替代效应时，劳动供给量随工资上升而减少，曲线向后弯曲。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产要素价格的决定",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch08-j-03",
+          "chapterId": "ch08",
+          "number": 3,
+          "type": "judge",
+          "stem": "利息是对资本家『等待』的报酬，可视为资本的机会成本。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "利息源于资本的时间价值与稀缺性，是放弃现期消费、把资源用于投资的报酬，也构成使用资本的机会成本。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产要素价格的决定",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch08-j-04",
+          "chapterId": "ch08",
+          "number": 4,
+          "type": "judge",
+          "stem": "洛伦兹曲线越接近对角线，说明收入分配越不平等。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "对角线为绝对平等线，洛伦兹曲线越接近它收入分配越平等；离得越远越不平等，基尼系数也越大。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产要素价格的决定",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch08-j-05",
+          "chapterId": "ch08",
+          "number": 5,
+          "type": "judge",
+          "stem": "基尼系数等于 0 表示收入分配绝对平等。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "$\\text{基尼系数}=\\frac{A}{A+B}$，介于 0 与 1 之间：0 表示洛伦兹曲线与对角线重合，即绝对平等；1 表示绝对不平等。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "生产要素价格的决定",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch08-c-06",
+          "chapterId": "ch08",
+          "number": 6,
+          "type": "calculation",
+          "stem": "某厂商生产函数 $Q = 12L - 0.5L^{2}$（资本固定），产品价格 $P = 4$，工资 $w = 20$。（1）求劳动的边际产品价值 $VMP_L$；（2）求利润最大化的劳动就业量；（3）求此时的产量与利润。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$MP_L = 12 - L$，边际产品价值 $VMP_L = P\\cdot MP_L = 4(12 - L)$。\n（2）利润最大化条件 $VMP_L = w$：$4(12 - L) = 20$，解得 $L = 7$。\n（3）$Q = 12\\times 7 - 0.5\\times 49 = 59.5$；$TR = 4\\times 59.5 = 238$；工资成本 = $20\\times 7 = 140$；利润 = $238 - 140 = 98$。",
+          "explanation": "解：（1）$MP_L = 12 - L$，边际产品价值 $VMP_L = P\\cdot MP_L = 4(12 - L)$。\n（2）利润最大化条件 $VMP_L = w$：$4(12 - L) = 20$，解得 $L = 7$。\n（3）$Q = 12\\times 7 - 0.5\\times 49 = 59.5$；$TR = 4\\times 59.5 = 238$；工资成本 = $20\\times 7 = 140$；利润 = $238 - 140 = 98$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$MP_L = 12 - L$，边际产品价值 $VMP_L = P\\cdot MP_L = 4(12 - L)$。",
+              "formulaTex": "MP_L=12-L",
+              "resultText": "边际产品价值 $VMP_L = P\\cdot MP_L = 4(12 - L)$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）利润最大化条件 $VMP_L = w$：$4(12 - L) = 20$，解得 $L = 7$。",
+              "formulaTex": "VMP_L=4(12-L)=20",
+              "resultText": "解得 $L = 7$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）$Q = 12\\times 7 - 0.5\\times 49 = 59.5$；$TR = 4\\times 59.5 = 238$；工资成本 = $20\\times 7 = 140$；利润 = $238 - 140 = 98$。",
+              "formulaTex": "\\begin{aligned}L=7\\\\Q=59.5\\\\\\pi=98\\end{aligned}",
+              "resultText": "利润 = $238 - 140 = 98$"
+            }
+          ],
+          "conceptTags": [
+            "边际产品价值",
+            "劳动需求",
+            "工资"
+          ],
+          "visualKind": "factor-market",
+          "relatedSceneId": "factor-market",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch08-c-07",
+          "chapterId": "ch08",
+          "number": 7,
+          "type": "calculation",
+          "stem": "某劳动市场需求 $L^{d} = 100 - 5W$，供给 $L^{s} = 10 + 4W$（W 为工资）。（1）求均衡工资与均衡就业量；（2）若政府规定最低工资 $W = 12$，求就业量与失业量。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）令 $L^{d} = L^{s}$：$100 - 5W = 10 + 4W$，得 $W = 10$，$L = 100 - 5\\times 10 = 50$。\n（2）$W = 12$时，劳动需求 $L^{d} = 100 - 60 = 40$，劳动供给 $L^{s} = 10 + 48 = 58$；实际就业量由需求决定为 40，失业量 = $58 - 40 = 18$。",
+          "explanation": "解：（1）令 $L^{d} = L^{s}$：$100 - 5W = 10 + 4W$，得 $W = 10$，$L = 100 - 5\\times 10 = 50$。\n（2）$W = 12$时，劳动需求 $L^{d} = 100 - 60 = 40$，劳动供给 $L^{s} = 10 + 48 = 58$；实际就业量由需求决定为 40，失业量 = $58 - 40 = 18$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）令 $L^{d} = L^{s}$：$100 - 5W = 10 + 4W$，得 $W = 10$，$L = 100 - 5\\times 10 = 50$。",
+              "formulaTex": "100-5W=10+4W\\Rightarrow W=10",
+              "resultText": "$L = 100 - 5\\times 10 = 50$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$W = 12$时，劳动需求 $L^{d} = 100 - 60 = 40$，劳动供给 $L^{s} = 10 + 48 = 58$；实际就业量由需求决定为 40，失业量 = $58 - 40 = 18$。",
+              "formulaTex": "W=12:\\ L_d=40,\\ L_s=58",
+              "resultText": "失业量 = $58 - 40 = 18$"
+            }
+          ],
+          "conceptTags": [
+            "边际产品价值",
+            "劳动需求",
+            "工资"
+          ],
+          "visualKind": "factor-market",
+          "relatedSceneId": "factor-market",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch08-c-08",
+          "chapterId": "ch08",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某完全竞争厂商生产函数 $Q = K^0.5\\cdot L^0.5$（规模报酬不变），$K = 4$、$L = 9$，产品价格 $P = 10$。（1）求劳动与资本的边际产量；（2）求工资率与资本租金率；（3）验证欧拉定理：劳动所得加资本所得等于总产出价值。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）$MP_L = 0.5(K/L)^0.5 = 1/3$；$MP_K = 0.5(L/K)^0.5 = 0.75$。\n（2）完全竞争下要素报酬等于边际产品价值：$w = P\\cdot MP_L = 10/3 \\approx  3.33$，$r = P\\cdot MP_K = 7.5$。\n（3）$Q = \\sqrt{4}\\times \\sqrt{9} = 6$，总产出价值 = $10\\times 6 = 60$；劳动所得 = $wL = (10/3)\\times 9 = 30$，资本所得 = $rK = 7.5\\times 4 = 30$，合计 60，恰等于总产出价值，欧拉定理成立。",
+          "explanation": "解：（1）$MP_L = 0.5(K/L)^0.5 = 1/3$；$MP_K = 0.5(L/K)^0.5 = 0.75$。\n（2）完全竞争下要素报酬等于边际产品价值：$w = P\\cdot MP_L = 10/3 \\approx  3.33$，$r = P\\cdot MP_K = 7.5$。\n（3）$Q = \\sqrt{4}\\times \\sqrt{9} = 6$，总产出价值 = $10\\times 6 = 60$；劳动所得 = $wL = (10/3)\\times 9 = 30$，资本所得 = $rK = 7.5\\times 4 = 30$，合计 60，恰等于总产出价值，欧拉定理成立。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）$MP_L = 0.5(K/L)^0.5 = 1/3$；$MP_K = 0.5(L/K)^0.5 = 0.75$。",
+              "formulaTex": "\\begin{aligned}MP_L=\\frac13\\\\MP_K=0.75\\end{aligned}",
+              "resultText": "$MP_K = 0.5(L/K)^0.5 = 0.75$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）完全竞争下要素报酬等于边际产品价值：$w = P\\cdot MP_L = 10/3 \\approx  3.33$，$r = P\\cdot MP_K = 7.5$。",
+              "formulaTex": "\\begin{aligned}w=\\frac{10}{3}\\\\r=7.5\\end{aligned}",
+              "resultText": "$r = P\\cdot MP_K = 7.5$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）$Q = \\sqrt{4}\\times \\sqrt{9} = 6$，总产出价值 = $10\\times 6 = 60$；劳动所得 = $wL = (10/3)\\times 9 = 30$，资本所得 = $rK = 7.5\\times 4 = 30$，合计 60，恰等于总产出价值，欧拉定理成立。",
+              "formulaTex": "wL+rK=30+30=60",
+              "resultText": "欧拉定理成立"
+            }
+          ],
+          "conceptTags": [
+            "边际产品价值",
+            "劳动需求",
+            "工资"
+          ],
+          "visualKind": "factor-market",
+          "relatedSceneId": "factor-market",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch09",
+      "number": 9,
+      "title": "一般均衡论和福利经济学",
+      "questions": [
+        {
+          "id": "ext-ch09-j-01",
+          "chapterId": "ch09",
+          "number": 1,
+          "type": "judge",
+          "stem": "帕累托最优状态下，任何改变都无法在不使任何人境况变坏的前提下使某些人变好。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "这是帕累托最优的定义：资源配置已达到无法再进行帕累托改进的境界。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "一般均衡论和福利经济学",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch09-j-02",
+          "chapterId": "ch09",
+          "number": 2,
+          "type": "judge",
+          "stem": "交换的帕累托最优条件是所有消费者对任意两种商品的边际替代率相等。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "$MRS^A_{12}=MRS^B_{12}$ 时，任何进一步交换都会损害一方，埃奇沃思盒中表现为两条无差异曲线相切，切点轨迹为契约曲线。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "一般均衡论和福利经济学",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch09-j-03",
+          "chapterId": "ch09",
+          "number": 3,
+          "type": "judge",
+          "stem": "生产可能性边界上的点都满足生产的帕累托最优。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "PPF 上的点表示在既定资源与技术下无法增加一种产品而不减少另一种，即要素配置已达生产效率；边界内的点则可通过重组要素增加产出。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "一般均衡论和福利经济学",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch09-j-04",
+          "chapterId": "ch09",
+          "number": 4,
+          "type": "judge",
+          "stem": "福利经济学第一定理表明，任何帕累托最优配置都可以通过完全竞争市场实现。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "这是福利经济学第二定理的内容。第一定理是指完全竞争均衡是帕累托最优的；第二定理才是指在适当初次分配后，任一帕累托最优可通过竞争市场实现。二者方向相反，易混淆。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "一般均衡论和福利经济学",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch09-j-05",
+          "chapterId": "ch09",
+          "number": 5,
+          "type": "judge",
+          "stem": "一般均衡分析假定其他市场的情况保持不变。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "这是局部均衡分析的假设。一般均衡分析恰恰考察所有市场同时相互联系、相互影响下的整体均衡，如一个市场价格变动会传导至其他市场。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "一般均衡论和福利经济学",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch09-c-06",
+          "chapterId": "ch09",
+          "number": 6,
+          "type": "calculation",
+          "stem": "某经济的生产可能性边界为 $X^{2} + 4Y^{2} = 400$。（1）当 $X = 16$时 Y 是多少？（2）求该点的边际转换率 MRT；（3）若边际替代率 $MRS = 2/3$，该点是否是生产效率点？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）代入 $X = 16$：$256 + 4Y^{2} = 400$，得 $Y^{2} = 36$，$Y = 6$。\n（2）对 PPF 隐函数求导：$2X + 8Y\\cdot (dY/dX) = 0$，故 $dY/dX = -X/(4Y) = -16/24 = -2/3$，边际转换率 $MRT = |dY/dX| = 2/3$。\n（3）生产效率条件为 $MRS = MRT$。这里 $2/3 = 2/3$，故该点是生产效率点。",
+          "explanation": "解：（1）代入 $X = 16$：$256 + 4Y^{2} = 400$，得 $Y^{2} = 36$，$Y = 6$。\n（2）对 PPF 隐函数求导：$2X + 8Y\\cdot (dY/dX) = 0$，故 $dY/dX = -X/(4Y) = -16/24 = -2/3$，边际转换率 $MRT = |dY/dX| = 2/3$。\n（3）生产效率条件为 $MRS = MRT$。这里 $2/3 = 2/3$，故该点是生产效率点。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）代入 $X = 16$：$256 + 4Y^{2} = 400$，得 $Y^{2} = 36$，$Y = 6$。",
+              "formulaTex": "X=16\\Rightarrow Y=6",
+              "resultText": "$Y = 6$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）对 PPF 隐函数求导：$2X + 8Y\\cdot (dY/dX) = 0$，故 $dY/dX = -X/(4Y) = -16/24 = -2/3$，边际转换率 $MRT = |dY/dX| = 2/3$。",
+              "formulaTex": "\\frac{dY}{dX}=-\\frac{X}{4Y}=-\\frac23",
+              "resultText": "边际转换率 $MRT = |dY/dX| = 2/3$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）生产效率条件为 $MRS = MRT$。这里 $2/3 = 2/3$，故该点是生产效率点。",
+              "formulaTex": "MRT=MRS=\\frac23",
+              "resultText": "故该点是生产效率点"
+            }
+          ],
+          "conceptTags": [
+            "生产可能性边界",
+            "机会成本",
+            "资源配置"
+          ],
+          "visualKind": "ppf",
+          "relatedSceneId": "ppf",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch09-c-07",
+          "chapterId": "ch09",
+          "number": 7,
+          "type": "calculation",
+          "stem": "两人 A、B 与两种商品 X、Y 的经济中，X、Y 总量均为 10，效用函数 $U_A = X_A\\cdot Y_A$，$U_B = X_B\\cdot Y_B$。（1）写出契约曲线方程；（2）在契约曲线上取 $X_A = Y_A = 6$，求 A、B 的效用；（3）该配置是否帕累托最优？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）契约曲线由 $MRS_A = MRS_B$给出。$U = XY$时 $MRS = Y/X$，故 $Y_A/X_A = Y_B/X_B = (10 - Y_A)/(10 - X_A)$，化简得 $Y_A = X_A$，即契约曲线为盒内的对角线。\n（2）$X_A = Y_A = 6$时 $U_A = 36$；$X_B = Y_B = 4$时 $U_B = 16$。\n（3）该点位于契约曲线上，满足交换的帕累托最优条件，故是帕累托最优配置。",
+          "explanation": "解：（1）契约曲线由 $MRS_A = MRS_B$给出。$U = XY$时 $MRS = Y/X$，故 $Y_A/X_A = Y_B/X_B = (10 - Y_A)/(10 - X_A)$，化简得 $Y_A = X_A$，即契约曲线为盒内的对角线。\n（2）$X_A = Y_A = 6$时 $U_A = 36$；$X_B = Y_B = 4$时 $U_B = 16$。\n（3）该点位于契约曲线上，满足交换的帕累托最优条件，故是帕累托最优配置。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）契约曲线由 $MRS_A = MRS_B$给出。$U = XY$时 $MRS = Y/X$，故 $Y_A/X_A = Y_B/X_B = (10 - Y_A)/(10 - X_A)$，化简得 $Y_A = X_A$，即契约曲线为盒内的对角线。",
+              "formulaTex": "\\frac{Y_A}{X_A}=\\frac{10-Y_A}{10-X_A}",
+              "resultText": "即契约曲线为盒内的对角线"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）$X_A = Y_A = 6$时 $U_A = 36$；$X_B = Y_B = 4$时 $U_B = 16$。",
+              "formulaTex": "Y_A=X_A",
+              "resultText": "$X_B = Y_B = 4$时 $U_B = 16$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）该点位于契约曲线上，满足交换的帕累托最优条件，故是帕累托最优配置。",
+              "formulaTex": "X_A=Y_A=6\\Rightarrow U_A=36,\\ U_B=16",
+              "resultText": "故是帕累托最优配置"
+            }
+          ],
+          "conceptTags": [
+            "埃奇沃思盒",
+            "契约曲线",
+            "帕累托最优"
+          ],
+          "visualKind": "edgeworth",
+          "relatedSceneId": "edgeworth-box",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch09-c-08",
+          "chapterId": "ch09",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某经济生产 X、Y 两商品，生产可能性边界为 $X + Y = 100$（机会成本不变），代表性消费者效用 $U = XY$。（1）求一般均衡的产出组合；（2）若相对价格 $P_x/P_y = 1$，该价格是否为均衡价格？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）一般均衡满足 $MRS = MRT$。线性的 PPF 斜率绝对值为 1，故 $MRT = 1$；$MRS = Y/X$，令 $Y/X = 1$得 $X = Y$，代入 $X + Y = 100$得 $X = Y = 50$，此时 $U = 2500$。\n（2）完全竞争下相对价格等于边际转换率：$P_x/P_y = MC_x/MC_y = 1$，故 $P_x/P_y = 1$是均衡价格。",
+          "explanation": "解：（1）一般均衡满足 $MRS = MRT$。线性的 PPF 斜率绝对值为 1，故 $MRT = 1$；$MRS = Y/X$，令 $Y/X = 1$得 $X = Y$，代入 $X + Y = 100$得 $X = Y = 50$，此时 $U = 2500$。\n（2）完全竞争下相对价格等于边际转换率：$P_x/P_y = MC_x/MC_y = 1$，故 $P_x/P_y = 1$是均衡价格。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）一般均衡满足 $MRS = MRT$。线性的 PPF 斜率绝对值为 1，故 $MRT = 1$；$MRS = Y/X$，令 $Y/X = 1$得 $X = Y$，代入 $X + Y = 100$得 $X = Y = 50$，此时 $U = 2500$。",
+              "formulaTex": "X+Y=100",
+              "resultText": "此时 $U = 2500$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）完全竞争下相对价格等于边际转换率：$P_x/P_y = MC_x/MC_y = 1$，故 $P_x/P_y = 1$是均衡价格。",
+              "formulaTex": "MRS=\\frac{Y}{X}=MRT=1\\Rightarrow X=Y",
+              "resultText": "故 $P_x/P_y = 1$是均衡价格"
+            }
+          ],
+          "conceptTags": [
+            "一般均衡",
+            "边际转换率",
+            "相对价格"
+          ],
+          "visualKind": "general-equilibrium",
+          "relatedSceneId": "ppf",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch10",
+      "number": 10,
+      "title": "博弈论初步",
+      "questions": [
+        {
+          "id": "ext-ch10-j-01",
+          "chapterId": "ch10",
+          "number": 1,
+          "type": "judge",
+          "stem": "囚徒困境中，两个囚徒各自的占优策略都是坦白。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "无论对方如何选择，坦白对自己都是较优选择（对方抵赖时坦白可获释，对方坦白时坦白刑期更短），故（坦白，坦白）是占优策略均衡。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "博弈论初步",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch10-j-02",
+          "chapterId": "ch10",
+          "number": 2,
+          "type": "judge",
+          "stem": "一个博弈的纳什均衡一定是唯一的。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "纳什均衡可能不存在、唯一或多个。例如纯策略博弈可能无纳什均衡（如猜硬币的纯策略形式），也可能有多个纯策略纳什均衡。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "博弈论初步",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch10-j-03",
+          "chapterId": "ch10",
+          "number": 3,
+          "type": "judge",
+          "stem": "混合策略是指参与者以一定的概率分布随机选择不同的纯策略。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "混合策略给每个纯策略赋予一个概率，使对手无法通过预测而针对；混合策略纳什均衡要求参与者的选择使对方在各策略间无差异。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "博弈论初步",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch10-j-04",
+          "chapterId": "ch10",
+          "number": 4,
+          "type": "judge",
+          "stem": "在重复博弈中，合作往往比一次性博弈更容易维持。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "无限次或次数不确定的重复博弈中，参与者可用『冷酷战略』或触发战略惩罚背叛，未来的合作收益使背叛得不偿失，从而维持合作；这是重复博弈与合作涌现的关键。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "博弈论初步",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch10-j-05",
+          "chapterId": "ch10",
+          "number": 5,
+          "type": "judge",
+          "stem": "所有博弈都存在纯策略纳什均衡。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "纳什定理保证的是在允许混合策略时至少存在一个均衡；纯策略纳什均衡未必存在，如『猜硬币』游戏只有混合策略均衡。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "博弈论初步",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch10-c-06",
+          "chapterId": "ch10",
+          "number": 6,
+          "type": "calculation",
+          "stem": "囚徒困境博弈（刑期年数，越小越好）支付矩阵：甲乙都坦白各判 5 年；甲坦白乙抵赖，甲 1 年乙 10 年；甲抵赖乙坦白，甲 10 年乙 1 年；都抵赖各判 2 年。（1）求甲的占优策略；（2）求纳什均衡；（3）为什么（抵赖，抵赖）不是纳什均衡？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）若乙坦白，甲坦白判 5 年 < 抵赖 10 年，选坦白；若乙抵赖，甲坦白 1 年 < 抵赖 2 年，仍选坦白。故坦白是甲的占优策略，乙同理。\n（2）双方都以占优策略选择坦白，纳什均衡为（坦白，坦白），各判 5 年。\n（3）在（抵赖，抵赖）时，任一方单独改为坦白可将刑期由 2 年降为 1 年，存在偏离动机，故不是纳什均衡。",
+          "explanation": "解：（1）若乙坦白，甲坦白判 5 年 < 抵赖 10 年，选坦白；若乙抵赖，甲坦白 1 年 < 抵赖 2 年，仍选坦白。故坦白是甲的占优策略，乙同理。\n（2）双方都以占优策略选择坦白，纳什均衡为（坦白，坦白），各判 5 年。\n（3）在（抵赖，抵赖）时，任一方单独改为坦白可将刑期由 2 年降为 1 年，存在偏离动机，故不是纳什均衡。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）若乙坦白，甲坦白判 5 年 < 抵赖 10 年，选坦白；若乙抵赖，甲坦白 1 年 < 抵赖 2 年，仍选坦白。故坦白是甲的占优策略，乙同理。",
+              "formulaTex": "u_1(T,T)=5<u_1(L,T)=10",
+              "resultText": "乙同理"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）双方都以占优策略选择坦白，纳什均衡为（坦白，坦白），各判 5 年。",
+              "formulaTex": "u_1(T,L)=1<u_1(L,L)=2",
+              "resultText": "各判 5 年"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）在（抵赖，抵赖）时，任一方单独改为坦白可将刑期由 2 年降为 1 年，存在偏离动机，故不是纳什均衡。",
+              "formulaTex": "(T,T)\\text{ 是纳什均衡}",
+              "resultText": "故不是纳什均衡"
+            }
+          ],
+          "conceptTags": [
+            "支付矩阵",
+            "占优策略",
+            "纳什均衡"
+          ],
+          "visualKind": "payoff-matrix",
+          "relatedSceneId": "payoff-matrix",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch10-c-07",
+          "chapterId": "ch10",
+          "number": 7,
+          "type": "calculation",
+          "stem": "二人博弈支付矩阵（甲收益，乙收益）：策略组合$\\text{（上，左）}=(3,3)$，$\\text{（上，右）}=(0,4)$，$\\text{（下，左）}=(4,0)$，$\\text{（下，右）}=(1,1)$。（1）分别判断甲、乙是否有占优策略；（2）求纳什均衡。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）甲：乙选左时，上得 $3 <$下得 4，选下；乙选右时，上得 $0 <$下得 1，选下。故下是甲的占优策略。乙：甲选上时，左得 $3 <$右得 4，选右；甲选下时，左得 $0 <$右得 1，选右。故右是乙的占优策略。\n（2）双方各取占优策略，唯一纳什均衡为（下，右），支付为 (1, 1)。",
+          "explanation": "解：（1）甲：乙选左时，上得 $3 <$下得 4，选下；乙选右时，上得 $0 <$下得 1，选下。故下是甲的占优策略。乙：甲选上时，左得 $3 <$右得 4，选右；甲选下时，左得 $0 <$右得 1，选右。故右是乙的占优策略。\n（2）双方各取占优策略，唯一纳什均衡为（下，右），支付为 (1, 1)。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）甲：乙选左时，上得 $3 <$下得 4，选下；乙选右时，上得 $0 <$下得 1，选下。故下是甲的占优策略。乙：甲选上时，左得 $3 <$右得 4，选右；甲选下时，左得 $0 <$右得 1，选右。故右是乙的占优策略。",
+              "formulaTex": "\\begin{aligned}\\text{甲}:4>3\\\\1>0\\end{aligned}",
+              "resultText": "故右是乙的占优策略"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）双方各取占优策略，唯一纳什均衡为（下，右），支付为 (1, 1)。",
+              "formulaTex": "\\begin{aligned}\\text{乙}:4>3\\\\1>0\\end{aligned}",
+              "resultText": "支付为 (1, 1)"
+            }
+          ],
+          "conceptTags": [
+            "支付矩阵",
+            "占优策略",
+            "纳什均衡"
+          ],
+          "visualKind": "payoff-matrix",
+          "relatedSceneId": "payoff-matrix",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch10-c-08",
+          "chapterId": "ch10",
+          "number": 8,
+          "type": "calculation",
+          "stem": "猜硬币博弈：甲、乙各自同时选择正面或反面。若两人选择相同，甲赢 1 元、乙输 1 元；若选择不同，乙赢 1 元、甲输 1 元。（1）写出支付矩阵；（2）求混合策略纳什均衡；（3）求均衡期望收益。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）支付矩阵（甲，乙）：$\\text{（正，正）}=(1,-1)$，$\\text{（正，反）}=(-1,1)$，$\\text{（反，正）}=(-1,1)$，$\\text{（反，反）}=(1,-1)$。\n（2）设甲以概率 p 选正面。乙的期望：选正面 $=-p+(1-p)=1-2p$，选反面 $=p-(1-p)=2p-1$；令二者相等得 $p = 1/2$。同理乙以概率 $q = 1/2$选正面。混合策略纳什均衡为双方各以 1/2 概率随机选择。\n（3）均衡时双方期望收益均为 0。",
+          "explanation": "解：（1）支付矩阵（甲，乙）：$\\text{（正，正）}=(1,-1)$，$\\text{（正，反）}=(-1,1)$，$\\text{（反，正）}=(-1,1)$，$\\text{（反，反）}=(1,-1)$。\n（2）设甲以概率 p 选正面。乙的期望：选正面 $=-p+(1-p)=1-2p$，选反面 $=p-(1-p)=2p-1$；令二者相等得 $p = 1/2$。同理乙以概率 $q = 1/2$选正面。混合策略纳什均衡为双方各以 1/2 概率随机选择。\n（3）均衡时双方期望收益均为 0。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）支付矩阵（甲，乙）：$\\text{（正，正）}=(1,-1)$，$\\text{（正，反）}=(-1,1)$，$\\text{（反，正）}=(-1,1)$，$\\text{（反，反）}=(1,-1)$。",
+              "formulaTex": "E_U(\\text{正})=1-2p",
+              "resultText": "$(1,-1)$ 等支付组合"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）设甲以概率 p 选正面。乙的期望：选正面 $=-p+(1-p)=1-2p$，选反面 $=p-(1-p)=2p-1$；令二者相等得 $p = 1/2$。同理乙以概率 $q = 1/2$选正面。混合策略纳什均衡为双方各以 1/2 概率随机选择。",
+              "formulaTex": "E_U(\\text{反})=2p-1",
+              "resultText": "$p=\\frac12$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）均衡时双方期望收益均为 0。",
+              "formulaTex": "1-2p=2p-1\\Rightarrow p=\\frac12",
+              "resultText": "$E(U)=0$"
+            }
+          ],
+          "conceptTags": [
+            "混合策略",
+            "期望收益",
+            "无差异概率"
+          ],
+          "visualKind": "mixed-strategy",
+          "relatedSceneId": "mixed-strategy",
+          "difficulty": "提高"
+        }
+      ]
+    },
+    {
+      "chapterId": "ch11",
+      "number": 11,
+      "title": "市场失灵和微观经济政策",
+      "questions": [
+        {
+          "id": "ext-ch11-j-01",
+          "chapterId": "ch11",
+          "number": 1,
+          "type": "judge",
+          "stem": "公共物品具有非排他性和非竞争性两个基本特征。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "非排他性指无法或很难阻止未付费者使用，非竞争性指一人消费不减少他人的消费量。二者是公共物品区别于私人物品的核心特征，如国防、灯塔。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "市场失灵和微观经济政策",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch11-j-02",
+          "chapterId": "ch11",
+          "number": 2,
+          "type": "judge",
+          "stem": "由于存在搭便车问题，私人部门往往不会有效提供公共物品。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "非排他性使人们可以不付费而享用，人人想搭便车导致私人供给不足甚至无人供给，需政府通过税收筹资提供。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "市场失灵和微观经济政策",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch11-j-03",
+          "chapterId": "ch11",
+          "number": 3,
+          "type": "judge",
+          "stem": "负外部性会使市场均衡产量高于社会最优产量。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": true,
+          "answerText": "正确",
+          "explanation": "负外部性下私人边际成本低于社会边际成本，厂商按 $MPC=MR$ 决定的产量超过按 $MSC=MSB$ 决定的社会最优产量，造成过度生产与无谓损失。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "市场失灵和微观经济政策",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch11-j-04",
+          "chapterId": "ch11",
+          "number": 4,
+          "type": "judge",
+          "stem": "公共物品的需求曲线是各消费者个人需求曲线的水平加总。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "私人物品需求是个人需求的水平加总（同一价格下数量相加）；公共物品因非竞争性，是社会成员对每一数量愿付价格（边际收益）的垂直加总，即 $\\sum MB=MC$ 决定最优供给量。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "市场失灵和微观经济政策",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch11-j-05",
+          "chapterId": "ch11",
+          "number": 5,
+          "type": "judge",
+          "stem": "逆向选择问题通常发生在交易达成之后。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "逆向选择发生在交易之前，因信息不对称使劣质品把优质品挤出市场（如二手车市场）；交易之后因隐藏行动产生的问题是道德风险。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "市场失灵和微观经济政策",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch11-j-06",
+          "chapterId": "ch11",
+          "number": 6,
+          "type": "judge",
+          "stem": "科斯定理意味着只要产权明晰，外部性问题就一定能由私人谈判解决。（　）",
+          "options": [
+            {
+              "key": "true",
+              "text": "正确"
+            },
+            {
+              "key": "false",
+              "text": "错误"
+            }
+          ],
+          "answer": false,
+          "answerText": "错误",
+          "explanation": "科斯定理还需满足交易成本为零（或很低）的条件；若交易成本过高、涉及人数众多，私人谈判难以达成，仍需政府干预。故『只要产权明晰就一定解决』过于绝对。",
+          "solutionSteps": [],
+          "conceptTags": [
+            "市场失灵和微观经济政策",
+            "概念辨析",
+            "判断题"
+          ],
+          "visualKind": "",
+          "relatedSceneId": "",
+          "difficulty": "基础"
+        },
+        {
+          "id": "ext-ch11-c-07",
+          "chapterId": "ch11",
+          "number": 7,
+          "type": "calculation",
+          "stem": "某厂商的边际私人成本 $MPC = 10 + Q$，边际外部成本 $MEC = 0.5Q$，市场需求（边际社会收益）$P = 100 - Q$。（1）求市场自发均衡产量；（2）求社会最优产量；（3）求应征收的庇古税税率。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）市场均衡由 $MPC = MPB$决定：$10 + Q = 100 - Q$，得 $Q = 45$。\n（2）社会最优由 $MSC = MPB$决定，$MSC = MPC + MEC = 10 + 1.5Q$：$10 + 1.5Q = 100 - Q$，得 $Q = 36$。\n（3）庇古税应等于社会最优产量处的边际外部成本：$t = MEC(36) = 0.5\\times 36 = 18$（元/单位）。",
+          "explanation": "解：（1）市场均衡由 $MPC = MPB$决定：$10 + Q = 100 - Q$，得 $Q = 45$。\n（2）社会最优由 $MSC = MPB$决定，$MSC = MPC + MEC = 10 + 1.5Q$：$10 + 1.5Q = 100 - Q$，得 $Q = 36$。\n（3）庇古税应等于社会最优产量处的边际外部成本：$t = MEC(36) = 0.5\\times 36 = 18$（元/单位）。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）市场均衡由 $MPC = MPB$决定：$10 + Q = 100 - Q$，得 $Q = 45$。",
+              "formulaTex": "10+Q=100-Q\\Rightarrow Q=45",
+              "resultText": "得 $Q = 45$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）社会最优由 $MSC = MPB$决定，$MSC = MPC + MEC = 10 + 1.5Q$：$10 + 1.5Q = 100 - Q$，得 $Q = 36$。",
+              "formulaTex": "10+1.5Q=100-Q\\Rightarrow Q=36",
+              "resultText": "得 $Q = 36$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）庇古税应等于社会最优产量处的边际外部成本：$t = MEC(36) = 0.5\\times 36 = 18$（元/单位）。",
+              "formulaTex": "t=MEC(36)=18",
+              "resultText": "（3）庇古税应等于社会最优产量处的边际外部成本：$t = MEC(36) = 0.5\\times 36 = 18$（元/单位）"
+            }
+          ],
+          "conceptTags": [
+            "负外部性",
+            "庇古税",
+            "社会成本"
+          ],
+          "visualKind": "externality",
+          "relatedSceneId": "externality",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch11-c-08",
+          "chapterId": "ch11",
+          "number": 8,
+          "type": "calculation",
+          "stem": "某公共物品有两个消费者，其边际支付意愿分别为 $MRS_A = 10 - Q$、$MRS_B = 20 - Q$，边际成本 $MC = 12$（常数）。（1）求公共物品的有效供给量；（2）私人市场能否实现有效供给？说明原因。",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）公共物品有效供给的萨缪尔森条件：$MRS_A + MRS_B = MC$，即 ($10 - Q) + (20 - Q) = 12$，$30 - 2Q = 12$，得 $Q = 9$。\n（2）不能。公共物品具非排他性，个人按自身边际收益等于价格决定购买量：A 因 $10 < 12$不买，B 按 $20 - Q = 12$只买 $Q = 8$，存在搭便车，总供给不足，达不到有效的 $Q = 9$。",
+          "explanation": "解：（1）公共物品有效供给的萨缪尔森条件：$MRS_A + MRS_B = MC$，即 ($10 - Q) + (20 - Q) = 12$，$30 - 2Q = 12$，得 $Q = 9$。\n（2）不能。公共物品具非排他性，个人按自身边际收益等于价格决定购买量：A 因 $10 < 12$不买，B 按 $20 - Q = 12$只买 $Q = 8$，存在搭便车，总供给不足，达不到有效的 $Q = 9$。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）公共物品有效供给的萨缪尔森条件：$MRS_A + MRS_B = MC$，即 ($10 - Q) + (20 - Q) = 12$，$30 - 2Q = 12$，得 $Q = 9$。",
+              "formulaTex": "MRS_A+MRS_B=30-2Q",
+              "resultText": "得 $Q = 9$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）不能。公共物品具非排他性，个人按自身边际收益等于价格决定购买量：A 因 $10 < 12$不买，B 按 $20 - Q = 12$只买 $Q = 8$，存在搭便车，总供给不足，达不到有效的 $Q = 9$。",
+              "formulaTex": "30-2Q=12\\Rightarrow Q=9",
+              "resultText": "达不到有效的 $Q = 9$"
+            }
+          ],
+          "conceptTags": [
+            "公共物品",
+            "萨缪尔森条件",
+            "搭便车"
+          ],
+          "visualKind": "public-goods",
+          "relatedSceneId": "public-goods",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch11-c-09",
+          "chapterId": "ch11",
+          "number": 9,
+          "type": "calculation",
+          "stem": "某人接种疫苗的边际私人收益 $MPB = 20 - Q$，边际外部收益 $MEB = 10$（常数），边际成本 $MC = 5$。（1）求私人最优接种量；（2）求社会最优接种量；（3）为达到社会最优应给予多少单位补贴？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）私人最优由 $MPB = MC$：$20 - Q = 5$，得 $Q = 15$。\n（2）社会最优由 $MPB + MEB = MC$：$30 - Q = 5$，得 $Q = 25$。\n（3）应给予单位补贴等于边际外部收益，即 10 元/单位，使私人收益与社会收益一致。",
+          "explanation": "解：（1）私人最优由 $MPB = MC$：$20 - Q = 5$，得 $Q = 15$。\n（2）社会最优由 $MPB + MEB = MC$：$30 - Q = 5$，得 $Q = 25$。\n（3）应给予单位补贴等于边际外部收益，即 10 元/单位，使私人收益与社会收益一致。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）私人最优由 $MPB = MC$：$20 - Q = 5$，得 $Q = 15$。",
+              "formulaTex": "20-Q=5\\Rightarrow Q_p=15",
+              "resultText": "得 $Q = 15$"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）社会最优由 $MPB + MEB = MC$：$30 - Q = 5$，得 $Q = 25$。",
+              "formulaTex": "30-Q=5\\Rightarrow Q_s=25",
+              "resultText": "得 $Q = 25$"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）应给予单位补贴等于边际外部收益，即 10 元/单位，使私人收益与社会收益一致。",
+              "formulaTex": "s=MEB=10",
+              "resultText": "使私人收益与社会收益一致"
+            }
+          ],
+          "conceptTags": [
+            "正外部性",
+            "补贴",
+            "社会收益"
+          ],
+          "visualKind": "positive-externality",
+          "relatedSceneId": "positive-externality",
+          "difficulty": "提高"
+        },
+        {
+          "id": "ext-ch11-c-10",
+          "chapterId": "ch11",
+          "number": 10,
+          "type": "calculation",
+          "stem": "二手车市场：好车值 20000 元、坏车值 8000 元，各占市场的一半；卖方知道车况，买方不知道。（1）买方无法区分车况时愿意支付多少？（2）描述逆向选择过程；（3）最终市场结果如何？",
+          "options": [],
+          "answer": null,
+          "answerText": "（1）买方按期望价值出价：$0.5\\times 20000 + 0.5\\times 8000 = 14000$元，故愿支付不超过 14000 元。\n（2）好车卖方要价至少 20000 元 > 14000 元，不愿出售而退出；买方发现市场上好车比例下降，进一步压低出价，导致次好车也退出，形成恶性循环。\n（3）最终只有坏车留在市场并以其价值 8000 元成交，好车被逐出，市场萎缩甚至消失--这就是逆向选择。",
+          "explanation": "解：（1）买方按期望价值出价：$0.5\\times 20000 + 0.5\\times 8000 = 14000$元，故愿支付不超过 14000 元。\n（2）好车卖方要价至少 20000 元 > 14000 元，不愿出售而退出；买方发现市场上好车比例下降，进一步压低出价，导致次好车也退出，形成恶性循环。\n（3）最终只有坏车留在市场并以其价值 8000 元成交，好车被逐出，市场萎缩甚至消失--这就是逆向选择。",
+          "solutionSteps": [
+            {
+              "label": "第 1 步",
+              "text": "（1）买方按期望价值出价：$0.5\\times 20000 + 0.5\\times 8000 = 14000$元，故愿支付不超过 14000 元。",
+              "formulaTex": "E[V]=0.5(20000)+0.5(8000)=14000",
+              "resultText": "故愿支付不超过 14000 元"
+            },
+            {
+              "label": "第 2 问",
+              "text": "（2）好车卖方要价至少 20000 元 > 14000 元，不愿出售而退出；买方发现市场上好车比例下降，进一步压低出价，导致次好车也退出，形成恶性循环。",
+              "formulaTex": "14000<20000\\Rightarrow\\text{好车退出}",
+              "resultText": "形成恶性循环"
+            },
+            {
+              "label": "第 3 问",
+              "text": "（3）最终只有坏车留在市场并以其价值 8000 元成交，好车被逐出，市场萎缩甚至消失--这就是逆向选择。",
+              "formulaTex": "P\\to8000",
+              "resultText": "市场萎缩甚至消失--这就是逆向选择"
+            }
+          ],
+          "conceptTags": [
+            "逆向选择",
+            "信息不对称",
+            "二手车市场"
+          ],
+          "visualKind": "adverse-selection",
+          "relatedSceneId": "",
+          "difficulty": "提高"
+        }
+      ]
+    }
+  ]
+}
